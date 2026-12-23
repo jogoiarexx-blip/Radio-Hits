@@ -1119,6 +1119,15 @@
       "djIntroSec": 0.94,
       "djEnergyCueSec": 3.85
     },
+    "rock/Bon Jovi - Livin on a Prayer.m4a": {
+      "sha256": "1e1e49b6bf91570309991ce7b75a43ad044705054ef2074b945edaee2f2a3dbe",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -16.8,
+      "truePeakDbfs": -2.2,
+      "sampleSeconds": 35,
+      "gainDb": 0.0
+    },
     "rock/Bon Jovi - Wanted Dead Or Alive (Official Music Video).mp3": {
       "sha256": "8bc7e8d448bc4900cee959cb0b6a9fc34913bdcb87e569d344bddefac322e64f",
       "lufs": -32.1,
@@ -1199,6 +1208,15 @@
       "gainDb": 0.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
+    },
+    "rock/Evanescence - Bring Me to Life.m4a": {
+      "sha256": "58cc8439888c704dec35422b0bc46622a9b30cdab0cc4cdb256ab0cbe58c5941",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 9.85,
+      "lufs": -6.5,
+      "truePeakDbfs": 1.4,
+      "sampleSeconds": 35,
+      "gainDb": -7.9
     },
     "rock/Evanescence - My Immortal (Official HD Music Video).mp3": {
       "sha256": "e29cfc5c065db883f0785e72af22bfb6b344440ba8fe1712d516c1882a1dd0dd",
@@ -1541,6 +1559,15 @@
       "gainDb": -6.6,
       "djIntroSec": 1.16,
       "djEnergyCueSec": 22.85
+    },
+    "rock/The Cranberries - Zombie.m4a": {
+      "sha256": "ff40238f90259a8424325b8d6ba51954a3d132754dc06fb078e66ce474a63c1e",
+      "djIntroSec": 1.74,
+      "djEnergyCueSec": 0.0,
+      "lufs": -16.0,
+      "truePeakDbfs": -2.2,
+      "sampleSeconds": 35,
+      "gainDb": 0.0
     },
     "rock/The Outfield - Your Love (Official HD Video).mp3": {
       "sha256": "e9a13803a857ca23004fe97f8510ab564d841a97ab7325dcf150305fcb2a8626",
