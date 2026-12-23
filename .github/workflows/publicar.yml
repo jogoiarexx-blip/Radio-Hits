@@ -99,6 +99,8 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Aguardar disponibilidade do pacote
+        run: sleep 15
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
