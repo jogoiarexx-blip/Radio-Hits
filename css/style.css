@@ -372,3 +372,12 @@
 .station-option small { margin-top:auto; }
 .station-option:disabled { opacity:.45; cursor:not-allowed; }
 @media (max-width:560px) { .station-selector { grid-template-columns:repeat(2,minmax(0,1fr)); } .station-option { min-height:100px; padding:12px; } }
+
+/* Estações e indicação discreta do áudio já carregado. */
+.station-option { position:relative; overflow:hidden; min-height:116px; background:linear-gradient(145deg,#19251e,#141b20); border-color:#314137; }
+.station-option::before { content:''; position:absolute; right:-22px; top:-26px; width:84px; height:84px; border:1px solid #b8f45824; border-radius:50%; box-shadow:0 0 0 12px #b8f45809,0 0 0 25px #b8f45807; pointer-events:none; }
+.station-option strong { font-size:13px; position:relative; }
+.station-option.is-active { border-color:var(--accent); background:linear-gradient(145deg,#30442b,#1c2a21); box-shadow:inset 0 0 0 1px #b8f45855; }
+.station-option.is-active small { color:var(--accent); }
+.buffer-status { display:block; color:#9aa99d; font-size:10px; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; }
+@media(max-width:690px){.station-option{min-height:104px}.buffer-status{font-size:9px}}

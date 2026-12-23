@@ -1377,5 +1377,29 @@
     "year": 1988,
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
+  },
+  "rock/The Cranberries - Zombie.m4a": {
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "genre": "Rock",
+    "year": 1994,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
+  },
+  "rock/Bon Jovi - Livin on a Prayer.m4a": {
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "genre": "Rock",
+    "year": 1986,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
+  },
+  "rock/Evanescence - Bring Me to Life.m4a": {
+    "title": "Bring Me to Life",
+    "artist": "Evanescence",
+    "genre": "Rock",
+    "year": 2003,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
   }
 }

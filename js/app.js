@@ -409,6 +409,7 @@
     const disconnected = navigator.onLine === false;
     notice.hidden = !disconnected;
     if (disconnected) notice.textContent = 'Sem conexão. A rádio online pode parar quando o áudio carregado acabar. Para ouvir sem internet, escolha uma música já baixada em Explorar → Minhas músicas offline.';
+    updateBufferStatus();
     if (disconnected) setPreloadStatus('Sem internet · apenas áudio já carregado');
     else if (nativeBridge) setPreloadStatus('Android: fila gerenciada pelo player nativo');
     else if (!standby) setPreloadStatus('Pré-carga não disponível neste navegador');
@@ -639,7 +640,8 @@
     setPlayVisuals(); updateProgress();
   }
   function updateProgress() {
-    const radio = state.mode === 'radio' ? getRadioInfo() : null;
+    const disconnected = typeof navigator !== 'undefined' && navigator.onLine === false;
+    const radio = state.mode === 'radio' && !disconnected ? getRadioInfo() : null;
     const cur = trackById(state.currentId);
     const duration = radio ? Number(radio.track.duration) : Number.isFinite(audio.duration) ? audio.duration : Number(cur?.duration || 0);
     const progress = radio ? radio.offset : Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
@@ -647,9 +649,27 @@
     $('total').textContent = timeFmt(duration);
     $('seek').value = duration > 0 ? Math.max(0, Math.min(1000, Math.round(progress / duration * 1000))) : 0;
     setRangeFill($('seek'));
+    updateBufferStatus();
     if (!nativeBridge && 'mediaSession' in navigator && cur) {
       try { navigator.mediaSession.setPositionState({duration: Math.max(.01,duration), playbackRate: audio.playbackRate, position: Math.min(Math.max(0, progress), Math.max(.01, duration))}); } catch (_) { /* unsupported */ }
     }
+  }
+  function updateBufferStatus() {
+    const label = $('buffer-status');
+    if (!label) return;
+    if (nativeBridge) { label.textContent = 'Áudio gerenciado pelo Android'; return; }
+    let ahead = 0;
+    try {
+      const pos = Number(audio.currentTime) || 0;
+      for (let i = 0; i < audio.buffered.length; i++) {
+        if (audio.buffered.start(i) <= pos + .1 && audio.buffered.end(i) > pos)
+          ahead = Math.max(ahead, audio.buffered.end(i) - pos);
+      }
+    } catch (_) { /* O navegador pode não informar o buffer. */ }
+    const offline = navigator.onLine === false;
+    const seconds = Math.floor(ahead);
+    label.textContent = offline ? (seconds ? `Sem internet · ${timeFmt(seconds)} carregados` : 'Sem internet · aguardando conexão') :
+      (seconds ? `${timeFmt(seconds)} de áudio carregado` : 'Preparando áudio');
   }
   function updateMediaSession(t) {
     if (nativeBridge || !('mediaSession' in navigator) || !t) return;
@@ -1081,6 +1101,7 @@
       if (element !== audio) return;
       state.buffering=true;setPlayVisuals();
     });
+    element.addEventListener('progress', () => { if (element === audio) updateBufferStatus(); });
     for (const eventName of ['waiting','stalled','seeking']) {
       element.addEventListener(eventName, () => {
         if (element !== audio) return;
@@ -1155,6 +1176,8 @@
   function tick() {
     if (!state.loaded || (nativeBridge && document.hidden)) return;
     if (state.mode === 'radio') {
+      // Enquanto há áudio carregado, não salte pelo relógio ao perder a rede.
+      if (!nativeBridge && typeof navigator !== 'undefined' && navigator.onLine === false && radioWantsPlayback && !audio.ended) { updateProgress(); return; }
       const info = getRadioInfo();
       if (info) {
         if (info.track.id !== state.currentId) {
@@ -1177,7 +1200,7 @@
     }
   }
   setInterval(tick, 1000);
-  setInterval(() => {if(state.loaded && state.mode==='radio' && !document.hidden) {const info=getRadioInfo();renderRadio(info);renderQueue(info);}}, 15000);
+  setInterval(() => {if(state.loaded && state.mode==='radio' && !document.hidden && navigator.onLine !== false) {const info=getRadioInfo();renderRadio(info);renderQueue(info);}}, 15000);
 
   async function init() {
     try {
