@@ -26,7 +26,7 @@ assert.match(builder,/app-version\.json/);
 assert.match(builder,/GITHUB_SHA/);
 assert.match(builder,/radiohits-revision/);
 assert.match(android,/setCacheMode\(WebSettings\.LOAD_DEFAULT\)/);
-assert.match(sw,/radio-hits-shell-v26/);
+assert.match(sw,/radio-hits-shell-v27/);
 assert.match(sw,/js\/sleep-timer\.js\?v=1/);
 const listeners={},buttons={},reloads=[];
 function element(id){
