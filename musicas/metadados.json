@@ -1343,5 +1343,37 @@
     "genre": "Rock",
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
+  },
+  "as melhores 80 e 90/a-ha - Take On Me (Official Video) [4K].m4a": {
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "genre": "Anos 80 e 90",
+    "year": 1985,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
+  },
+  "as melhores 80 e 90/Alphaville - Forever Young.m4a": {
+    "title": "Forever Young",
+    "artist": "Alphaville",
+    "genre": "Anos 80 e 90",
+    "year": 1984,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
+  },
+  "as melhores 80 e 90/Modern Talking - Cheri Cheri Lady.m4a": {
+    "title": "Cheri Cheri Lady",
+    "artist": "Modern Talking",
+    "genre": "Anos 80 e 90",
+    "year": 1985,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
+  },
+  "as melhores 80 e 90/0443  Roxette - Listen To Your Heart.m4a": {
+    "title": "Listen to Your Heart",
+    "artist": "Roxette",
+    "genre": "Anos 80 e 90",
+    "year": 1988,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
   }
 }
