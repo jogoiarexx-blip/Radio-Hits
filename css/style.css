@@ -359,3 +359,16 @@
 .data-saver-bar button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:690px){.data-saver-bar{font-size:10px;gap:8px}
   .data-saver-bar button{min-height:42px}.data-saver-bar span{line-height:1.3}}
+
+
+/* Rádios temáticas */
+.stations-section { margin: 0 0 32px; }
+.stations-description { color: var(--muted, #aaa); margin: 0 0 16px; }
+.station-selector { display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:10px; }
+.station-option { text-align:left; display:flex; flex-direction:column; gap:7px; min-height:110px; padding:16px; color:inherit; background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.12); border-radius:14px; cursor:pointer; transition: border-color .2s, background .2s; }
+.station-option:hover, .station-option:focus-visible { border-color:#e2b765; }
+.station-option.is-active { border-color:#e2b765; background:rgba(226,183,101,.14); }
+.station-option span, .station-option small { color:var(--muted, #aaa); }
+.station-option small { margin-top:auto; }
+.station-option:disabled { opacity:.45; cursor:not-allowed; }
+@media (max-width:560px) { .station-selector { grid-template-columns:repeat(2,minmax(0,1fr)); } .station-option { min-height:100px; padding:12px; } }

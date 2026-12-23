@@ -150,7 +150,7 @@
 
   const state = {
     tracks: [], mode: 'radio', view: 'radio', currentId: null,
-    radioOrder: [], radioSchedule: {epochMs:EPOCH,revision:'legacy'}, radioPlayback: null, radioIndex: 0, query: '', genre: 'Todos', folder: 'Todas',
+    station: typeof saved.station === 'string' ? saved.station : 'hits', radioOrder: [], radioSchedule: {epochMs:EPOCH,revision:'legacy'}, radioPlayback: null, radioIndex: 0, query: '', genre: 'Todos', folder: 'Todas',
     favorites: new Set(Array.isArray(saved.favorites) ? saved.favorites : []),
     playlists: saved.playlists && typeof saved.playlists === 'object' && !Array.isArray(saved.playlists) ? saved.playlists : {},
     selectedPlaylist: null, pendingAddId: null, buffering: false,
@@ -166,7 +166,7 @@
   setRangeFill($('volume'));
 
   function persist() {
-    try { localStorage.setItem(STORAGE, JSON.stringify({ favorites: [...state.favorites], playlists: state.playlists, volume: state.volume, leveling: state.leveling, dataSaver: state.dataSaver })); } catch (_) { /* Storage may be unavailable. */ }
+    try { localStorage.setItem(STORAGE, JSON.stringify({ favorites: [...state.favorites], playlists: state.playlists, volume: state.volume, leveling: state.leveling, dataSaver: state.dataSaver, station: state.station })); } catch (_) { /* Storage may be unavailable. */ }
   }
   function escapeHtml(value) {
     return String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -197,11 +197,72 @@
     return `<div class="empty-state"><strong>${escapeHtml(message)}</strong><p>${escapeHtml(subtitle)}</p>${action ? `<button data-action="switch-explore">${escapeHtml(action)}</button>` : ''}</div>`;
   }
   function playableTracks() { return state.tracks.filter(t => t.src && Number(t.duration) > 0); }
+  const STATIONS = [
+    {id:'hits', name:'Rádio Hits', subtitle:'Todos os estilos', genres:null},
+    {id:'flashback', name:'Flashback 80 e 90', subtitle:'Clássicos para recordar', genres:['Anos 80 e 90','Clássicos']},
+    {id:'rock', name:'Rádio Rock', subtitle:'Guitarras e grandes sucessos', genres:['Rock']},
+    {id:'hiphop', name:'Hip Hop & R&B', subtitle:'Batidas e vozes marcantes', genres:['Hip Hop']},
+    {id:'dance', name:'Dance & Eletro', subtitle:'A pista sempre ligada', genres:['Dance','Summer EletroHits']},
+    {id:'malhacao', name:'Malhação 2003', subtitle:'A trilha internacional', genres:['Malhação Internacional 2003']},
+    {id:'gospel', name:'Rádio Gospel', subtitle:'Música para a fé', genres:['Música Religiosa']},
+    {id:'romantica', name:'Rádio Romântica', subtitle:'Para ouvir com calma', genres:['Românticas']},
+    {id:'brasil', name:'Brasil & Reggae', subtitle:'Sons brasileiros e reggae', genres:['MPB','Reggae']},
+    {id:'pop', name:'Rádio Pop', subtitle:'Pop e sucessos', genres:['Pop']},
+    {id:'country', name:'Rádio Country', subtitle:'O melhor do country', genres:['Country']}
+  ];
+  function stationDefinition() { return STATIONS.find(s => s.id === state.station) || STATIONS[0]; }
+  function themedTracks(available, station) {
+    const matches = available.filter(t => !t.isJingle && station.genres.includes(t.genre));
+    const seen = new Set();
+    const unique = matches.filter(t => {
+      const key = (t.artist + '|' + t.title).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9|]+/g, '');
+      if (seen.has(key)) return false;
+      seen.add(key); return true;
+    });
+    // A ordem é determinística para que ouvintes compartilhem o mesmo relógio.
+    const result = [];
+    while (unique.length) {
+      const previous = result[result.length - 1];
+      let next = previous ? unique.findIndex(t => t.artist.toLowerCase() !== previous.artist.toLowerCase()) : 0;
+      if (next < 0) next = 0;
+      result.push(unique.splice(next, 1)[0]);
+    }
+    return result;
+  }
+  function renderStations() {
+    const target = $('station-selector');
+    if (!target) return;
+    const available = playableTracks();
+    target.innerHTML = STATIONS.map(station => {
+      const count = station.genres ? themedTracks(available, station).length : available.filter(t => !t.isJingle).length;
+      const selected = station.id === stationDefinition().id;
+      return `<button type="button" class="station-option ${selected?'is-active':''}" data-action="select-station" data-station="${station.id}" aria-pressed="${selected}" ${count?'':'disabled'}><strong>${escapeHtml(station.name)}</strong><span>${escapeHtml(station.subtitle)}</span><small>${count} ${count===1?'faixa':'faixas'}</small></button>`;
+    }).join('');
+    $('station-heading').textContent = stationDefinition().name;
+    $('station-name').textContent = stationDefinition().name.toUpperCase();
+  }
+  function selectStation(id) {
+    const station = STATIONS.find(s => s.id === id);
+    if (!station || station.id === state.station) return;
+    const available = playableTracks();
+    if (station.genres && !themedTracks(available, station).length) return;
+    const playing = state.mode === 'radio' && (!audio.paused || state.playRequested);
+    state.station = id; state.radioPlayback = null;
+    radioWantsPlayback = false; persist(); renderStations();
+    if (playing) playRadio();
+    else {
+      const info = getRadioInfo();
+      if (state.mode === 'radio' && info) state.currentId = info.track.id;
+      renderRadio(info); renderQueue(info); renderPlayer();
+    }
+  }
   function radioTracks() {
     // Atualizações não devem trocar o áudio no meio de uma transmissão ativa.
     if (state.radioPlayback && state.mode === 'radio' && radioWantsPlayback)
       return state.radioPlayback.tracks;
     const available = playableTracks();
+    const station = stationDefinition();
+    if (station.genres) return themedTracks(available, station);
     const byId = new Map(available.map(t => [t.id,t]));
     return state.radioOrder.length ? state.radioOrder.map(id => byId.get(id)).filter(Boolean) : available;
   }
@@ -929,6 +990,7 @@
   function handleAction(el) {
     const id = el.dataset.id;
     switch(el.dataset.action) {
+      case 'select-station': selectStation(el.dataset.station); break;
       case 'play-track': selectSong(id); break;
       case 'play-queued': { const i = Number(el.dataset.index); if (Number.isInteger(i) && state.queue[i]) { state.queueIndex=i; const t=trackById(state.queue[i]); loadTrack(t,0);requestPlay();renderQueue();renderExplore(); } break; }
       case 'like-track': toggleLike(id); break;
@@ -1134,7 +1196,7 @@
       const info=getRadioInfo();
       state.currentId=info?.track?.id||state.tracks[0]?.id||null;
       if (state.currentId) state.queue=libraryTracks().map(t=>t.id);
-      renderRadio(info);renderExplore();renderFavorites();renderPlaylists();renderQueue(info);renderPlayer();
+      renderStations();renderRadio(info);renderExplore();renderFavorites();renderPlaylists();renderQueue(info);renderPlayer();
       syncOffline();
       refreshNativeDownloadJobs();
       if (nativeBridge && window.RadioHitsAndroid.state) {
@@ -1187,7 +1249,7 @@
         else state.queueIndex = Math.max(0, state.queue.indexOf(state.currentId));
         const info = getRadioInfo();
         applyVolumeForTrack();
-        renderRadio(info); renderExplore(); renderFavorites(); renderPlaylists(); renderQueue(info); renderPlayer();
+        renderStations(); renderRadio(info); renderExplore(); renderFavorites(); renderPlaylists(); renderQueue(info); renderPlayer();
         toast(state.radioPlayback && state.mode==='radio'
           ? 'Nova programação disponível. A rádio atual continua; reinicie para atualizar.'
           : additions ? additions + ' nova(s) música(s) encontrada(s)!' : 'Biblioteca atualizada.');
@@ -1218,3 +1280,4 @@
   setInterval(() => { if (!document.hidden) refreshCatalog(false); }, 60*60*1000);
   init();
 })();
+

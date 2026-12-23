@@ -30,7 +30,7 @@ assert.ok(start !== -1 && stop > start, 'Funções da rádio não encontradas');
 const clockFunctions = app.slice(start, stop);
 const state = {radioOrder: order};
 const EPOCH = Date.UTC(2026, 0, 1, 0, 0, 0);
-const context = { state, EPOCH, playableTracks: () => tracks, Date };
+const context = { state, EPOCH, playableTracks: () => tracks, stationDefinition: () => ({genres:null}), Date };
 vm.createContext(context);
 vm.runInContext(clockFunctions, context);
 const getRadioInfo = (now) => vm.runInContext('getRadioInfo(' + now + ')', context);
@@ -59,3 +59,4 @@ assert.match(offline, /isCatalogAudio\(track.src\)/, 'Download deve ser limitado
 
 console.log('AUDITORIA OK: ' + tracks.length + ' músicas, ' + total.toFixed(3) + ' s, 0 IDs repetidos.');
 console.log('Ordem sincronizada, volta ao início, offline, capas e cache: verificações aprovadas.');
+
