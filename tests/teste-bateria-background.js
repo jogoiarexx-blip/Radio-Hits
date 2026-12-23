@@ -23,7 +23,7 @@ assert.match(activity,/if \(controller == null \|\| !uiForeground\) return;/);
 assert.match(manifest,/FOREGROUND_SERVICE_MEDIA_PLAYBACK/);
 assert.match(service,/setWakeMode\(C\.WAKE_MODE_LOCAL\)/);
 assert.match(app,/if \(!state\.loaded \|\| \(nativeBridge && document\.hidden\)\) return;/);
-assert.match(app,/if\(state\.loaded && state\.mode==='radio' && !document\.hidden\)/);
+assert.match(app,/if\(state\.loaded && state\.mode==='radio' && !document\.hidden && navigator\.onLine !== false\)/);
 const sectionStart=app.indexOf('  function tick() {');
 const sectionEnd=app.indexOf('  setInterval(tick, 1000);',sectionStart);
 assert.ok(sectionStart>=0 && sectionEnd>sectionStart);
