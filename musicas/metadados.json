@@ -698,14 +698,14 @@
     "downloadAllowed": false,
     "enabled": false
   },
-  "classicos/Elvis Presley - Can't Help Falling In Love (Official Audio)-new.mp3": {
+  "classicos/Elvis Presley - Can't Help Falling In Love (Official Audio)-new.m4a": {
     "title": "Can't Help Falling in Love",
     "artist": "Elvis Presley",
     "genre": "Clássicos",
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
   },
-  "classicos/Elvis Presley - Suspicious Minds (Official Music Video)-new.mp3": {
+  "classicos/Elvis Presley - Suspicious Minds (Official Music Video)-new.m4a": {
     "title": "Suspicious Minds",
     "artist": "Elvis Presley",
     "genre": "Clássicos",
