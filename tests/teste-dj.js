@@ -120,6 +120,9 @@ const mock={
   clearTimeout:()=>{},
   console
 };
+// A escolha de músicas é aleatória no app; fixe-a aqui para testar os tempos dos presets.
+mock.Math=Object.create(Math);
+mock.Math.random=()=>0.5;
 async function main(){
   vm.runInNewContext(script,mock,{filename:'dj.html'});
   for(let i=0;i<6;i++)await Promise.resolve();
