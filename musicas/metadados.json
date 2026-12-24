@@ -504,14 +504,6 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
   },
-  "pop/Jason Mraz - I'm Yours (Official Video) [4K Remaster]-new.mp3": {
-    "title": "I'm Yours",
-    "artist": "Jason Mraz",
-    "genre": "Pop",
-    "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false,
-    "enabled": false
-  },
   "pop/Jason Mraz - Im Yours.m4a": {
     "title": "I'm Yours",
     "artist": "Jason Mraz",
@@ -564,14 +556,6 @@
     "genre": "Anos 80 e 90",
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
-  },
-  "pop/New West - Those Eyes (Lyrics)-new.mp3": {
-    "title": "Those Eyes",
-    "artist": "New West",
-    "genre": "Pop",
-    "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false,
-    "enabled": false
   },
   "pop/New West - Those Eyes.m4a": {
     "title": "Those Eyes",
@@ -989,14 +973,6 @@
     "genre": "Rock",
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
-  },
-  "pop/The Chainsmokers Coldplay - Something Just Like This (Official Lyric Video).mp3": {
-    "title": "Something Just Like This",
-    "artist": "The Chainsmokers & Coldplay",
-    "genre": "Pop",
-    "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false,
-    "enabled": false
   },
   "pop/The Chainsmokers Coldplay - Something Just Like This.m4a": {
     "title": "Something Just Like This",
