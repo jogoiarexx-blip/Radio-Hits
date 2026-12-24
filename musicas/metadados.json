@@ -368,21 +368,24 @@
     "artist": "Alicia Keys",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/Cry Me a River.m4a": {
     "title": "Cry Me a River",
     "artist": "Justin Timberlake",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/Don't Matter.m4a": {
     "title": "Don't Matter",
     "artist": "Akon",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/Flo Rida - Low (feat. T-Pain) [Official Video].m4a": {
     "title": "Low",
@@ -396,7 +399,8 @@
     "artist": "Akon feat. Snoop Dogg",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/In Da Club [DtrIWQ8J9jw].mp3": {
     "title": "In Da Club",
@@ -410,14 +414,16 @@
     "artist": "50 Cent",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/Many Men (Wish Death).m4a": {
     "title": "Many Men (Wish Death)",
     "artist": "50 Cent",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/Miss Independent.m4a": {
     "title": "Miss Independent",
@@ -452,7 +458,8 @@
     "artist": "Eminem",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/Usher - Love in This Club (feat. Young Jeezy).mp3": {
     "title": "Love in This Club",
@@ -480,7 +487,8 @@
     "artist": "Eros Ramazzotti e Tina Turner",
     "genre": "Anos 80 e 90",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "as melhores 80 e 90/Hanson - MMMBop (Official Music Video).m4a": {
     "title": "MMMBop",
@@ -508,7 +516,8 @@
     "artist": "Joan Osborne",
     "genre": "Rock",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "reggae/MAGIC! - Rude (Official Video)-new.mp3": {
     "title": "Rude",
@@ -522,7 +531,8 @@
     "artist": "Madonna",
     "genre": "Anos 80 e 90",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "dance/Mr.President - Coco Jamboo (1996) [Official Video]-new.mp3": {
     "title": "Coco Jamboo",
@@ -612,14 +622,16 @@
     "artist": "Tears for Fears",
     "genre": "Anos 80 e 90",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "as melhores 80 e 90/Toni Braxton - Un-Break My Heart (Official HD Video).m4a": {
     "title": "Un-Break My Heart",
     "artist": "Toni Braxton",
     "genre": "Anos 80 e 90",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "dance/Vengaboys - Boom, Boom, Boom, Boom-new.mp3": {
     "title": "Boom, Boom, Boom, Boom!!",
@@ -724,14 +736,16 @@
     "artist": "Europe",
     "genre": "Rock",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/Foreigner - I Want To Know What Love Is (Official Music Video).m4a": {
     "title": "I Want to Know What Love Is",
     "artist": "Foreigner",
     "genre": "Rock",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/Goo Goo Dolls – Iris [Official Music Video] [4K Remaster].m4a": {
     "title": "Iris",
@@ -745,21 +759,24 @@
     "artist": "Metallica",
     "genre": "Rock",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/Nirvana - Smells Like Teen Spirit (Official Music Video).m4a": {
     "title": "Smells Like Teen Spirit",
     "artist": "Nirvana",
     "genre": "Rock",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "romanticas/Richard Marx - Right Here Waiting (Official Music Video).m4a": {
     "title": "Right Here Waiting",
     "artist": "Richard Marx",
     "genre": "Românticas",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/Skillet - Awake and Alive (Official Audio).m4a": {
     "title": "Awake and Alive",
@@ -780,14 +797,16 @@
     "artist": "Starship",
     "genre": "Anos 80 e 90",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/Survivor - Eye Of The Tiger (Official HD Video).m4a": {
     "title": "Eye of the Tiger",
     "artist": "Survivor",
     "genre": "Rock",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/skillet Hero.m4a": {
     "title": "Hero",
@@ -801,40 +820,46 @@
     "artist": "Frei Gilson",
     "genre": "Música Religiosa",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "religiosas/Deixa Deus sonhar em ti (com Bruna Ramos)   Frei Gilson ao vivo (360º).m4a": {
     "title": "Deixa Deus Sonhar em Ti (Ao Vivo)",
     "artist": "Frei Gilson feat. Bruna Ramos",
     "genre": "Música Religiosa",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "religiosas/Eu Seguirei (Ao Vivo).m4a": {
     "title": "Eu Seguirei (Ao Vivo)",
     "genre": "Música Religiosa",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "religiosas/Eu Te Levantarei.m4a": {
     "title": "Eu Te Levantarei",
     "genre": "Música Religiosa",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "religiosas/Terra Seca   DVD Não Vou Desistir   Fraternidade São João Paulo II.m4a": {
     "title": "Terra Seca (Ao Vivo)",
     "artist": "Fraternidade São João Paulo II",
     "genre": "Música Religiosa",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "religiosas/Tu és o centro (com Bruna Ramos)   Frei Gilson ao vivo (360º).m4a": {
     "title": "Tu És o Centro (Ao Vivo)",
     "artist": "Frei Gilson feat. Bruna Ramos",
     "genre": "Música Religiosa",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/AC DC - Back In Black (Official 4K Video).mp3": {
     "title": "Back in Black",
@@ -1144,7 +1169,8 @@
     "genre": "Summer EletroHits",
     "cover": "./assets/capas/genero-radio-hits.svg",
     "year": null,
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Summer EletroHits/08 Florida Inc. - Fuck It  (Summer Eletrohits 1).m4a": {
     "id": "summer-eletrohits-08-florida-inc-fuck-it-summer-eletrohits-1",
@@ -1162,7 +1188,8 @@
     "genre": "Summer EletroHits",
     "cover": "./assets/capas/genero-radio-hits.svg",
     "year": null,
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Summer EletroHits/Alex Gaudino Feat. Crystal Waters - Destination Calabria [4mJi7RHmJEg].mp3": {
     "id": "summer-eletrohits-alex-gaudino-feat-crystal-waters-destination-calabria-4mji7rhmjeg",
@@ -1180,7 +1207,8 @@
     "genre": "Summer EletroHits",
     "cover": "./assets/capas/genero-radio-hits.svg",
     "year": null,
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Summer EletroHits/Bob Sinclar ft. Gary Pine & Steve Edwards - Love Generation - Summer Eletrohits 3 (Extended Version).m4a": {
     "id": "summer-eletrohits-bob-sinclar-ft-gary-pine-steve-edwards-love-generation-summer-eletrohits-3-extended-version",
@@ -1189,7 +1217,8 @@
     "genre": "Summer EletroHits",
     "cover": "./assets/capas/genero-radio-hits.svg",
     "year": null,
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Summer EletroHits/CAROLINA MARQUEZ - The killer's song [Official video HD].m4a": {
     "id": "summer-eletrohits-carolina-marquez-the-killer-s-song-official-video-hd",
@@ -1243,7 +1272,8 @@
     "genre": "Summer EletroHits",
     "cover": "./assets/capas/genero-radio-hits.svg",
     "year": null,
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Summer EletroHits/Yves LaRock - Rise Up.m4a": {
     "id": "summer-eletrohits-yves-larock-rise-up",
@@ -1441,6 +1471,96 @@
     "artist": "Usher feat. Lil Jon & Ludacris",
     "genre": "Hip Hop",
     "year": 2004,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "dance/Gigi DAgostino - Bla Bla Bla.m4a": {
+    "title": "Bla Bla Bla",
+    "artist": "Gigi D'Agostino",
+    "genre": "Dance",
+    "year": 1999,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "dance/Gigi DAgostino e Albertino - Super.m4a": {
+    "title": "Super",
+    "artist": "Gigi D'Agostino & Albertino",
+    "genre": "Dance",
+    "year": 2001,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "dance/Gigi DAgostino - L Amour Toujours.m4a": {
+    "title": "L'Amour Toujours",
+    "artist": "Gigi D'Agostino",
+    "genre": "Dance",
+    "year": 1999,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "pop/Vanessa Carlton - A Thousand Miles.m4a": {
+    "title": "A Thousand Miles",
+    "artist": "Vanessa Carlton",
+    "genre": "Pop",
+    "year": 2002,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "pop/Kelly Clarkson - Because of You.m4a": {
+    "title": "Because of You",
+    "artist": "Kelly Clarkson",
+    "genre": "Pop",
+    "year": 2004,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "rock/The Calling - Wherever You Will Go.m4a": {
+    "title": "Wherever You Will Go",
+    "artist": "The Calling",
+    "genre": "Rock",
+    "year": 2001,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "dance/Corona - The Rhythm of the Night.m4a": {
+    "title": "The Rhythm of the Night",
+    "artist": "Corona",
+    "genre": "Dance",
+    "year": 1993,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "dance/Eiffel 65 - Blue.m4a": {
+    "title": "Blue (Da Ba Dee)",
+    "artist": "Eiffel 65",
+    "genre": "Dance",
+    "year": 1998,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "dance/Snap - Rhythm Is a Dancer.m4a": {
+    "title": "Rhythm Is a Dancer",
+    "artist": "Snap!",
+    "genre": "Dance",
+    "year": 1992,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "dance/Haddaway - What Is Love.m4a": {
+    "title": "What Is Love",
+    "artist": "Haddaway",
+    "genre": "Dance",
+    "year": 1993,
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false,
     "ecoUseOriginal": true
