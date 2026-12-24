@@ -591,7 +591,16 @@
     "title": "Run to Me",
     "genre": "Românticas",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "enabled": false
+  },
+  "romanticas/Run to Me.m4a": {
+    "title": "Run to Me",
+    "genre": "Românticas",
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "id": "romanticas-run-to-me-new",
+    "ecoUseOriginal": true
   },
   "as melhores 80 e 90/Sandra - Maria Magdalena (Official Video 1985)-new.mp3": {
     "title": "(I'll Never Be) Maria Magdalena",
@@ -721,7 +730,16 @@
     "title": "Glory of Love",
     "genre": "Românticas",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "enabled": false
+  },
+  "romanticas/Glory of Love.m4a": {
+    "title": "Glory of Love",
+    "genre": "Românticas",
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "id": "romanticas-glory-of-love-new",
+    "ecoUseOriginal": true
   },
   "dance/Ice MC - Think about the way [Official Video]-new.mp3": {
     "title": "Think About the Way",
@@ -1035,7 +1053,18 @@
     "genre": "Românticas",
     "year": 1987,
     "cover": "./assets/capas/genero-radio-hits.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "enabled": false
+  },
+  "romanticas/Eric Carmen - Hungry Eyes.m4a": {
+    "id": "eric-carmen-hungry-eyes-official-hd-video",
+    "title": "Hungry Eyes",
+    "artist": "Eric Carmen",
+    "genre": "Românticas",
+    "year": 1987,
+    "cover": "./assets/capas/genero-radio-hits.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/Europe - Carrie (Official Video).mp3": {
     "id": "europe-carrie-official-video",
