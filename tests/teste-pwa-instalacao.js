@@ -26,7 +26,9 @@ assert.match(builder,/app-version\.json/);
 assert.match(builder,/GITHUB_SHA/);
 assert.match(builder,/radiohits-revision/);
 assert.match(android,/setCacheMode\(WebSettings\.LOAD_DEFAULT\)/);
-assert.match(sw,/radio-hits-shell-v28/);
+assert.match(sw,/radio-hits-shell-v\d+/);
+assert.match(sw,/css\/premium\.css\?v=1/);
+assert.match(html,/css\/premium\.css\?v=1/);
 assert.match(sw,/js\/sleep-timer\.js\?v=1/);
 const listeners={},buttons={},reloads=[];
 function element(id){
@@ -57,4 +59,5 @@ assert.equal(element('pwa-install-banner').hidden,false);
  assert.equal(reloads.length,1,'aplicar apos pausa');
  console.log('PWA OK: instalacao, icones, revisao e atualizacao segura.');
 })().catch(e=>{console.error(e);process.exitCode=1});
+
 
