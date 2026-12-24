@@ -1564,5 +1564,32 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false,
     "ecoUseOriginal": true
+  },
+  "romanticas/Aerosmith - Cryin.m4a": {
+    "title": "Cryin'",
+    "artist": "Aerosmith",
+    "genre": "Românticas",
+    "year": 1993,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "romanticas/Celine Dion - My Heart Will Go On.m4a": {
+    "title": "My Heart Will Go On",
+    "artist": "Céline Dion",
+    "genre": "Românticas",
+    "year": 1997,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "romanticas/Savage Garden - Truly Madly Deeply.m4a": {
+    "title": "Truly Madly Deeply",
+    "artist": "Savage Garden",
+    "genre": "Românticas",
+    "year": 1997,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   }
 }
