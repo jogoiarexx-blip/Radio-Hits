@@ -199,6 +199,7 @@
   function playableTracks() { return state.tracks.filter(t => t.src && Number(t.duration) > 0); }
   const STATIONS = [
     {id:'hits', name:'Rádio Hits', subtitle:'Todos os estilos', genres:null},
+    {id:'sertanejo', name:'Rádio Sertanejo', subtitle:'Sertanejo de todas as épocas', genres:['Sertanejo']},
     {id:'flashback', name:'Flashback 80 e 90', subtitle:'Clássicos para recordar', genres:['Anos 80 e 90','Clássicos']},
     {id:'rock', name:'Rádio Rock', subtitle:'Guitarras e grandes sucessos', genres:['Rock']},
     {id:'hiphop', name:'Hip Hop & R&B', subtitle:'Batidas e vozes marcantes', genres:['Hip Hop']},
@@ -208,8 +209,8 @@
     {id:'romantica', name:'Rádio Romântica', subtitle:'Para ouvir com calma', genres:['Românticas']},
     {id:'brasil', name:'Brasil & Reggae', subtitle:'Sons brasileiros e reggae', genres:['MPB','Reggae']},
     {id:'pop', name:'Rádio Pop', subtitle:'Pop e sucessos', genres:['Pop']},
-    {id:'country', name:'Rádio Country', subtitle:'O melhor do country', genres:['Country']},
-    {id:'sertanejo', name:'Rádio Sertanejo', subtitle:'Sertanejo de todas as épocas', genres:['Sertanejo']}
+    {id:'country', name:'Rádio Country', subtitle:'O melhor do country', genres:['Country']}
+
   ];
   function stationDefinition() { return STATIONS.find(s => s.id === state.station) || STATIONS[0]; }
   function themedTracks(available, station) {
