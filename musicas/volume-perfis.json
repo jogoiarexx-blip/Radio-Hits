@@ -1776,15 +1776,6 @@
       "sampleSeconds": 35,
       "gainDb": 0.0
     },
-    "romanticas/Eric Carmen - Hungry Eyes (Official HD Video).mp3": {
-      "sha256": "5a79b3f2cc273f7b058f7efe231432b90110d03ccb8fafe36052c98d5467c198",
-      "lufs": -13.9,
-      "truePeakDbfs": -0.3,
-      "sampleSeconds": 35,
-      "gainDb": -0.4,
-      "djIntroSec": 0.0,
-      "djEnergyCueSec": 0.0
-    },
     "romanticas/Eric Carmen - Hungry Eyes.m4a": {
       "sha256": "d627bb1c8e1b4eef6cd50d037a87d1e1136c55b20017bd58e76e2b446507638c",
       "djIntroSec": 0.0,
@@ -1793,15 +1784,6 @@
       "truePeakDbfs": 0.2,
       "sampleSeconds": 35,
       "gainDb": -0.5
-    },
-    "romanticas/Glory of Love-new.mp3": {
-      "sha256": "dd8a387b90241c98254289e9d4f9f0b72d0eacab45b9340bd4707b6d03e2b5bd",
-      "lufs": -10.7,
-      "truePeakDbfs": 0.8,
-      "sampleSeconds": 35,
-      "gainDb": -3.6,
-      "djIntroSec": 0.0,
-      "djEnergyCueSec": 0.0
     },
     "romanticas/Glory of Love.m4a": {
       "sha256": "ba1f76752b571725f06a74a73b9a44d8280ebe505ec1d8e0b2af46befcc83eb0",
@@ -1820,15 +1802,6 @@
       "truePeakDbfs": 0.7,
       "sampleSeconds": 35,
       "gainDb": -3.4
-    },
-    "romanticas/Run to Me-new.mp3": {
-      "sha256": "cc22e6d39b1b42c14e8c0362b2a737ef8d3ea0f94cb720674f2751a0e4ae3a6b",
-      "lufs": -16,
-      "truePeakDbfs": -1.8,
-      "sampleSeconds": 35,
-      "gainDb": 0.0,
-      "djIntroSec": 0.0,
-      "djEnergyCueSec": 0.0
     },
     "romanticas/Run to Me.m4a": {
       "sha256": "b79f89c567cf02282d0cbdab83e093bcbfcba42536ed58339e47f71d5bd236a1",
