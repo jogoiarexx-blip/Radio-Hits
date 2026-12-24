@@ -13,7 +13,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.7,
+      "gainDb": -4.4,
       "loudnessLufs": -9.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -61,7 +61,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.3,
+      "gainDb": -2.0,
       "loudnessLufs": -12,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -93,7 +93,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -0.9,
+      "gainDb": -0.6,
       "loudnessLufs": -13.4,
       "djIntroSec": 2.82,
       "djEnergyCueSec": 4.85
@@ -109,7 +109,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.5,
+      "gainDb": -5.2,
       "loudnessLufs": -8.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -125,7 +125,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.6,
+      "gainDb": -4.3,
       "loudnessLufs": -9.7,
       "djIntroSec": 1.13,
       "djEnergyCueSec": 0.0
@@ -157,7 +157,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.0,
+      "gainDb": -4.7,
       "loudnessLufs": -9.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -205,7 +205,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.5,
+      "gainDb": -3.2,
       "loudnessLufs": -10.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -237,7 +237,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -2.8,
+      "gainDb": -2.5,
       "loudnessLufs": -11.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -253,7 +253,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -5.3,
+      "gainDb": -5.0,
       "loudnessLufs": -9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -269,7 +269,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -5.4,
+      "gainDb": -5.1,
       "loudnessLufs": -8.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 5.35
@@ -285,7 +285,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -2.7,
+      "gainDb": -2.4,
       "loudnessLufs": -11.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 18.35
@@ -301,7 +301,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -2.1,
+      "gainDb": -1.8,
       "loudnessLufs": -12.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 22.35
@@ -317,7 +317,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -1.2,
+      "gainDb": -0.9,
       "loudnessLufs": -13.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -333,7 +333,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -1.9,
+      "gainDb": -1.6,
       "loudnessLufs": -12.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -349,7 +349,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -3.6,
+      "gainDb": -3.3,
       "loudnessLufs": -10.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 11.35
@@ -365,7 +365,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -2.3,
+      "gainDb": -2.0,
       "loudnessLufs": -12,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -381,7 +381,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -2.6,
+      "gainDb": -2.3,
       "loudnessLufs": -11.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -397,7 +397,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -1.0,
+      "gainDb": -0.7,
       "loudnessLufs": -13.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -413,7 +413,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -2.2,
+      "gainDb": -1.9,
       "loudnessLufs": -12.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 11.35
@@ -429,7 +429,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -3.5,
+      "gainDb": -3.2,
       "loudnessLufs": -10.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -445,7 +445,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -3.5,
+      "gainDb": -3.2,
       "loudnessLufs": -10.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -461,7 +461,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -3.5,
+      "gainDb": -3.2,
       "loudnessLufs": -10.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -477,7 +477,7 @@
       "cover": "./assets/capas/genero-malhacao.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -3.6,
+      "gainDb": -3.3,
       "loudnessLufs": -10.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -493,7 +493,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.9,
+      "gainDb": -5.6,
       "loudnessLufs": -8.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -509,7 +509,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.9,
+      "gainDb": -4.6,
       "loudnessLufs": -9.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -525,7 +525,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.7,
+      "gainDb": -4.4,
       "loudnessLufs": -9.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -541,7 +541,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.3,
+      "gainDb": -7.0,
       "loudnessLufs": -7,
       "djIntroSec": 0.94,
       "djEnergyCueSec": 0.0
@@ -573,7 +573,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.1,
+      "gainDb": -5.8,
       "loudnessLufs": -8.2,
       "djIntroSec": 1.14,
       "djEnergyCueSec": 15.85
@@ -589,7 +589,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.2,
+      "gainDb": -6.9,
       "loudnessLufs": -7.1,
       "djIntroSec": 2.86,
       "djEnergyCueSec": 0.0
@@ -621,7 +621,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.2,
+      "gainDb": -1.9,
       "loudnessLufs": -12.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -637,7 +637,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.7,
+      "gainDb": -3.4,
       "loudnessLufs": -10.6,
       "djIntroSec": 3.54,
       "djEnergyCueSec": 0.0
@@ -669,7 +669,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.9,
+      "gainDb": -4.6,
       "loudnessLufs": -9.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -685,7 +685,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.0,
+      "gainDb": -2.7,
       "loudnessLufs": -11.3,
       "djIntroSec": 2.58,
       "djEnergyCueSec": 0.0
@@ -701,7 +701,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.2,
+      "gainDb": -5.9,
       "loudnessLufs": -8.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -717,7 +717,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.0,
+      "gainDb": -3.7,
       "loudnessLufs": -10.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -733,7 +733,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -0.6,
+      "gainDb": -0.3,
       "loudnessLufs": -13.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 15.85
@@ -749,7 +749,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.3,
+      "gainDb": -4.0,
       "loudnessLufs": -10,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -765,7 +765,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.0,
+      "gainDb": -5.7,
       "loudnessLufs": -8.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -781,7 +781,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.2,
+      "gainDb": -4.9,
       "loudnessLufs": -9.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -797,7 +797,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.0,
+      "gainDb": -6.7,
       "loudnessLufs": -7.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 10.35
@@ -813,7 +813,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.3,
+      "gainDb": -6.0,
       "loudnessLufs": -8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -829,7 +829,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.1,
+      "gainDb": -3.8,
       "loudnessLufs": -10.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 22.35
@@ -845,7 +845,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.7,
+      "gainDb": -4.4,
       "loudnessLufs": -9.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -861,7 +861,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.6,
+      "gainDb": -4.3,
       "loudnessLufs": -9.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -877,7 +877,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.2,
+      "gainDb": -4.9,
       "loudnessLufs": -9.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -893,7 +893,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.0,
+      "gainDb": -6.7,
       "loudnessLufs": -7.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 5.85
@@ -909,7 +909,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.4,
+      "gainDb": -5.1,
       "loudnessLufs": -8.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 6.35
@@ -925,7 +925,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.7,
+      "gainDb": -4.4,
       "loudnessLufs": -9.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -957,7 +957,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -1.2,
+      "gainDb": -0.9,
       "loudnessLufs": -13.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -973,7 +973,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -1.6,
+      "gainDb": -1.3,
       "loudnessLufs": -12.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -983,13 +983,13 @@
       "title": "I'm Yours",
       "artist": "Jason Mraz",
       "genre": "Pop",
-      "duration": 221.808,
-      "src": "./musicas/pop/Jason%20Mraz%20-%20I%27m%20Yours%20%28Official%20Video%29%20%5B4K%20Remaster%5D-new.mp3",
-      "lowSrc": "./musicas/pop/Jason%20Mraz%20-%20I%27m%20Yours%20%28Official%20Video%29%20%5B4K%20Remaster%5D-new.mp3",
+      "duration": 221.795,
+      "src": "./musicas/pop/Jason%20Mraz%20-%20Im%20Yours.m4a",
+      "lowSrc": "./musicas/pop/Jason%20Mraz%20-%20Im%20Yours.m4a",
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -1.5,
+      "gainDb": -1.2,
       "loudnessLufs": -12.8,
       "djIntroSec": 1.05,
       "djEnergyCueSec": 0.0
@@ -1005,7 +1005,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.8,
+      "gainDb": -3.5,
       "loudnessLufs": -10.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1021,7 +1021,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.2,
+      "gainDb": -4.9,
       "loudnessLufs": -9.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1053,7 +1053,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.6,
+      "gainDb": -2.3,
       "loudnessLufs": -11.7,
       "djIntroSec": 1.64,
       "djEnergyCueSec": 0.0
@@ -1085,7 +1085,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.8,
+      "gainDb": -2.5,
       "loudnessLufs": -11.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1095,14 +1095,14 @@
       "title": "Those Eyes",
       "artist": "New West",
       "genre": "Pop",
-      "duration": 274.824,
-      "src": "./musicas/pop/New%20West%20-%20Those%20Eyes%20%28Lyrics%29-new.mp3",
-      "lowSrc": "./musicas/pop/New%20West%20-%20Those%20Eyes%20%28Lyrics%29-new.mp3",
+      "duration": 274.806,
+      "src": "./musicas/pop/New%20West%20-%20Those%20Eyes.m4a",
+      "lowSrc": "./musicas/pop/New%20West%20-%20Those%20Eyes.m4a",
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.2,
-      "loudnessLufs": -9.1,
+      "gainDb": -4.8,
+      "loudnessLufs": -9.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1117,7 +1117,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.1,
+      "gainDb": -4.8,
       "loudnessLufs": -9.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1149,7 +1149,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.8,
+      "gainDb": -2.5,
       "loudnessLufs": -11.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1181,7 +1181,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.5,
+      "gainDb": -2.2,
       "loudnessLufs": -11.8,
       "djIntroSec": 0.8,
       "djEnergyCueSec": 0.0
@@ -1197,7 +1197,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -1.2,
+      "gainDb": -0.9,
       "loudnessLufs": -13.1,
       "djIntroSec": 2.3,
       "djEnergyCueSec": 0.0
@@ -1245,7 +1245,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.0,
+      "gainDb": -4.7,
       "loudnessLufs": -9.3,
       "djIntroSec": 3.49,
       "djEnergyCueSec": 0.0
@@ -1277,7 +1277,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.0,
+      "gainDb": -5.7,
       "loudnessLufs": -8.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 6.35
@@ -1293,7 +1293,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.1,
+      "gainDb": -5.8,
       "loudnessLufs": -8.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1325,7 +1325,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.5,
+      "gainDb": -3.2,
       "loudnessLufs": -10.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1341,7 +1341,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.7,
+      "gainDb": -2.4,
       "loudnessLufs": -11.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1373,7 +1373,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.4,
+      "gainDb": -4.1,
       "loudnessLufs": -9.9,
       "djIntroSec": 0.83,
       "djEnergyCueSec": 0.0
@@ -1389,7 +1389,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -1.0,
+      "gainDb": -0.7,
       "loudnessLufs": -13.3,
       "djIntroSec": 0.76,
       "djEnergyCueSec": 8.35
@@ -1405,7 +1405,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -1.4,
+      "gainDb": -1.1,
       "loudnessLufs": -12.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1421,7 +1421,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.0,
+      "gainDb": -1.7,
       "loudnessLufs": -12.3,
       "djIntroSec": 2.34,
       "djEnergyCueSec": 0.0
@@ -1437,7 +1437,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.6,
+      "gainDb": -3.3,
       "loudnessLufs": -10.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1453,7 +1453,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.9,
+      "gainDb": -7.6,
       "loudnessLufs": -6.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1517,7 +1517,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.4,
+      "gainDb": -2.1,
       "loudnessLufs": -11.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1549,7 +1549,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.7,
+      "gainDb": -6.4,
       "loudnessLufs": -7.6,
       "djIntroSec": 0.94,
       "djEnergyCueSec": 6.85
@@ -1565,7 +1565,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.5,
+      "gainDb": -3.2,
       "loudnessLufs": -10.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1581,7 +1581,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.2,
+      "gainDb": -5.9,
       "loudnessLufs": -8.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1597,7 +1597,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.7,
+      "gainDb": -5.4,
       "loudnessLufs": -8.6,
       "djIntroSec": 1.07,
       "djEnergyCueSec": 0.0
@@ -1629,7 +1629,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.2,
+      "gainDb": -1.9,
       "loudnessLufs": -12.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 9.35
@@ -1645,7 +1645,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -8.4,
+      "gainDb": -8.1,
       "loudnessLufs": -5.9,
       "djIntroSec": 1.8,
       "djEnergyCueSec": 0.0
@@ -1661,7 +1661,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.0,
+      "gainDb": -3.7,
       "loudnessLufs": -10.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1677,7 +1677,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.8,
+      "gainDb": -3.5,
       "loudnessLufs": -10.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1693,7 +1693,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.5,
+      "gainDb": -7.2,
       "loudnessLufs": -6.8,
       "djIntroSec": 0.74,
       "djEnergyCueSec": 0.0
@@ -1709,7 +1709,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.5,
+      "gainDb": -6.2,
       "loudnessLufs": -7.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1725,7 +1725,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.6,
+      "gainDb": -6.3,
       "loudnessLufs": -7.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1741,7 +1741,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.4,
+      "gainDb": -3.1,
       "loudnessLufs": -10.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1757,7 +1757,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.3,
+      "gainDb": -5.0,
       "loudnessLufs": -9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 4.85
@@ -1773,7 +1773,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.7,
+      "gainDb": -7.4,
       "loudnessLufs": -6.6,
       "djIntroSec": 0.81,
       "djEnergyCueSec": 18.85
@@ -1789,7 +1789,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.8,
+      "gainDb": -6.5,
       "loudnessLufs": -7.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1837,7 +1837,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.9,
+      "gainDb": -7.6,
       "loudnessLufs": -6.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1853,7 +1853,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.5,
+      "gainDb": -6.2,
       "loudnessLufs": -7.8,
       "djIntroSec": 1.16,
       "djEnergyCueSec": 22.85
@@ -1869,7 +1869,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -0.3,
+      "gainDb": 0.0,
       "loudnessLufs": -14,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 22.85
@@ -1885,7 +1885,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.6,
+      "gainDb": -2.3,
       "loudnessLufs": -11.7,
       "djIntroSec": 1.01,
       "djEnergyCueSec": 0.0
@@ -1901,7 +1901,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.4,
+      "gainDb": -4.1,
       "loudnessLufs": -9.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1917,7 +1917,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.0,
+      "gainDb": -6.7,
       "loudnessLufs": -7.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1933,7 +1933,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.2,
+      "gainDb": -1.9,
       "loudnessLufs": -12.1,
       "djIntroSec": 0.95,
       "djEnergyCueSec": 0.0
@@ -1949,7 +1949,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.3,
+      "gainDb": -7.0,
       "loudnessLufs": -7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 16.85
@@ -1965,7 +1965,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.1,
+      "gainDb": -1.8,
       "loudnessLufs": -12.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -1981,7 +1981,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.3,
+      "gainDb": -6.0,
       "loudnessLufs": -8,
       "djIntroSec": 1.53,
       "djEnergyCueSec": 0.0
@@ -1992,12 +1992,12 @@
       "artist": "The Chainsmokers & Coldplay",
       "genre": "Pop",
       "duration": 247.176,
-      "src": "./musicas/pop/The%20Chainsmokers%20Coldplay%20-%20Something%20Just%20Like%20This%20%28Official%20Lyric%20Video%29.mp3",
-      "lowSrc": "./musicas/pop/The%20Chainsmokers%20Coldplay%20-%20Something%20Just%20Like%20This%20%28Official%20Lyric%20Video%29.mp3",
+      "src": "./musicas/pop/The%20Chainsmokers%20Coldplay%20-%20Something%20Just%20Like%20This.m4a",
+      "lowSrc": "./musicas/pop/The%20Chainsmokers%20Coldplay%20-%20Something%20Just%20Like%20This.m4a",
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.5,
+      "gainDb": -6.2,
       "loudnessLufs": -7.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2029,7 +2029,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -2.3,
+      "gainDb": -2.0,
       "loudnessLufs": -12,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2045,7 +2045,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.7,
+      "gainDb": -7.4,
       "loudnessLufs": -6.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2061,7 +2061,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.2,
+      "gainDb": -4.9,
       "loudnessLufs": -9.1,
       "djIntroSec": 0.99,
       "djEnergyCueSec": 0.0
@@ -2109,7 +2109,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 1987,
       "downloadAllowed": false,
-      "gainDb": -0.4,
+      "gainDb": -0.1,
       "loudnessLufs": -13.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2125,7 +2125,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 1986,
       "downloadAllowed": false,
-      "gainDb": -1.9,
+      "gainDb": -1.6,
       "loudnessLufs": -12.4,
       "djIntroSec": 1.49,
       "djEnergyCueSec": 0.0
@@ -2221,7 +2221,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 1981,
       "downloadAllowed": false,
-      "gainDb": -3.6,
+      "gainDb": -3.3,
       "loudnessLufs": -10.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2285,7 +2285,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2013,
       "downloadAllowed": false,
-      "gainDb": -7.5,
+      "gainDb": -7.2,
       "loudnessLufs": -6.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2333,7 +2333,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -6.1,
+      "gainDb": -5.8,
       "loudnessLufs": -8.2,
       "djIntroSec": 0.88,
       "djEnergyCueSec": 0.0
@@ -2349,7 +2349,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -4.8,
+      "gainDb": -4.5,
       "loudnessLufs": -9.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2365,7 +2365,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -1.6,
+      "gainDb": -1.3,
       "loudnessLufs": -12.7,
       "djIntroSec": 1.42,
       "djEnergyCueSec": 5.35
@@ -2381,7 +2381,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -5.0,
+      "gainDb": -4.7,
       "loudnessLufs": -9.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2397,7 +2397,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -4.0,
+      "gainDb": -3.7,
       "loudnessLufs": -10.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 12.85
@@ -2413,7 +2413,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -3.3,
+      "gainDb": -3.0,
       "loudnessLufs": -11.0,
       "djIntroSec": 1.5,
       "djEnergyCueSec": 8.35
@@ -2429,7 +2429,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -6.4,
+      "gainDb": -6.1,
       "loudnessLufs": -7.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2445,7 +2445,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -0.7,
+      "gainDb": -0.4,
       "loudnessLufs": -13.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2461,7 +2461,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -4.7,
+      "gainDb": -4.4,
       "loudnessLufs": -9.6,
       "djIntroSec": 5.68,
       "djEnergyCueSec": 5.85
@@ -2477,7 +2477,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -4.2,
+      "gainDb": -3.9,
       "loudnessLufs": -10.1,
       "djIntroSec": 2.3,
       "djEnergyCueSec": 0.0
@@ -2493,7 +2493,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -7.1,
+      "gainDb": -6.8,
       "loudnessLufs": -7.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2509,7 +2509,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -6.0,
+      "gainDb": -5.7,
       "loudnessLufs": -8.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2541,7 +2541,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": null,
       "downloadAllowed": false,
-      "gainDb": -5.0,
+      "gainDb": -4.7,
       "loudnessLufs": -9.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2573,7 +2573,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.4,
+      "gainDb": -4.1,
       "loudnessLufs": -9.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2605,7 +2605,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -5.0,
+      "gainDb": -4.7,
       "loudnessLufs": -9.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2637,7 +2637,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -6.0,
+      "gainDb": -5.7,
       "loudnessLufs": -8.3,
       "djIntroSec": 0.86,
       "djEnergyCueSec": 0.0
@@ -2653,7 +2653,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.7,
+      "gainDb": -7.4,
       "loudnessLufs": -6.6,
       "djIntroSec": 0.83,
       "djEnergyCueSec": 0.0
@@ -2669,7 +2669,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -9.1,
+      "gainDb": -8.8,
       "loudnessLufs": -5.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2685,7 +2685,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.3,
+      "gainDb": -4.0,
       "loudnessLufs": -10.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2701,7 +2701,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.5,
+      "gainDb": -4.2,
       "loudnessLufs": -9.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2717,7 +2717,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -3.7,
+      "gainDb": -3.4,
       "loudnessLufs": -10.6,
       "djIntroSec": 1.11,
       "djEnergyCueSec": 0.0
@@ -2733,7 +2733,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -7.2,
+      "gainDb": -6.9,
       "loudnessLufs": -7.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2749,7 +2749,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -8.1,
+      "gainDb": -7.8,
       "loudnessLufs": -6.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 8.35
@@ -2765,7 +2765,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2026,
       "downloadAllowed": false,
-      "gainDb": -4.8,
+      "gainDb": -4.5,
       "loudnessLufs": -9.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2781,7 +2781,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 1985,
       "downloadAllowed": false,
-      "gainDb": -3.7,
+      "gainDb": -3.4,
       "loudnessLufs": -10.6,
       "djIntroSec": 2.96,
       "djEnergyCueSec": 0.0
@@ -2797,7 +2797,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 1984,
       "downloadAllowed": false,
-      "gainDb": -1.3,
+      "gainDb": -1.0,
       "loudnessLufs": -13.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2829,7 +2829,7 @@
       "cover": "./assets/capas/genero-80-90.svg",
       "year": 1988,
       "downloadAllowed": false,
-      "gainDb": -3.2,
+      "gainDb": -2.9,
       "loudnessLufs": -11.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2877,7 +2877,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -7.8,
+      "gainDb": -7.5,
       "loudnessLufs": -6.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 9.85
@@ -2893,7 +2893,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2005,
       "downloadAllowed": false,
-      "gainDb": -2.9,
+      "gainDb": -2.6,
       "loudnessLufs": -11.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 4.35
@@ -2909,7 +2909,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2003,
       "downloadAllowed": false,
-      "gainDb": -5.2,
+      "gainDb": -4.9,
       "loudnessLufs": -9.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2925,7 +2925,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2005,
       "downloadAllowed": false,
-      "gainDb": -5.3,
+      "gainDb": -5.0,
       "loudnessLufs": -9.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2941,7 +2941,7 @@
       "cover": "./assets/capas/genero-hiphop.svg",
       "year": 2004,
       "downloadAllowed": false,
-      "gainDb": -3.6,
+      "gainDb": -3.3,
       "loudnessLufs": -10.7,
       "djIntroSec": 1.62,
       "djEnergyCueSec": 0.0
@@ -2957,7 +2957,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 1999,
       "downloadAllowed": false,
-      "gainDb": -4.6,
+      "gainDb": -4.3,
       "loudnessLufs": -9.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2973,7 +2973,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2001,
       "downloadAllowed": false,
-      "gainDb": -6.0,
+      "gainDb": -5.7,
       "loudnessLufs": -8.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -2989,7 +2989,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 1999,
       "downloadAllowed": false,
-      "gainDb": -3.7,
+      "gainDb": -3.4,
       "loudnessLufs": -10.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -3005,7 +3005,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2002,
       "downloadAllowed": false,
-      "gainDb": -7.2,
+      "gainDb": -6.9,
       "loudnessLufs": -7.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -3021,7 +3021,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2004,
       "downloadAllowed": false,
-      "gainDb": -5.7,
+      "gainDb": -5.4,
       "loudnessLufs": -8.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -3037,7 +3037,7 @@
       "cover": "./assets/capas/genero-rock.svg",
       "year": 2001,
       "downloadAllowed": false,
-      "gainDb": -6.5,
+      "gainDb": -6.2,
       "loudnessLufs": -7.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -3069,7 +3069,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 1998,
       "downloadAllowed": false,
-      "gainDb": -2.2,
+      "gainDb": -1.9,
       "loudnessLufs": -12.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -3101,7 +3101,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 1993,
       "downloadAllowed": false,
-      "gainDb": -2.2,
+      "gainDb": -1.9,
       "loudnessLufs": -12.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -3117,7 +3117,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 1993,
       "downloadAllowed": false,
-      "gainDb": -3.8,
+      "gainDb": -3.5,
       "loudnessLufs": -10.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -3149,7 +3149,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 1997,
       "downloadAllowed": false,
-      "gainDb": -2.4,
+      "gainDb": -2.1,
       "loudnessLufs": -11.9,
       "djIntroSec": 1.2,
       "djEnergyCueSec": 0.0
@@ -3181,7 +3181,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2024,
       "downloadAllowed": false,
-      "gainDb": -0.4,
+      "gainDb": -0.1,
       "loudnessLufs": -13.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -3197,7 +3197,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2016,
       "downloadAllowed": false,
-      "gainDb": -6.3,
+      "gainDb": -6.0,
       "loudnessLufs": -8.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -3213,7 +3213,7 @@
       "cover": "./assets/capas/genero-radio-hits.svg",
       "year": 2018,
       "downloadAllowed": false,
-      "gainDb": -3.9,
+      "gainDb": -3.6,
       "loudnessLufs": -10.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
@@ -4023,7 +4023,7 @@
     "rock-crowded-house-don-t-dream-it-s-over-official-music-video-new"
   ],
   "radioSchedule": {
-    "revision": "a8bb607448bfe7f9",
+    "revision": "2e066d89131d1642",
     "epochMs": 1767225600000,
     "strategy": "curadoria-deterministica-v1",
     "songCount": 201,
