@@ -30,17 +30,39 @@
   let listener = null;
   const absolute = (source) => new URL(source, document.baseURI).href;
   const notify = (event) => { if (listener) listener(event); };
+  // Reconhece downloads feitos antes de mover o sertanejo, sem baixar novamente.
+  const OLD_SERTANEJO = '/Radio-Hits/musicas/sertanejo/';
+  const NEW_SERTANEJO = '/playlist-radio-hits/sertanejo/';
+  function migratedUrl(source, from, to) {
+    try {
+      const url = new URL(source, document.baseURI), base = new URL(document.baseURI);
+      if (url.origin !== base.origin || !url.pathname.startsWith(from) || url.search || url.hash) return null;
+      const tail = url.pathname.slice(from.length);
+      if (!tail || tail.includes('/') || /%2f|%5c/i.test(tail)) return null;
+      return new URL(to + tail, base.origin).href;
+    } catch (_) { return null; }
+  }
+  const previousSource = source => migratedUrl(source, NEW_SERTANEJO, OLD_SERTANEJO);
+  function includeMovedSources(sources) {
+    const result = new Set(sources);
+    for (const url of sources) {
+      const moved = migratedUrl(url, OLD_SERTANEJO, NEW_SERTANEJO);
+      if (moved) result.add(moved);
+    }
+    return result;
+  }
+
   async function cacheOpen() {
     if (!('caches' in window)) throw Error('Armazenamento offline indisponível neste navegador.');
     return caches.open(CACHE);
   }
   async function list() {
     if (isNative) {
-      try { return new Set(JSON.parse(await window.RadioHitsAndroid.listDownloads())); }
+      try { return includeMovedSources(JSON.parse(await window.RadioHitsAndroid.listDownloads())); }
       catch (_) { return new Set(); }
     }
     const store = await cacheOpen();
-    return new Set((await store.keys()).map(request => request.url));
+    return includeMovedSources((await store.keys()).map(request => request.url));
   }
   const isCatalogAudio = (source) => {
     try {
@@ -148,6 +170,8 @@
     } else {
       const store = await cacheOpen();
       await store.delete(url);
+      const old = previousSource(url);
+      if (old) await store.delete(old);
       if (blobURLs.has(url)) {
         const objectURL = blobURLs.get(url);
         URL.revokeObjectURL(objectURL);
@@ -164,7 +188,7 @@
     if (pendingSources.has(url)) return pendingSources.get(url);
     const promise = (async () => {
       const store = await cacheOpen();
-      const response = await store.match(url);
+      const response = await store.match(url) || (previousSource(url) && await store.match(previousSource(url)));
       if (!response) return url;
       const blob = await response.blob();
       if (!blob.size) throw Error('Arquivo offline vazio.');

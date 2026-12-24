@@ -62,6 +62,13 @@ const external={id:'qa-audio-externo',src:'../playlist-radio-hits/sertanejo/test
     assert.ok(progress.includes(100),'Progresso não concluiu');
   }
   assert.equal(calls.length,3,'Devem ocorrer somente downloads explícitos');
+  const oldUrl='https://jogoiarexx-blip.github.io/Radio-Hits/musicas/sertanejo/antiga.m4a';
+  const moved={id:'migrada',src:'../playlist-radio-hits/sertanejo/antiga.m4a'};
+  await fakeCache.put(oldUrl,new Response(new Uint8Array([1,2,3])));
+  assert.ok((await offline.list()).has(offline.absolute(moved.src)),'Download antigo precisa aparecer na nova origem');
+  assert.ok((await offline.playableSource(moved)).startsWith('blob:'),'Download antigo deve tocar sem rede');
+  await offline.remove(moved);
+  assert.ok(!(await fakeCache.match(oldUrl)),'Excluir download migrado deve remover a cópia anterior');
   await offline.remove(commercial);
   assert.ok(!(await offline.list()).has(offline.absolute(commercial.src)),'Remoção não funcionou');
   const app=fs.readFileSync(path.join(__dirname,'../js/app.js'),'utf8');

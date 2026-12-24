@@ -87,10 +87,22 @@ final class OfflineStore {
         return new File(directory, key(url) + ext);
     }
 
+    private static String previousSertanejoUrl(String url) {
+        if (!validUrl(url)) return null;
+        String path = Uri.parse(url).getEncodedPath();
+        String current = "/playlist-radio-hits/sertanejo/";
+        if (path == null || !path.startsWith(current)) return null;
+        return "https://jogoiarexx-blip.github.io/Radio-Hits/musicas/sertanejo/" + path.substring(current.length());
+    }
+
     static File saved(Context ctx, String url) {
         if (!validUrl(url)) return null;
         File candidate = file(ctx, url);
-        return candidate.isFile() && candidate.length() > 0 ? candidate : null;
+        if (candidate.isFile() && candidate.length() > 0) return candidate;
+        String old = previousSertanejoUrl(url);
+        if (old == null) return null;
+        File previous = file(ctx, old);
+        return previous.isFile() && previous.length() > 0 ? previous : null;
     }
 
     static String list(Context ctx) {
@@ -105,6 +117,12 @@ final class OfflineStore {
 
     static void delete(Context ctx, String url) {
         if (!validUrl(url)) return;
+        deleteOne(ctx,url);
+        String old = previousSertanejoUrl(url);
+        if (old != null) deleteOne(ctx,old);
+    }
+
+    private static void deleteOne(Context ctx, String url) {
         File target=file(ctx,url);
         if(target.exists()) target.delete();
         new File(target.getAbsolutePath()+".part").delete();
