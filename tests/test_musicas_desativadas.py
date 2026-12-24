@@ -24,6 +24,10 @@ for filename in demos:
 disabled={filename for filename, info in meta.items()
           if isinstance(info,dict) and info.get("enabled") is False}
 assert {filename for filename in demos if (music/filename).is_file()}.issubset(disabled)
+for filename in disabled:
+    assert './musicas/'+filename not in sources, 'Faixa desativada voltou ao catálogo: '+filename
+    if (root/'dist').is_dir():
+        assert not (root/'dist'/'musicas'/filename).exists(), 'Faixa desativada foi publicada: '+filename
 active=[t for t in tracks if not t.get("isJingle")]
 assert len(active)>=150, "Biblioteca principal foi reduzida por engano"
 assert all(t.get("artist")!="Pulso Originals" for t in active), "Faixa demonstrativa ainda visivel"

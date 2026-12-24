@@ -1614,7 +1614,8 @@
     "year": 2023,
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false,
-    "ecoUseOriginal": true
+    "ecoUseOriginal": true,
+    "enabled": false
   },
   "country/Aint-No-Love-In-Oklahoma-AAC128.m4a": {
     "title": "Ain't No Love in Oklahoma",
