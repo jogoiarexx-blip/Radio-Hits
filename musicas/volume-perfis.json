@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "EBU R128 35s central; apenas atenuação",
-  "targetLufs": -14.3,
+  "targetLufs": -13.7,
   "tracks": {
     "Hip Hop/50 Cent - Candy Shop.m4a": {
       "sha256": "99797e7c6eea822751b612766069804b9773169943972c9042f81edeff04e1ff",
@@ -10,14 +10,14 @@
       "lufs": -11.4,
       "truePeakDbfs": -0.3,
       "sampleSeconds": 35,
-      "gainDb": -2.9
+      "gainDb": -2.3
     },
     "Hip Hop/Akon - Smack That (feat. Eminem).mp3": {
       "sha256": "dd66c9854f6a6dbe8e3aa18d3958b6752249dd98fa5f787030cebeccfc958f33",
       "lufs": -9.4,
       "truePeakDbfs": 1.9,
       "sampleSeconds": 35,
-      "gainDb": -4.9,
+      "gainDb": -4.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -26,7 +26,7 @@
       "lufs": -11.3,
       "truePeakDbfs": -0.5,
       "sampleSeconds": 35,
-      "gainDb": -3.0,
+      "gainDb": -2.4,
       "djIntroSec": 2.58,
       "djEnergyCueSec": 3.85
     },
@@ -35,7 +35,7 @@
       "lufs": -8.1,
       "truePeakDbfs": 3.2,
       "sampleSeconds": 35,
-      "gainDb": -6.2,
+      "gainDb": -5.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -44,7 +44,7 @@
       "lufs": -10.3,
       "truePeakDbfs": 1.5,
       "sampleSeconds": 35,
-      "gainDb": -4.0,
+      "gainDb": -3.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -53,7 +53,7 @@
       "lufs": -13.7,
       "truePeakDbfs": -1.5,
       "sampleSeconds": 35,
-      "gainDb": -0.6,
+      "gainDb": 0.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 15.85
     },
@@ -62,7 +62,7 @@
       "lufs": -10,
       "truePeakDbfs": 1.5,
       "sampleSeconds": 35,
-      "gainDb": -4.3,
+      "gainDb": -3.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -71,7 +71,7 @@
       "lufs": -8.3,
       "truePeakDbfs": 2.8,
       "sampleSeconds": 35,
-      "gainDb": -6.0,
+      "gainDb": -5.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -80,7 +80,7 @@
       "lufs": -9.1,
       "truePeakDbfs": 1.6,
       "sampleSeconds": 35,
-      "gainDb": -5.2,
+      "gainDb": -4.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -89,7 +89,7 @@
       "lufs": -7.3,
       "truePeakDbfs": 1.1,
       "sampleSeconds": 35,
-      "gainDb": -7.0,
+      "gainDb": -6.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 10.35
     },
@@ -98,7 +98,7 @@
       "lufs": -8,
       "truePeakDbfs": 1.4,
       "sampleSeconds": 35,
-      "gainDb": -6.3,
+      "gainDb": -5.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -107,7 +107,7 @@
       "lufs": -10.2,
       "truePeakDbfs": 1.8,
       "sampleSeconds": 35,
-      "gainDb": -4.1,
+      "gainDb": -3.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 22.35
     },
@@ -118,14 +118,14 @@
       "lufs": -9.1,
       "truePeakDbfs": 0.5,
       "sampleSeconds": 35,
-      "gainDb": -5.2
+      "gainDb": -4.6
     },
     "Hip Hop/Ridin' [F_TuSBUXgmE].mp3": {
       "sha256": "47fbf8fd38a8c065bbaec80e3612afe870aa12d0e704ac5f6082bb2b99cf1c12",
       "lufs": -9.6,
       "truePeakDbfs": 3,
       "sampleSeconds": 35,
-      "gainDb": -4.7,
+      "gainDb": -4.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -134,7 +134,7 @@
       "lufs": -9.7,
       "truePeakDbfs": 2.4,
       "sampleSeconds": 35,
-      "gainDb": -4.6,
+      "gainDb": -4.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -145,14 +145,14 @@
       "lufs": -9.0,
       "truePeakDbfs": 1.6,
       "sampleSeconds": 35,
-      "gainDb": -5.3
+      "gainDb": -4.7
     },
     "Hip Hop/The Real Slim Shady.m4a": {
       "sha256": "63e32d99ca2d8470e3f4425f845c33e286a009fa6ee55e279a2a42223ee96381",
       "lufs": -9.1,
       "truePeakDbfs": 1.5,
       "sampleSeconds": 35,
-      "gainDb": -5.2,
+      "gainDb": -4.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -161,7 +161,7 @@
       "lufs": -7.3,
       "truePeakDbfs": 1.4,
       "sampleSeconds": 35,
-      "gainDb": -7.0,
+      "gainDb": -6.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 5.85
     },
@@ -172,14 +172,14 @@
       "lufs": -10.7,
       "truePeakDbfs": -0.1,
       "sampleSeconds": 35,
-      "gainDb": -3.6
+      "gainDb": -3.0
     },
     "Hip Hop/What Goes Around..._...Comes Around (Interlude) [bxBiTm7vtCs].mp3": {
       "sha256": "e68a74bde7043a1d612850f1ac9a5416552a1b320ce26e5e14db57d13939b9fe",
       "lufs": -8.9,
       "truePeakDbfs": 2.9,
       "sampleSeconds": 35,
-      "gainDb": -5.4,
+      "gainDb": -4.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 6.35
     },
@@ -188,7 +188,7 @@
       "lufs": -9.6,
       "truePeakDbfs": 1.7,
       "sampleSeconds": 35,
-      "gainDb": -4.7,
+      "gainDb": -4.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -197,7 +197,7 @@
       "lufs": -8.2,
       "truePeakDbfs": 1.2,
       "sampleSeconds": 35,
-      "gainDb": -6.1,
+      "gainDb": -5.5,
       "djIntroSec": 0.88,
       "djEnergyCueSec": 0.0
     },
@@ -206,7 +206,7 @@
       "lufs": -9.5,
       "truePeakDbfs": 0.5,
       "sampleSeconds": 35,
-      "gainDb": -4.8,
+      "gainDb": -4.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -215,7 +215,7 @@
       "lufs": -12.7,
       "truePeakDbfs": -0.6,
       "sampleSeconds": 35,
-      "gainDb": -1.6,
+      "gainDb": -1.0,
       "djIntroSec": 1.42,
       "djEnergyCueSec": 5.35
     },
@@ -224,7 +224,7 @@
       "lufs": -9.3,
       "truePeakDbfs": 0.8,
       "sampleSeconds": 35,
-      "gainDb": -5.0,
+      "gainDb": -4.4,
       "djIntroSec": 0.56,
       "djEnergyCueSec": 0.0
     },
@@ -233,7 +233,7 @@
       "lufs": -10.3,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -4.0,
+      "gainDb": -3.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 12.85
     },
@@ -242,7 +242,7 @@
       "lufs": -11.0,
       "truePeakDbfs": -0.3,
       "sampleSeconds": 35,
-      "gainDb": -3.3,
+      "gainDb": -2.7,
       "djIntroSec": 1.5,
       "djEnergyCueSec": 8.35
     },
@@ -251,7 +251,7 @@
       "lufs": -7.9,
       "truePeakDbfs": 1.4,
       "sampleSeconds": 35,
-      "gainDb": -6.4,
+      "gainDb": -5.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -260,7 +260,7 @@
       "lufs": -13.6,
       "truePeakDbfs": -1.6,
       "sampleSeconds": 35,
-      "gainDb": -0.7,
+      "gainDb": -0.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -269,7 +269,7 @@
       "lufs": -9.6,
       "truePeakDbfs": 0.1,
       "sampleSeconds": 35,
-      "gainDb": -4.7,
+      "gainDb": -4.1,
       "djIntroSec": 5.68,
       "djEnergyCueSec": 5.85
     },
@@ -278,7 +278,7 @@
       "lufs": -10.1,
       "truePeakDbfs": 1.2,
       "sampleSeconds": 35,
-      "gainDb": -4.2,
+      "gainDb": -3.6,
       "djIntroSec": 2.3,
       "djEnergyCueSec": 0.0
     },
@@ -287,7 +287,7 @@
       "lufs": -7.2,
       "truePeakDbfs": 0.6,
       "sampleSeconds": 35,
-      "gainDb": -7.1,
+      "gainDb": -6.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -296,7 +296,7 @@
       "lufs": -8.3,
       "truePeakDbfs": 2.4,
       "sampleSeconds": 35,
-      "gainDb": -6.0,
+      "gainDb": -5.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -314,7 +314,7 @@
       "lufs": -9.3,
       "truePeakDbfs": 2.3,
       "sampleSeconds": 35,
-      "gainDb": -5.0,
+      "gainDb": -4.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -332,7 +332,7 @@
       "lufs": -9.6,
       "truePeakDbfs": 0.7,
       "sampleSeconds": 35,
-      "gainDb": -4.7,
+      "gainDb": -4.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -343,7 +343,7 @@
       "lufs": -11.1,
       "truePeakDbfs": 1.0,
       "sampleSeconds": 35,
-      "gainDb": -3.2
+      "gainDb": -2.6
     },
     "as melhores 80 e 90/10.000 MANIACS - BECAUSE THE NIGHT (OFFICIAL MUSIC VIDEO)-new.mp3": {
       "sha256": "54374906bb9497bade618282f88b03233fd1683e65b28d11a1ac99688da3578f",
@@ -370,14 +370,14 @@
       "lufs": -13.0,
       "truePeakDbfs": 0.8,
       "sampleSeconds": 35,
-      "gainDb": -1.3
+      "gainDb": -0.7
     },
     "as melhores 80 e 90/Baltimora - Tarzan Boy-new.mp3": {
       "sha256": "68ca80435c6fa9b5cac6515bfc54fbb7851d46513b69d34426be8080bffaf66a",
       "lufs": -12,
       "truePeakDbfs": 0.5,
       "sampleSeconds": 35,
-      "gainDb": -2.3,
+      "gainDb": -1.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -395,7 +395,7 @@
       "lufs": -13.4,
       "truePeakDbfs": 0.6,
       "sampleSeconds": 35,
-      "gainDb": -0.9,
+      "gainDb": -0.3,
       "djIntroSec": 2.82,
       "djEnergyCueSec": 4.85
     },
@@ -404,7 +404,7 @@
       "lufs": -8.8,
       "truePeakDbfs": 1.9,
       "sampleSeconds": 35,
-      "gainDb": -5.5,
+      "gainDb": -4.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -422,7 +422,7 @@
       "lufs": -9.7,
       "truePeakDbfs": 0.3,
       "sampleSeconds": 35,
-      "gainDb": -4.6,
+      "gainDb": -4.0,
       "djIntroSec": 1.13,
       "djEnergyCueSec": 0.0
     },
@@ -431,7 +431,7 @@
       "lufs": -12.3,
       "truePeakDbfs": 2.3,
       "sampleSeconds": 35,
-      "gainDb": -2.0,
+      "gainDb": -1.4,
       "djIntroSec": 2.34,
       "djEnergyCueSec": 3.85
     },
@@ -449,7 +449,7 @@
       "lufs": -13.1,
       "truePeakDbfs": 0.1,
       "sampleSeconds": 35,
-      "gainDb": -1.2,
+      "gainDb": -0.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -458,7 +458,7 @@
       "lufs": -9.3,
       "truePeakDbfs": 0.5,
       "sampleSeconds": 35,
-      "gainDb": -5.0,
+      "gainDb": -4.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -485,7 +485,7 @@
       "lufs": -10.7,
       "truePeakDbfs": 0.6,
       "sampleSeconds": 35,
-      "gainDb": -3.6,
+      "gainDb": -3.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -566,7 +566,7 @@
       "lufs": -11.5,
       "truePeakDbfs": 1.2,
       "sampleSeconds": 35,
-      "gainDb": -2.8,
+      "gainDb": -2.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -575,7 +575,7 @@
       "lufs": -9.2,
       "truePeakDbfs": 0.7,
       "sampleSeconds": 35,
-      "gainDb": -5.1,
+      "gainDb": -4.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -584,7 +584,7 @@
       "lufs": -11.5,
       "truePeakDbfs": -0.7,
       "sampleSeconds": 35,
-      "gainDb": -2.8,
+      "gainDb": -2.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -602,7 +602,7 @@
       "lufs": -11.8,
       "truePeakDbfs": 0.7,
       "sampleSeconds": 35,
-      "gainDb": -2.5,
+      "gainDb": -1.9,
       "djIntroSec": 0.8,
       "djEnergyCueSec": 0.0
     },
@@ -611,7 +611,7 @@
       "lufs": -10.8,
       "truePeakDbfs": 0.9,
       "sampleSeconds": 35,
-      "gainDb": -3.5,
+      "gainDb": -2.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -647,7 +647,7 @@
       "lufs": -9.3,
       "truePeakDbfs": 0.6,
       "sampleSeconds": 35,
-      "gainDb": -5.0,
+      "gainDb": -4.4,
       "djIntroSec": 3.49,
       "djEnergyCueSec": 0.0
     },
@@ -665,7 +665,7 @@
       "lufs": -10.7,
       "truePeakDbfs": 1.9,
       "sampleSeconds": 35,
-      "gainDb": -3.6,
+      "gainDb": -3.0,
       "djIntroSec": 2.96,
       "djEnergyCueSec": 3.85
     },
@@ -676,14 +676,14 @@
       "lufs": -10.6,
       "truePeakDbfs": 3.9,
       "sampleSeconds": 35,
-      "gainDb": -3.7
+      "gainDb": -3.1
     },
     "classicos/Elvis Presley - Can't Help Falling In Love (Official Audio)-new.mp3": {
       "sha256": "0b75a17ea6ca6ef339cc6bbabce0363a9ff25f44b8f724da45e63427d919cb1e",
       "lufs": -13.3,
       "truePeakDbfs": -1.3,
       "sampleSeconds": 35,
-      "gainDb": -1.0,
+      "gainDb": -0.4,
       "djIntroSec": 0.76,
       "djEnergyCueSec": 8.35
     },
@@ -692,7 +692,7 @@
       "lufs": -12.9,
       "truePeakDbfs": 0.2,
       "sampleSeconds": 35,
-      "gainDb": -1.4,
+      "gainDb": -0.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -703,7 +703,7 @@
       "lufs": -13.9,
       "truePeakDbfs": -1.1,
       "sampleSeconds": 35,
-      "gainDb": -0.4
+      "gainDb": 0.0
     },
     "country/Beautiful-Crazy-AAC128.m4a": {
       "sha256": "d660f9ced20a98997eb39a5bf989aba752e8c8e6a624f86726cbd8af0fd57cb5",
@@ -712,7 +712,7 @@
       "lufs": -10.4,
       "truePeakDbfs": -0.1,
       "sampleSeconds": 35,
-      "gainDb": -3.9
+      "gainDb": -3.3
     },
     "country/Fast-Car-AAC128.m4a": {
       "sha256": "1979fc9b6478b6798ace6d76ebca051ede583989bdbb4c765df3d8e50266f1de",
@@ -730,7 +730,7 @@
       "lufs": -8.0,
       "truePeakDbfs": 2.0,
       "sampleSeconds": 35,
-      "gainDb": -6.3
+      "gainDb": -5.7
     },
     "country/Luke Combs - Forever After All.m4a": {
       "sha256": "60e35267a44215b7ccffb1764be5e1be34d2451f2de4609297d47e2dbfc14903",
@@ -739,7 +739,7 @@
       "lufs": -9.9,
       "truePeakDbfs": -0.6,
       "sampleSeconds": 35,
-      "gainDb": -4.4
+      "gainDb": -3.8
     },
     "country/Shania Twain - Youre Still The One.m4a": {
       "sha256": "4bddf0c021c24380c8750f6c7c2207a2f9ff5d61f1252a2fd0e025affa202fa3",
@@ -755,7 +755,7 @@
       "lufs": -14,
       "truePeakDbfs": -1.8,
       "sampleSeconds": 35,
-      "gainDb": -0.3,
+      "gainDb": 0.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 22.85
     },
@@ -773,7 +773,7 @@
       "lufs": -12,
       "truePeakDbfs": 0.2,
       "sampleSeconds": 5,
-      "gainDb": -2.3,
+      "gainDb": -1.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -782,7 +782,7 @@
       "lufs": -11.7,
       "truePeakDbfs": 0.8,
       "sampleSeconds": 35,
-      "gainDb": -2.6,
+      "gainDb": -2.0,
       "djIntroSec": 1.01,
       "djEnergyCueSec": 0.0
     },
@@ -791,7 +791,7 @@
       "lufs": -6.6,
       "truePeakDbfs": 1.5,
       "sampleSeconds": 35,
-      "gainDb": -7.7,
+      "gainDb": -7.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 3.85
     },
@@ -800,7 +800,7 @@
       "lufs": -9.1,
       "truePeakDbfs": 1.4,
       "sampleSeconds": 35,
-      "gainDb": -5.2,
+      "gainDb": -4.6,
       "djIntroSec": 0.99,
       "djEnergyCueSec": 0.0
     },
@@ -809,7 +809,7 @@
       "lufs": -7.3,
       "truePeakDbfs": 2.2,
       "sampleSeconds": 35,
-      "gainDb": -7.0,
+      "gainDb": -6.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -829,7 +829,7 @@
       "lufs": -12.1,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -2.2
+      "gainDb": -1.6
     },
     "dance/Gigi DAgostino - Bla Bla Bla.m4a": {
       "sha256": "b7150b88738cedbd0e580764c7f2af20dda6d35f646d161c961d4e3c2cd2c115",
@@ -838,7 +838,7 @@
       "lufs": -9.7,
       "truePeakDbfs": 1.8,
       "sampleSeconds": 35,
-      "gainDb": -4.6
+      "gainDb": -4.0
     },
     "dance/Gigi DAgostino - L Amour Toujours.m4a": {
       "sha256": "a4ef344f6bc8981bdd0d9c610e79a4e1b30725885fca4430190d5bccbb82dd8c",
@@ -847,7 +847,7 @@
       "lufs": -10.6,
       "truePeakDbfs": 0.3,
       "sampleSeconds": 35,
-      "gainDb": -3.7
+      "gainDb": -3.1
     },
     "dance/Gigi DAgostino e Albertino - Super.m4a": {
       "sha256": "e96c819ea2e842fa908fdcc2b4652d15d2a389b9f025351c487905d2c2a2359e",
@@ -856,7 +856,7 @@
       "lufs": -8.3,
       "truePeakDbfs": 2.8,
       "sampleSeconds": 35,
-      "gainDb": -6.0
+      "gainDb": -5.4
     },
     "dance/Haddaway - What Is Love.m4a": {
       "sha256": "3395aecc78ece6f74f0dd196f3f016d71e86d8e8ae3540854b5b2563cf674675",
@@ -865,14 +865,14 @@
       "lufs": -12.1,
       "truePeakDbfs": 1.3,
       "sampleSeconds": 35,
-      "gainDb": -2.2
+      "gainDb": -1.6
     },
     "dance/Ice MC - Think about the way [Official Video]-new.mp3": {
       "sha256": "e4470ae03349c9f00416bfa3b271fcc35c845ec4d0059d4f664ff2e935c17fdd",
       "lufs": -6.4,
       "truePeakDbfs": 1.4,
       "sampleSeconds": 35,
-      "gainDb": -7.9,
+      "gainDb": -7.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -881,7 +881,7 @@
       "lufs": -11.7,
       "truePeakDbfs": 0,
       "sampleSeconds": 35,
-      "gainDb": -2.6,
+      "gainDb": -2.0,
       "djIntroSec": 1.64,
       "djEnergyCueSec": 0.0
     },
@@ -908,7 +908,7 @@
       "lufs": -8.3,
       "truePeakDbfs": 2.5,
       "sampleSeconds": 35,
-      "gainDb": -6.0,
+      "gainDb": -5.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 6.35
     },
@@ -917,7 +917,7 @@
       "lufs": -8.2,
       "truePeakDbfs": 3.2,
       "sampleSeconds": 35,
-      "gainDb": -6.1,
+      "gainDb": -5.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -926,7 +926,7 @@
       "lufs": -11.5,
       "truePeakDbfs": 0.1,
       "sampleSeconds": 35,
-      "gainDb": -2.8,
+      "gainDb": -2.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 3.85
     },
@@ -935,7 +935,7 @@
       "lufs": -9,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -5.3,
+      "gainDb": -4.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -944,7 +944,7 @@
       "lufs": -8.9,
       "truePeakDbfs": -0.6,
       "sampleSeconds": 35,
-      "gainDb": -5.4,
+      "gainDb": -4.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 5.35
     },
@@ -953,7 +953,7 @@
       "lufs": -11.6,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -2.7,
+      "gainDb": -2.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 18.35
     },
@@ -962,7 +962,7 @@
       "lufs": -12.2,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -2.1,
+      "gainDb": -1.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 22.35
     },
@@ -971,7 +971,7 @@
       "lufs": -13.1,
       "truePeakDbfs": 0.3,
       "sampleSeconds": 35,
-      "gainDb": -1.2,
+      "gainDb": -0.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -980,7 +980,7 @@
       "lufs": -12.4,
       "truePeakDbfs": -0.3,
       "sampleSeconds": 35,
-      "gainDb": -1.9,
+      "gainDb": -1.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -989,7 +989,7 @@
       "lufs": -10.7,
       "truePeakDbfs": 0.5,
       "sampleSeconds": 35,
-      "gainDb": -3.6,
+      "gainDb": -3.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 11.35
     },
@@ -998,7 +998,7 @@
       "lufs": -12,
       "truePeakDbfs": -0.8,
       "sampleSeconds": 35,
-      "gainDb": -2.3,
+      "gainDb": -1.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1007,7 +1007,7 @@
       "lufs": -11.7,
       "truePeakDbfs": -0.9,
       "sampleSeconds": 35,
-      "gainDb": -2.6,
+      "gainDb": -2.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1016,7 +1016,7 @@
       "lufs": -13.3,
       "truePeakDbfs": 0.1,
       "sampleSeconds": 35,
-      "gainDb": -1.0,
+      "gainDb": -0.4,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1025,7 +1025,7 @@
       "lufs": -12.1,
       "truePeakDbfs": -0.5,
       "sampleSeconds": 35,
-      "gainDb": -2.2,
+      "gainDb": -1.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 11.35
     },
@@ -1034,7 +1034,7 @@
       "lufs": -10.8,
       "truePeakDbfs": -1.4,
       "sampleSeconds": 35,
-      "gainDb": -3.5,
+      "gainDb": -2.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1043,7 +1043,7 @@
       "lufs": -10.8,
       "truePeakDbfs": -0.6,
       "sampleSeconds": 35,
-      "gainDb": -3.5,
+      "gainDb": -2.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1052,7 +1052,7 @@
       "lufs": -10.8,
       "truePeakDbfs": -0.3,
       "sampleSeconds": 35,
-      "gainDb": -3.5,
+      "gainDb": -2.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1061,7 +1061,7 @@
       "lufs": -10.7,
       "truePeakDbfs": -0.2,
       "sampleSeconds": 35,
-      "gainDb": -3.6,
+      "gainDb": -3.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1070,7 +1070,7 @@
       "lufs": -10.8,
       "truePeakDbfs": 0.2,
       "sampleSeconds": 35,
-      "gainDb": -3.5,
+      "gainDb": -2.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1081,7 +1081,7 @@
       "lufs": -12.8,
       "truePeakDbfs": -2.2,
       "sampleSeconds": 35,
-      "gainDb": -1.5
+      "gainDb": -0.9
     },
     "pop/Kelly Clarkson - Because of You.m4a": {
       "sha256": "f5c2b72d6f882410b70ee6e221cea8d1edb59552d4b185658b80027f20ab76ab",
@@ -1090,7 +1090,7 @@
       "lufs": -8.6,
       "truePeakDbfs": 1.6,
       "sampleSeconds": 35,
-      "gainDb": -5.7
+      "gainDb": -5.1
     },
     "pop/New West - Those Eyes.m4a": {
       "sha256": "5526482745901c7b440e7323af83ae9b57a3571a54f76e4de66f4e6d0d279abc",
@@ -1099,7 +1099,7 @@
       "lufs": -9.2,
       "truePeakDbfs": 0.3,
       "sampleSeconds": 35,
-      "gainDb": -5.1
+      "gainDb": -4.5
     },
     "pop/The Chainsmokers Coldplay - Something Just Like This.m4a": {
       "sha256": "dd0096939bad15642e3dc566496e4275454790fa6b07f17c7cb481443366c82d",
@@ -1108,7 +1108,7 @@
       "lufs": -7.8,
       "truePeakDbfs": 0.7,
       "sampleSeconds": 35,
-      "gainDb": -6.5
+      "gainDb": -5.9
     },
     "pop/Vanessa Carlton - A Thousand Miles.m4a": {
       "sha256": "cc28759702c4c41231c04370ba701ced59793fb4a4508a3ddf631aac740d7b87",
@@ -1117,14 +1117,14 @@
       "lufs": -7.1,
       "truePeakDbfs": 1.9,
       "sampleSeconds": 35,
-      "gainDb": -7.2
+      "gainDb": -6.6
     },
     "reggae/MAGIC! - Rude (Official Video)-new.mp3": {
       "sha256": "15e144a5bda77f0d41cdad702b10d4b02bd4eab1bfa00c839b5b545b8f5947eb",
       "lufs": -9.1,
       "truePeakDbfs": 1,
       "sampleSeconds": 35,
-      "gainDb": -5.2,
+      "gainDb": -4.6,
       "djIntroSec": 0.56,
       "djEnergyCueSec": 0.0
     },
@@ -1135,7 +1135,7 @@
       "lufs": -10.3,
       "truePeakDbfs": 1.6,
       "sampleSeconds": 35,
-      "gainDb": -4.0
+      "gainDb": -3.4
     },
     "religiosas/Deixa Deus sonhar em ti (com Bruna Ramos)   Frei Gilson ao vivo (360º).m4a": {
       "sha256": "31e48b29b7d00a80226965debe86919a1e218d6c31d63decf8b09181615eb7af",
@@ -1144,7 +1144,7 @@
       "lufs": -10.6,
       "truePeakDbfs": 1.1,
       "sampleSeconds": 35,
-      "gainDb": -3.7
+      "gainDb": -3.1
     },
     "religiosas/Eu Seguirei (Ao Vivo).m4a": {
       "sha256": "8f71ed7f765ac2692d86dd4a21d9716dcfd316021371237f89c063548de86ae7",
@@ -1153,7 +1153,7 @@
       "lufs": -7.1,
       "truePeakDbfs": 2.7,
       "sampleSeconds": 35,
-      "gainDb": -7.2
+      "gainDb": -6.6
     },
     "religiosas/Eu Te Levantarei.m4a": {
       "sha256": "6c13867403668c0ba95754ca8a7505ca6a9efb5f44fd44f2d0a8b59ec3fb60a6",
@@ -1162,7 +1162,7 @@
       "lufs": -8.0,
       "truePeakDbfs": 2.0,
       "sampleSeconds": 35,
-      "gainDb": -6.3
+      "gainDb": -5.7
     },
     "religiosas/Terra Seca   DVD Não Vou Desistir   Fraternidade São João Paulo II.m4a": {
       "sha256": "6d6b3fb8a7e33b565e20939936814b8ea5420e42ce3d36bcf3885fab2c5321ef",
@@ -1171,7 +1171,7 @@
       "lufs": -7.8,
       "truePeakDbfs": 2.3,
       "sampleSeconds": 35,
-      "gainDb": -6.5
+      "gainDb": -5.9
     },
     "religiosas/Tu és o centro (com Bruna Ramos)   Frei Gilson ao vivo (360º).m4a": {
       "sha256": "d84b16a669f220c8f6f69fa6ef3f73a3c0ed35ccf6332b7f242ea354d1b25ac7",
@@ -1180,14 +1180,14 @@
       "lufs": -11.0,
       "truePeakDbfs": 0.9,
       "sampleSeconds": 35,
-      "gainDb": -3.3
+      "gainDb": -2.7
     },
     "rock/AC DC - Back In Black (Official 4K Video).mp3": {
       "sha256": "19a94e930d342f55fc5b92e70d5240547c1cfbb0e967602065f8cfd821e81d28",
       "lufs": -9,
       "truePeakDbfs": 0.9,
       "sampleSeconds": 35,
-      "gainDb": -5.3,
+      "gainDb": -4.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 4.85
     },
@@ -1196,7 +1196,7 @@
       "lufs": -8.4,
       "truePeakDbfs": 1.2,
       "sampleSeconds": 35,
-      "gainDb": -5.9,
+      "gainDb": -5.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1205,7 +1205,7 @@
       "lufs": -9.4,
       "truePeakDbfs": -0.8,
       "sampleSeconds": 35,
-      "gainDb": -4.9,
+      "gainDb": -4.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1214,7 +1214,7 @@
       "lufs": -9.6,
       "truePeakDbfs": 0,
       "sampleSeconds": 35,
-      "gainDb": -4.7,
+      "gainDb": -4.1,
       "djIntroSec": 0.66,
       "djEnergyCueSec": 0.0
     },
@@ -1223,7 +1223,7 @@
       "lufs": -9.9,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -4.4,
+      "gainDb": -3.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1232,7 +1232,7 @@
       "lufs": -7,
       "truePeakDbfs": 1.3,
       "sampleSeconds": 35,
-      "gainDb": -7.3,
+      "gainDb": -6.7,
       "djIntroSec": 0.94,
       "djEnergyCueSec": 3.85
     },
@@ -1261,7 +1261,7 @@
       "lufs": -9.9,
       "truePeakDbfs": 1.6,
       "sampleSeconds": 35,
-      "gainDb": -4.4
+      "gainDb": -3.8
     },
     "rock/Capital Inicial - À Sua Maneira (De Música Ligeira) (Video Clipe).mp3": {
       "sha256": "dac83ea2d7c4950671331d77d9a3e1c180e2ca83cd3dbf1981dc4b1c3e7669f2",
@@ -1279,7 +1279,7 @@
       "lufs": -9.3,
       "truePeakDbfs": 1.1,
       "sampleSeconds": 35,
-      "gainDb": -5.0
+      "gainDb": -4.4
     },
     "rock/Charlie+Brown+JR.+-+Pontes+Indestrutí_veis [bZTwKUJDU1M].mp3": {
       "sha256": "67620ee8a9d0734c71565cfb3f4c05912d80be8b3006ec88b242974daaab314c",
@@ -1297,14 +1297,14 @@
       "lufs": -8.3,
       "truePeakDbfs": 1.2,
       "sampleSeconds": 35,
-      "gainDb": -6.0
+      "gainDb": -5.4
     },
     "rock/Crowded House - Don't Dream It's Over (Official Music Video)-new.mp3": {
       "sha256": "37197d7479629381d24fb97e81eee4c354e8150ac23aaf42087414c9404e3546",
       "lufs": -11.6,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -2.7,
+      "gainDb": -2.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1313,7 +1313,7 @@
       "lufs": -12.4,
       "truePeakDbfs": -1,
       "sampleSeconds": 35,
-      "gainDb": -1.9,
+      "gainDb": -1.3,
       "djIntroSec": 1.49,
       "djEnergyCueSec": 0.0
     },
@@ -1333,7 +1333,7 @@
       "lufs": -6.5,
       "truePeakDbfs": 1.4,
       "sampleSeconds": 35,
-      "gainDb": -7.8
+      "gainDb": -7.2
     },
     "rock/Evanescence - My Immortal (Official HD Music Video).mp3": {
       "sha256": "e29cfc5c065db883f0785e72af22bfb6b344440ba8fe1712d516c1882a1dd0dd",
@@ -1349,7 +1349,7 @@
       "lufs": -8.2,
       "truePeakDbfs": 0.5,
       "sampleSeconds": 35,
-      "gainDb": -6.1,
+      "gainDb": -5.5,
       "djIntroSec": 1.14,
       "djEnergyCueSec": 15.85
     },
@@ -1360,7 +1360,7 @@
       "lufs": -6.6,
       "truePeakDbfs": 2.5,
       "sampleSeconds": 35,
-      "gainDb": -7.7
+      "gainDb": -7.1
     },
     "rock/Foreigner - I Want To Know What Love Is (Official Music Video).m4a": {
       "sha256": "041a69eaca3e9e409f38fb7107c2b455aa2bab8b90c73d1e6d423dd2b8bd19a1",
@@ -1378,14 +1378,14 @@
       "lufs": -5.2,
       "truePeakDbfs": 2.8,
       "sampleSeconds": 35,
-      "gainDb": -9.1
+      "gainDb": -8.5
     },
     "rock/Goo Goo Dolls – Iris [Official Music Video] [4K Remaster].m4a": {
       "sha256": "c28478bf50c8b8eb2dd2960772595f8df14b2c36bdda2a0a91ec790e3640d834",
       "lufs": -11.9,
       "truePeakDbfs": 0.1,
       "sampleSeconds": 35,
-      "gainDb": -2.4,
+      "gainDb": -1.8,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1394,7 +1394,7 @@
       "lufs": -12.1,
       "truePeakDbfs": 0.1,
       "sampleSeconds": 35,
-      "gainDb": -2.2,
+      "gainDb": -1.6,
       "djIntroSec": 0.95,
       "djEnergyCueSec": 0.0
     },
@@ -1421,7 +1421,7 @@
       "lufs": -12.7,
       "truePeakDbfs": 0.8,
       "sampleSeconds": 35,
-      "gainDb": -1.6,
+      "gainDb": -1.0,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1430,7 +1430,7 @@
       "lufs": -7,
       "truePeakDbfs": 1.7,
       "sampleSeconds": 35,
-      "gainDb": -7.3,
+      "gainDb": -6.7,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 16.85
     },
@@ -1439,7 +1439,7 @@
       "lufs": -6.6,
       "truePeakDbfs": 1.9,
       "sampleSeconds": 35,
-      "gainDb": -7.7,
+      "gainDb": -7.1,
       "djIntroSec": 0.81,
       "djEnergyCueSec": 18.85
     },
@@ -1448,7 +1448,7 @@
       "lufs": -10.5,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -3.8,
+      "gainDb": -3.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1468,7 +1468,7 @@
       "lufs": -10.0,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -4.3
+      "gainDb": -3.7
     },
     "rock/Metallica - Nothing Else Matters (Official Music Video).m4a": {
       "sha256": "f17655cf4560b1020ca850e744b3d2811a41d340526fd9b33f470570fd235bb6",
@@ -1484,7 +1484,7 @@
       "lufs": -12.2,
       "truePeakDbfs": -1.8,
       "sampleSeconds": 35,
-      "gainDb": -2.1,
+      "gainDb": -1.5,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1493,7 +1493,7 @@
       "lufs": -7.6,
       "truePeakDbfs": 0.5,
       "sampleSeconds": 35,
-      "gainDb": -6.7,
+      "gainDb": -6.1,
       "djIntroSec": 0.94,
       "djEnergyCueSec": 6.85
     },
@@ -1502,7 +1502,7 @@
       "lufs": -8,
       "truePeakDbfs": 0.6,
       "sampleSeconds": 35,
-      "gainDb": -6.3,
+      "gainDb": -5.7,
       "djIntroSec": 1.53,
       "djEnergyCueSec": 3.85
     },
@@ -1511,7 +1511,7 @@
       "lufs": -7.5,
       "truePeakDbfs": 1.4,
       "sampleSeconds": 35,
-      "gainDb": -6.8,
+      "gainDb": -6.2,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1531,7 +1531,7 @@
       "lufs": -9.8,
       "truePeakDbfs": -0.4,
       "sampleSeconds": 35,
-      "gainDb": -4.5
+      "gainDb": -3.9
     },
     "rock/Red Hot Chili Peppers - By The Way Official Music Video.mp3": {
       "sha256": "aab59daa61e98740bf29c9084d34a4ea0c9674b0d7c9a6400c18dbc427335629",
@@ -1547,7 +1547,7 @@
       "lufs": -7.1,
       "truePeakDbfs": 0.3,
       "sampleSeconds": 35,
-      "gainDb": -7.2,
+      "gainDb": -6.6,
       "djIntroSec": 2.86,
       "djEnergyCueSec": 3.85
     },
@@ -1565,7 +1565,7 @@
       "lufs": -6.4,
       "truePeakDbfs": 0.6,
       "sampleSeconds": 35,
-      "gainDb": -7.9,
+      "gainDb": -7.3,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1574,7 +1574,7 @@
       "lufs": -8.1,
       "truePeakDbfs": 0.1,
       "sampleSeconds": 35,
-      "gainDb": -6.2,
+      "gainDb": -5.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1585,14 +1585,14 @@
       "lufs": -10.6,
       "truePeakDbfs": -1.4,
       "sampleSeconds": 35,
-      "gainDb": -3.7
+      "gainDb": -3.1
     },
     "rock/Skillet - Monster (Official Video).m4a": {
       "sha256": "ae372f50c0a6b55eb4efb16ede264bb1cdc5f53a13072189238e2842cf14a357",
       "lufs": -8.6,
       "truePeakDbfs": -1.3,
       "sampleSeconds": 35,
-      "gainDb": -5.7,
+      "gainDb": -5.1,
       "djIntroSec": 1.07,
       "djEnergyCueSec": 0.0
     },
@@ -1603,7 +1603,7 @@
       "lufs": -7.1,
       "truePeakDbfs": 1.7,
       "sampleSeconds": 35,
-      "gainDb": -7.2
+      "gainDb": -6.6
     },
     "rock/Skillet - The Resistance Official Lyric Video.mp3": {
       "sha256": "da4e1f7cd5cc15ab35ba298203ddaa48dc74b0639ebed047dffba59cc2cd746f",
@@ -1612,14 +1612,14 @@
       "lufs": -6.2,
       "truePeakDbfs": 2.4,
       "sampleSeconds": 35,
-      "gainDb": -8.1
+      "gainDb": -7.5
     },
     "rock/Skillet - _Rise_ lyric video [b3jQ0tFqG_0].mp3": {
       "sha256": "bdce6a5005478daac931c1ec3078531c45dc6b6277f936fae51280cb6841efdf",
       "lufs": -6.8,
       "truePeakDbfs": 1.5,
       "sampleSeconds": 35,
-      "gainDb": -7.5,
+      "gainDb": -6.9,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1646,7 +1646,7 @@
       "lufs": -13.1,
       "truePeakDbfs": -1.9,
       "sampleSeconds": 35,
-      "gainDb": -1.2,
+      "gainDb": -0.6,
       "djIntroSec": 2.3,
       "djEnergyCueSec": 0.0
     },
@@ -1664,7 +1664,7 @@
       "lufs": -12.1,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -2.2,
+      "gainDb": -1.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 9.35
     },
@@ -1673,7 +1673,7 @@
       "lufs": -7.8,
       "truePeakDbfs": 1,
       "sampleSeconds": 35,
-      "gainDb": -6.5,
+      "gainDb": -5.9,
       "djIntroSec": 1.16,
       "djEnergyCueSec": 22.85
     },
@@ -1684,7 +1684,7 @@
       "lufs": -7.8,
       "truePeakDbfs": 3.0,
       "sampleSeconds": 35,
-      "gainDb": -6.5
+      "gainDb": -5.9
     },
     "rock/The Cranberries - Zombie.m4a": {
       "sha256": "ff40238f90259a8424325b8d6ba51954a3d132754dc06fb078e66ce474a63c1e",
@@ -1709,7 +1709,7 @@
       "lufs": -12.1,
       "truePeakDbfs": 0.3,
       "sampleSeconds": 35,
-      "gainDb": -2.2,
+      "gainDb": -1.6,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
@@ -1718,7 +1718,7 @@
       "lufs": -10.6,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -3.7,
+      "gainDb": -3.1,
       "djIntroSec": 3.54,
       "djEnergyCueSec": 3.85
     },
@@ -1738,7 +1738,7 @@
       "lufs": -9.5,
       "truePeakDbfs": 2.4,
       "sampleSeconds": 35,
-      "gainDb": -4.8
+      "gainDb": -4.2
     },
     "rock/Whitesnake - Is This Love (Official Music Video)-new.mp3": {
       "sha256": "20f97a29e6556773513050596840c11fa4e6fa19af501643b41059cfab33461d",
@@ -1754,7 +1754,7 @@
       "lufs": -5.9,
       "truePeakDbfs": 1.2,
       "sampleSeconds": 35,
-      "gainDb": -8.4,
+      "gainDb": -7.8,
       "djIntroSec": 1.8,
       "djEnergyCueSec": 0.0
     },
@@ -1765,7 +1765,7 @@
       "lufs": -10.5,
       "truePeakDbfs": -1.3,
       "sampleSeconds": 35,
-      "gainDb": -3.8
+      "gainDb": -3.2
     },
     "romanticas/Celine Dion - My Heart Will Go On.m4a": {
       "sha256": "a99787620671dc2198fc0a992f14dcba8743da366c2a2576b5f33c8479f62a35",
@@ -1783,7 +1783,7 @@
       "lufs": -13.8,
       "truePeakDbfs": 0.2,
       "sampleSeconds": 35,
-      "gainDb": -0.5
+      "gainDb": 0.0
     },
     "romanticas/Glory of Love.m4a": {
       "sha256": "ba1f76752b571725f06a74a73b9a44d8280ebe505ec1d8e0b2af46befcc83eb0",
@@ -1792,7 +1792,7 @@
       "lufs": -10.7,
       "truePeakDbfs": 1.0,
       "sampleSeconds": 35,
-      "gainDb": -3.6
+      "gainDb": -3.0
     },
     "romanticas/Richard Marx - Right Here Waiting (Official Music Video).m4a": {
       "sha256": "a3a03df5505756379cdfd3bfeee3fbd04234b1327b502723c5859645b3428a6f",
@@ -1801,7 +1801,7 @@
       "lufs": -10.9,
       "truePeakDbfs": 0.7,
       "sampleSeconds": 35,
-      "gainDb": -3.4
+      "gainDb": -2.8
     },
     "romanticas/Run to Me.m4a": {
       "sha256": "b79f89c567cf02282d0cbdab83e093bcbfcba42536ed58339e47f71d5bd236a1",
@@ -1819,7 +1819,133 @@
       "lufs": -11.8,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -2.5
+      "gainDb": -1.9
+    },
+    "sertanejo/01 - Escreve Aí.m4a": {
+      "sha256": "b9defad267ec650c4c5ac0d816b2345ccdec8fb836dc7db0b54b096922e4a7cf",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -10.5,
+      "truePeakDbfs": 1.2,
+      "sampleSeconds": 35,
+      "gainDb": -3.2
+    },
+    "sertanejo/02 - Eu Não Merecia Isso.m4a": {
+      "sha256": "65090f089a4bcd056af0e9d63df9a45e4eef23ac19cf3d52d5bbd803626cb16e",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -8.9,
+      "truePeakDbfs": 2.1,
+      "sampleSeconds": 35,
+      "gainDb": -4.8
+    },
+    "sertanejo/03 - Vou voar.m4a": {
+      "sha256": "2a2b34708ed61fa366c506224cc16a3190d7845ab227d7123f7c01eff8243066",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -8.2,
+      "truePeakDbfs": 2.1,
+      "sampleSeconds": 35,
+      "gainDb": -5.5
+    },
+    "sertanejo/04 - As lembranças vão na mala.m4a": {
+      "sha256": "0e7daa41e95a35524c0de7a3514a0de4d4b3752819228d9db5826d9fa8403488",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.8,
+      "truePeakDbfs": 2.5,
+      "sampleSeconds": 35,
+      "gainDb": -5.9
+    },
+    "sertanejo/05 - Um beijo.m4a": {
+      "sha256": "e7f673191d728bafa8078da9a2fc6cd3acdca8d5e3f8772c180808a58b00d9b0",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.3,
+      "truePeakDbfs": 2.6,
+      "sampleSeconds": 35,
+      "gainDb": -6.4
+    },
+    "sertanejo/06 - Amar não é pecado.m4a": {
+      "sha256": "63d7aa21f4de605297bf464c7a6a803fd460f2366c97ff987851d29b7e3ddf5d",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -8.0,
+      "truePeakDbfs": 2.6,
+      "sampleSeconds": 35,
+      "gainDb": -5.7
+    },
+    "sertanejo/07 - Cê topa.m4a": {
+      "sha256": "e3ffd2d11448e211cd4ce2485ad5a5c0447ce40f7445f6438d083148d648fe03",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.6,
+      "truePeakDbfs": 2.7,
+      "sampleSeconds": 35,
+      "gainDb": -6.1
+    },
+    "sertanejo/08 - Um beijo.m4a": {
+      "sha256": "29f381795fac4102479e87764343834e56ea8a348b63c4444592817c7e0898f1",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -8.6,
+      "truePeakDbfs": 3.7,
+      "sampleSeconds": 35,
+      "gainDb": -5.1
+    },
+    "sertanejo/09 - Super amor.m4a": {
+      "sha256": "184000cf20a24acdc6336f7d5d302399f664ed5960ba469bbf78f9045b499bde",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.7,
+      "truePeakDbfs": 2.4,
+      "sampleSeconds": 35,
+      "gainDb": -6.0
+    },
+    "sertanejo/10 - Sograo Caprichou.m4a": {
+      "sha256": "43dc3a13bda2d3ef5b793b21310d70876d6c0236c995f220dce6c13c867086ce",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -8.6,
+      "truePeakDbfs": 2.8,
+      "sampleSeconds": 35,
+      "gainDb": -5.1
+    },
+    "sertanejo/11 - Meteoro.m4a": {
+      "sha256": "7cd3ff8c107988063a249c21a52cc40be58d6e84bd344d27d5e4aa10a5915866",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -9.3,
+      "truePeakDbfs": 2.5,
+      "sampleSeconds": 35,
+      "gainDb": -4.4
+    },
+    "sertanejo/12 - Incondicional.m4a": {
+      "sha256": "2115c325d7094ae5481d109d4c8346b3b1ad65408cf2537ebc4eb7a09c014b6b",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.7,
+      "truePeakDbfs": 1.4,
+      "sampleSeconds": 35,
+      "gainDb": -6.0
+    },
+    "sertanejo/13 - Nega.m4a": {
+      "sha256": "7ed7d3b23d8405fbb48773ace70ae335255b9fb8ad82810d2d09d274cc361840",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.6,
+      "truePeakDbfs": 1.8,
+      "sampleSeconds": 35,
+      "gainDb": -6.1
+    },
+    "sertanejo/14 - Te vivo.m4a": {
+      "sha256": "b6af42e074e67427ab3fba3455f58bb44a0459e988ced864eea8786a5fa65705",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.2,
+      "truePeakDbfs": 1.6,
+      "sampleSeconds": 35,
+      "gainDb": -6.5
     }
   }
 }
