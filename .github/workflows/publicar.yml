@@ -56,6 +56,7 @@ jobs:
           node tests/teste-grade-atualizacao.js
           node tests/teste-vinheta.js
           node tests/teste-explorar-pastas.js
+          node tests/teste-listas-lotes.js
           node tests/teste-backup-biblioteca.js
           node tests/teste-vinil.js
           node tests/teste-pwa-instalacao.js

@@ -76,7 +76,12 @@ assert.equal($('play-selection').disabled,false);
 assert.ok($('music-folder-grid').innerHTML.includes('data-folder="rock"'));
 assert.ok($('all-tracks').innerHTML.includes('data-track="'+rock[0].id+'"'));
 const rockCount=$('all-tracks').innerHTML.match(/data-track=/g)?.length||0;
-assert.equal(rockCount,rock.length,'lista precisa respeitar a pasta ativa');
+assert.equal(rockCount,Math.min(40,rock.length),'lista inicial deve limitar itens');
+if (rock.length>40) {
+  assert.ok($('all-tracks').innerHTML.includes('data-action="more-tracks"'));
+  state._trackLimit=80; ctx.renderExplore();
+  assert.equal($('all-tracks').innerHTML.match(/data-track=/g)?.length,Math.min(80,rock.length),'mostrar mais deve manter a pasta e incluir mais músicas');
+}
 state.query='metallica';
 assert.ok(ctx.visibleTracks().some(t=>t.artist==='Metallica'),'busca deve funcionar dentro da pasta');
 assert.ok(ctx.visibleTracks().every(t=>ctx.trackFolder(t)==='rock'));

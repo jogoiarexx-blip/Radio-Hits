@@ -312,6 +312,11 @@
     return `<div class="track-row ${active ? 'is-active':''}"><button class="track-main track-main-play" data-action="play-track" data-id="${escapeHtml(t.id)}" aria-label="Tocar ${escapeHtml(t.title)}"><img src="${art(t)}" alt="" loading="lazy"><span class="track-text"><strong>${escapeHtml(t.title)}</strong><small>${escapeHtml(t.artist)}</small></span></button><span class="track-genre">${escapeHtml(t.genre)}</span><span class="track-duration">${timeFmt(t.duration)}</span><div class="track-actions"><button class="icon-button ${liked?'is-liked':''}" data-action="like-track" data-id="${escapeHtml(t.id)}" title="${liked?'Remover dos favoritos':'Favoritar'}" aria-label="${liked?'Desfavoritar':'Favoritar'} ${escapeHtml(t.title)}">${icon('heart')}</button><button class="icon-button" data-action="add-playlist" data-id="${escapeHtml(t.id)}" title="Adicionar à playlist" aria-label="Adicionar ${escapeHtml(t.title)} a uma playlist">${icon('plus')}</button>${saveButton}${cancelButton}</div></div>`;
   }
   function libraryTracks() { return state.tracks.filter(t => !t.isJingle); }
+  const LIST_BATCH_SIZE = 40;
+  function moreTracksButton(action, shown, total) {
+    if (shown >= total) return '';
+    return `<button type="button" class="outline-button" data-action="${action}">Mostrar mais músicas (${shown} de ${total})</button>`;
+  }
   const FOLDER_LABELS = {
     'as melhores 80 e 90': 'Anos 80 e 90',
     'malhacao-internacional-2003': 'Malhação Internacional 2003',
@@ -372,7 +377,11 @@
       (favoriteGenres.get(b.genre)||0) - (favoriteGenres.get(a.genre)||0));
     $('discover-grid').innerHTML = suggested.slice(0, 4).map(card).join('') ||
       empty('Nenhuma faixa encontrada', 'Experimente outra busca.');
-    $('all-tracks').innerHTML = tracks.map(songRow).join('') || empty('Sem resultados', 'Experimente outra pasta, gênero ou termo.');
+    const listKey = JSON.stringify([state.folder, state.genre, state.query]);
+    if (state._listKey !== listKey) { state._listKey = listKey; state._trackLimit = LIST_BATCH_SIZE; }
+    const shownTracks = tracks.slice(0, state._trackLimit || LIST_BATCH_SIZE);
+    $('all-tracks').innerHTML = tracks.length ? shownTracks.map(songRow).join('') +
+      moreTracksButton('more-tracks', shownTracks.length, tracks.length) : empty('Sem resultados', 'Experimente outra pasta, gênero ou termo.');
     $('explore-selection-title').textContent = state.folder !== 'Todas' ? folderLabel(state.folder) :
       state.genre !== 'Todos' ? state.genre : 'Todas as faixas';
     $('explore-track-count').textContent = tracks.length+' '+(tracks.length === 1 ? 'faixa' : 'faixas')+' · '+libraryDuration(tracks.reduce((n,t)=>n+Number(t.duration),0));
@@ -394,7 +403,9 @@
     const summary = $('offline-dashboard-summary');
     if (summary) summary.textContent = `${available.length} músicas disponíveis para baixar · ${saved.length} salvas no dispositivo`;
     if (availableCount) availableCount.textContent = `${available.length} faixas`;
-    if (availableArea) availableArea.innerHTML = available.length ? available.map(songRow).join('') :
+    const shownAvailable = available.slice(0, state._offlineLimit || LIST_BATCH_SIZE);
+    if (availableArea) availableArea.innerHTML = available.length ? shownAvailable.map(songRow).join('') +
+      moreTracksButton('more-offline', shownAvailable.length, available.length) :
       empty('Nenhum áudio disponível','Atualize o catálogo e verifique a conexão.');
     if (count) count.textContent = `${saved.length} salva(s) neste dispositivo`;
     if (area) area.innerHTML = saved.length ? saved.map(songRow).join('') :
@@ -1018,6 +1029,16 @@
       case 'like-track': toggleLike(id); break;
       case 'offline-toggle': toggleOffline(id,el); break;
       case 'download-cancel': cancelDownload(id); break;
+      case 'more-tracks':
+        state._trackLimit = (state._trackLimit || LIST_BATCH_SIZE) + LIST_BATCH_SIZE;
+        renderExplore();
+        document.querySelector('[data-action="more-tracks"]')?.focus();
+        break;
+      case 'more-offline':
+        state._offlineLimit = (state._offlineLimit || LIST_BATCH_SIZE) + LIST_BATCH_SIZE;
+        renderOffline();
+        document.querySelector('[data-action="more-offline"]')?.focus();
+        break;
       case 'open-downloads': jumpToDownloads(); break;
       case 'open-offline-available': jumpToDownloads('offline-available'); break;
       case 'open-offline-saved': jumpToDownloads('offline-library'); break;
