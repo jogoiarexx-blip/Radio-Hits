@@ -696,15 +696,6 @@
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
-    "country/Luke Combs - Forever After All (Official Video)-new.mp3": {
-      "sha256": "ee2748394c5915f7a7e5ca87dfd0d604556430b525d109634e23dce57e074010",
-      "lufs": -9.8,
-      "truePeakDbfs": -1.3,
-      "sampleSeconds": 35,
-      "gainDb": -4.5,
-      "djIntroSec": 0.83,
-      "djEnergyCueSec": 0.0
-    },
     "country/Luke Combs - Forever After All.m4a": {
       "sha256": "60e35267a44215b7ccffb1764be5e1be34d2451f2de4609297d47e2dbfc14903",
       "djIntroSec": 0.83,
@@ -722,15 +713,6 @@
       "truePeakDbfs": -0.3,
       "sampleSeconds": 35,
       "gainDb": 0.0
-    },
-    "country/Shania Twain - You’re Still The One (Official Music Video)-new.mp3": {
-      "sha256": "f8d92b5dca36a8e9203a672ee4ab2b782ceedd61f4025522808765e9a8b52525",
-      "lufs": -14.3,
-      "truePeakDbfs": 0.3,
-      "sampleSeconds": 35,
-      "gainDb": 0.0,
-      "djIntroSec": 0.0,
-      "djEnergyCueSec": 0.0
     },
     "dance/Alok, Bruno Martini, Zeeba - Never Let Me Go (Official Music Video) [4K] [ri-fIya76ac].mp3": {
       "sha256": "7c6790f5e89cf227de18cf1a777e78bfbe3cb7ac98f2f90986f291d8fee7a2f7",
