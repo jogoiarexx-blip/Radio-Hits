@@ -509,7 +509,17 @@
     "artist": "Jason Mraz",
     "genre": "Pop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "enabled": false
+  },
+  "pop/Jason Mraz - Im Yours.m4a": {
+    "title": "I'm Yours",
+    "artist": "Jason Mraz",
+    "genre": "Pop",
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "id": "pop-jason-mraz-i-m-yours-official-video-4k-remaster-new",
+    "ecoUseOriginal": true
   },
   "rock/Joan Osborne - One Of Us (Official Music Video).m4a": {
     "title": "One of Us",
@@ -560,7 +570,17 @@
     "artist": "New West",
     "genre": "Pop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "enabled": false
+  },
+  "pop/New West - Those Eyes.m4a": {
+    "title": "Those Eyes",
+    "artist": "New West",
+    "genre": "Pop",
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "id": "pop-new-west-those-eyes-lyrics-new",
+    "ecoUseOriginal": true
   },
   "as melhores 80 e 90/Pet Shop Boys - It's A Sin (Official Video) [HD REMASTERED]-new.mp3": {
     "title": "It's a Sin",
@@ -975,7 +995,17 @@
     "artist": "The Chainsmokers & Coldplay",
     "genre": "Pop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "enabled": false
+  },
+  "pop/The Chainsmokers Coldplay - Something Just Like This.m4a": {
+    "title": "Something Just Like This",
+    "artist": "The Chainsmokers & Coldplay",
+    "genre": "Pop",
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "id": "pop-the-chainsmokers-coldplay-something-just-like-this-official-lyric-video",
+    "ecoUseOriginal": true
   },
   "dance/Avicii - Hey Brother.mp3": {
     "title": "Hey Brother",
