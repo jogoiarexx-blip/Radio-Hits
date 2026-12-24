@@ -1129,58 +1129,58 @@
       "djEnergyCueSec": 0.0
     },
     "religiosas/Acalma minha tempestade   Frei Gilson ao vivo (360º).m4a": {
-      "sha256": "2487637bba24bc7a6d41019ef5a9b14323465bc2ddd8156ffb9e46337ce61ad2",
-      "lufs": -10.3,
-      "truePeakDbfs": 0.9,
-      "sampleSeconds": 35,
-      "gainDb": -4.0,
+      "sha256": "938950b9a7680154561916ad1bc17151f73e71ec35adabfd5f43579724444c3e",
       "djIntroSec": 0.0,
-      "djEnergyCueSec": 0.0
+      "djEnergyCueSec": 0.0,
+      "lufs": -10.3,
+      "truePeakDbfs": 1.6,
+      "sampleSeconds": 35,
+      "gainDb": -4.0
     },
     "religiosas/Deixa Deus sonhar em ti (com Bruna Ramos)   Frei Gilson ao vivo (360º).m4a": {
-      "sha256": "c2c3fc094fedc6b0ab1038139cccb0352274c94c43438504eb3173067bee8dd1",
-      "lufs": -10.5,
-      "truePeakDbfs": 1.2,
-      "sampleSeconds": 35,
-      "gainDb": -3.8,
+      "sha256": "31e48b29b7d00a80226965debe86919a1e218d6c31d63decf8b09181615eb7af",
       "djIntroSec": 0.0,
-      "djEnergyCueSec": 3.85
+      "djEnergyCueSec": 3.85,
+      "lufs": -10.6,
+      "truePeakDbfs": 1.1,
+      "sampleSeconds": 35,
+      "gainDb": -3.7
     },
     "religiosas/Eu Seguirei (Ao Vivo).m4a": {
-      "sha256": "e52e40194d67e2b92d7887af52604ce5b04e276cfb8e32682743ef646cc3523b",
-      "lufs": -6.8,
-      "truePeakDbfs": 1.2,
-      "sampleSeconds": 35,
-      "gainDb": -7.5,
+      "sha256": "8f71ed7f765ac2692d86dd4a21d9716dcfd316021371237f89c063548de86ae7",
       "djIntroSec": 0.74,
-      "djEnergyCueSec": 0.0
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.1,
+      "truePeakDbfs": 2.7,
+      "sampleSeconds": 35,
+      "gainDb": -7.2
     },
     "religiosas/Eu Te Levantarei.m4a": {
-      "sha256": "f54f18b887a8c8d20e4f513914e3821a0a8c52cff17d5e6938fef3695b269d58",
-      "lufs": -7.8,
-      "truePeakDbfs": 1.3,
-      "sampleSeconds": 35,
-      "gainDb": -6.5,
+      "sha256": "6c13867403668c0ba95754ca8a7505ca6a9efb5f44fd44f2d0a8b59ec3fb60a6",
       "djIntroSec": 0.0,
-      "djEnergyCueSec": 0.0
+      "djEnergyCueSec": 0.0,
+      "lufs": -8.0,
+      "truePeakDbfs": 2.0,
+      "sampleSeconds": 35,
+      "gainDb": -6.3
     },
     "religiosas/Terra Seca   DVD Não Vou Desistir   Fraternidade São João Paulo II.m4a": {
-      "sha256": "d87a72257d3ad4dec7ec55bf44c441de905a81fc8ea5a9589ac0b0b259440b21",
-      "lufs": -7.7,
-      "truePeakDbfs": 1,
-      "sampleSeconds": 35,
-      "gainDb": -6.6,
+      "sha256": "6d6b3fb8a7e33b565e20939936814b8ea5420e42ce3d36bcf3885fab2c5321ef",
       "djIntroSec": 0.56,
-      "djEnergyCueSec": 0.0
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.8,
+      "truePeakDbfs": 2.3,
+      "sampleSeconds": 35,
+      "gainDb": -6.5
     },
     "religiosas/Tu és o centro (com Bruna Ramos)   Frei Gilson ao vivo (360º).m4a": {
-      "sha256": "36294f600cfb6afaaf06ebfe1b7304667137a0fe7ce536d38ee0af24f9f26369",
-      "lufs": -10.9,
-      "truePeakDbfs": 0.5,
-      "sampleSeconds": 35,
-      "gainDb": -3.4,
+      "sha256": "d84b16a669f220c8f6f69fa6ef3f73a3c0ed35ccf6332b7f242ea354d1b25ac7",
       "djIntroSec": 0.0,
-      "djEnergyCueSec": 3.85
+      "djEnergyCueSec": 3.85,
+      "lufs": -11.0,
+      "truePeakDbfs": 0.9,
+      "sampleSeconds": 35,
+      "gainDb": -3.3
     },
     "rock/AC DC - Back In Black (Official 4K Video).mp3": {
       "sha256": "19a94e930d342f55fc5b92e70d5240547c1cfbb0e967602065f8cfd821e81d28",
