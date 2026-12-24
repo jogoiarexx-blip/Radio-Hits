@@ -675,14 +675,6 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
   },
-  "country/Luke Combs - Forever After All (Official Video)-new.mp3": {
-    "title": "Forever After All",
-    "artist": "Luke Combs",
-    "genre": "Country",
-    "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false,
-    "enabled": false
-  },
   "country/Luke Combs - Forever After All.m4a": {
     "title": "Forever After All",
     "artist": "Luke Combs",
@@ -733,14 +725,6 @@
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
-  },
-  "country/Shania Twain - You’re Still The One (Official Music Video)-new.mp3": {
-    "title": "You're Still the One",
-    "artist": "Shania Twain",
-    "genre": "Country",
-    "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false,
-    "enabled": false
   },
   "country/Shania Twain - Youre Still The One.m4a": {
     "title": "You're Still the One",
