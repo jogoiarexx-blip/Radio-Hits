@@ -1785,6 +1785,15 @@
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
+    "romanticas/Eric Carmen - Hungry Eyes.m4a": {
+      "sha256": "d627bb1c8e1b4eef6cd50d037a87d1e1136c55b20017bd58e76e2b446507638c",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -13.8,
+      "truePeakDbfs": 0.2,
+      "sampleSeconds": 35,
+      "gainDb": -0.5
+    },
     "romanticas/Glory of Love-new.mp3": {
       "sha256": "dd8a387b90241c98254289e9d4f9f0b72d0eacab45b9340bd4707b6d03e2b5bd",
       "lufs": -10.7,
@@ -1794,14 +1803,23 @@
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
-    "romanticas/Richard Marx - Right Here Waiting (Official Music Video).m4a": {
-      "sha256": "1c650bc70a991584a1fa5ae849e001bfebfcfd5d4e8a64122279468ffbf6cbad",
-      "lufs": -10.8,
-      "truePeakDbfs": 0.3,
-      "sampleSeconds": 35,
-      "gainDb": -3.5,
+    "romanticas/Glory of Love.m4a": {
+      "sha256": "ba1f76752b571725f06a74a73b9a44d8280ebe505ec1d8e0b2af46befcc83eb0",
       "djIntroSec": 0.0,
-      "djEnergyCueSec": 3.85
+      "djEnergyCueSec": 0.0,
+      "lufs": -10.7,
+      "truePeakDbfs": 1.0,
+      "sampleSeconds": 35,
+      "gainDb": -3.6
+    },
+    "romanticas/Richard Marx - Right Here Waiting (Official Music Video).m4a": {
+      "sha256": "a3a03df5505756379cdfd3bfeee3fbd04234b1327b502723c5859645b3428a6f",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 3.85,
+      "lufs": -10.9,
+      "truePeakDbfs": 0.7,
+      "sampleSeconds": 35,
+      "gainDb": -3.4
     },
     "romanticas/Run to Me-new.mp3": {
       "sha256": "cc22e6d39b1b42c14e8c0362b2a737ef8d3ea0f94cb720674f2751a0e4ae3a6b",
@@ -1812,14 +1830,23 @@
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
-    "romanticas/Savage Garden - Truly Madly Deeply.m4a": {
-      "sha256": "be7f64a8ba24904424e8e742f0ba8e5133a8565cbada687c3272cc5cc9f403e4",
-      "djIntroSec": 1.2,
-      "djEnergyCueSec": 3.85,
-      "lufs": -11.9,
-      "truePeakDbfs": -0.3,
+    "romanticas/Run to Me.m4a": {
+      "sha256": "b79f89c567cf02282d0cbdab83e093bcbfcba42536ed58339e47f71d5bd236a1",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -15.9,
+      "truePeakDbfs": -1.7,
       "sampleSeconds": 35,
-      "gainDb": -2.4
+      "gainDb": 0.0
+    },
+    "romanticas/Savage Garden - Truly Madly Deeply.m4a": {
+      "sha256": "baa1c1502f90d534ac6eb80a5c8fd2fe3daf8740124e8512bb0caf38f094f43b",
+      "djIntroSec": 1.19,
+      "djEnergyCueSec": 3.85,
+      "lufs": -11.8,
+      "truePeakDbfs": 0.4,
+      "sampleSeconds": 35,
+      "gainDb": -2.5
     }
   }
 }
