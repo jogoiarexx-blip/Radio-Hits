@@ -127,6 +127,9 @@ def main():
         source='./musicas/'+ '/'.join(quote(part) for part in path.relative_to(MUSIC).parts)
         # A edicao compacta e gerada apenas no Pages. Originais nao mudam.
         low_source='./musicas-leves/'+ '/'.join(quote(part) for part in path.relative_to(MUSIC).with_suffix('.m4a').parts)
+        # Faixas previamente otimizadas podem compartilhar o mesmo arquivo nos dois modos.
+        if meta.get('ecoUseOriginal') is True:
+            low_source=source
         loudness=volume_profiles.get(rel,{})
         gain=max(-10.0,min(0.0,float(loudness.get('gainDb') or 0.0)))
         # Ponto opcional e conservador de entrada, exclusivo do DJ automático.
@@ -188,3 +191,4 @@ def main():
     print(f'Catálogo gerado: {len(tracks)} músicas + {len(jingles)} entradas de vinheta / {sum(t["duration"] for t in tracks+jingles):.1f}s de rádio. -> {target}')
 
 if __name__=='__main__': main()
+

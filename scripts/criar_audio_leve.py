@@ -16,6 +16,12 @@ def jobs():
         if song.get("isJingle"):continue
         original=unquote(song["src"]).removeprefix("./")
         reduced=unquote(song.get("lowSrc","")).removeprefix("./")
+        # Uma faixa ja compacta pode usar o proprio arquivo tambem no modo ECO.
+        if reduced == original and original.startswith("musicas/"):
+            source=(DIST/original).resolve()
+            if not source.is_relative_to((DIST/"musicas").resolve()) or not source.is_file():
+                raise ValueError("Origem ECO invalida: "+str(song.get("id")))
+            continue
         if not original.startswith("musicas/") or not reduced.startswith("musicas-leves/"):
             raise ValueError("Origem/variante invalida "+str(song.get("id")))
         src=(DIST/original).resolve()
@@ -67,3 +73,4 @@ def main():
         if not dst.is_file():raise RuntimeError("Incompleto: "+str(dst))
 
 if __name__=="__main__":main()
+

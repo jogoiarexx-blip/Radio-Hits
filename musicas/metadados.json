@@ -1352,7 +1352,8 @@
     "year": 1985,
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false,
-    "id": "as-melhores-80-e-90-a-ha-take-on-me-official-video-4k-new"
+    "id": "as-melhores-80-e-90-a-ha-take-on-me-official-video-4k-new",
+    "ecoUseOriginal": true
   },
   "as melhores 80 e 90/Alphaville - Forever Young.m4a": {
     "title": "Forever Young",
@@ -1360,7 +1361,8 @@
     "genre": "Anos 80 e 90",
     "year": 1984,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "as melhores 80 e 90/Modern Talking - Cheri Cheri Lady.m4a": {
     "title": "Cheri Cheri Lady",
@@ -1368,7 +1370,8 @@
     "genre": "Anos 80 e 90",
     "year": 1985,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "as melhores 80 e 90/0443  Roxette - Listen To Your Heart.m4a": {
     "title": "Listen to Your Heart",
@@ -1376,7 +1379,8 @@
     "genre": "Anos 80 e 90",
     "year": 1988,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/The Cranberries - Zombie.m4a": {
     "title": "Zombie",
@@ -1384,7 +1388,8 @@
     "genre": "Rock",
     "year": 1994,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/Bon Jovi - Livin on a Prayer.m4a": {
     "title": "Livin' on a Prayer",
@@ -1392,7 +1397,8 @@
     "genre": "Rock",
     "year": 1986,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "rock/Evanescence - Bring Me to Life.m4a": {
     "title": "Bring Me to Life",
@@ -1400,7 +1406,8 @@
     "genre": "Rock",
     "year": 2003,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/50 Cent - Candy Shop.m4a": {
     "title": "Candy Shop",
@@ -1408,7 +1415,8 @@
     "genre": "Hip Hop",
     "year": 2005,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/OutKast - Hey Ya.m4a": {
     "title": "Hey Ya!",
@@ -1416,7 +1424,8 @@
     "genre": "Hip Hop",
     "year": 2003,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/Sean Paul - Temperature.m4a": {
     "title": "Temperature",
@@ -1424,7 +1433,8 @@
     "genre": "Hip Hop",
     "year": 2005,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   },
   "Hip Hop/Usher - Yeah.m4a": {
     "title": "Yeah!",
@@ -1432,6 +1442,7 @@
     "genre": "Hip Hop",
     "year": 2004,
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   }
 }
