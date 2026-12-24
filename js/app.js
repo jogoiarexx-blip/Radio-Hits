@@ -208,15 +208,16 @@
     {id:'romantica', name:'Rádio Romântica', subtitle:'Para ouvir com calma', genres:['Românticas']},
     {id:'brasil', name:'Brasil & Reggae', subtitle:'Sons brasileiros e reggae', genres:['MPB','Reggae']},
     {id:'pop', name:'Rádio Pop', subtitle:'Pop e sucessos', genres:['Pop']},
-    {id:'country', name:'Rádio Country', subtitle:'O melhor do country', genres:['Country']}
+    {id:'country', name:'Rádio Country', subtitle:'O melhor do country', genres:['Country']},
+    {id:'sertanejo', name:'Rádio Sertanejo', subtitle:'Sertanejo de todas as épocas', genres:['Sertanejo']}
   ];
   function stationDefinition() { return STATIONS.find(s => s.id === state.station) || STATIONS[0]; }
   function themedTracks(available, station) {
-    const matches = available.filter(t => !t.isJingle && station.genres.includes(t.genre));
+    const matches = available.filter(t => !t.isJingle && (station.genres.includes(t.genre) || (station.id === 'sertanejo' && String(t.genre || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().startsWith('sertanejo'))));
     const seen = new Set();
     const unique = matches.filter(t => {
       const key = (t.artist + '|' + t.title).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9|]+/g, '');
-      if (seen.has(key)) return false;
+      if (station.id !== 'sertanejo' && seen.has(key)) return false;
       seen.add(key); return true;
     });
     // A ordem é determinística para que ouvintes compartilhem o mesmo relógio.
