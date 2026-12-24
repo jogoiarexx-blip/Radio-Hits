@@ -3,6 +3,15 @@
   "method": "EBU R128 35s central; apenas atenuação",
   "targetLufs": -14.4,
   "tracks": {
+    "Hip Hop/50 Cent - Candy Shop.m4a": {
+      "sha256": "99797e7c6eea822751b612766069804b9773169943972c9042f81edeff04e1ff",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 4.35,
+      "lufs": -11.4,
+      "truePeakDbfs": -0.3,
+      "sampleSeconds": 35,
+      "gainDb": -3.0
+    },
     "Hip Hop/Akon - Smack That (feat. Eminem).mp3": {
       "sha256": "dd66c9854f6a6dbe8e3aa18d3958b6752249dd98fa5f787030cebeccfc958f33",
       "lufs": -9.4,
@@ -102,6 +111,15 @@
       "djIntroSec": 0.0,
       "djEnergyCueSec": 22.35
     },
+    "Hip Hop/OutKast - Hey Ya.m4a": {
+      "sha256": "65befc9f7cae1e31fdfc248a360b0bd95019673118f815c099b6eb5c8b02a082",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -9.1,
+      "truePeakDbfs": 0.5,
+      "sampleSeconds": 35,
+      "gainDb": -5.3
+    },
     "Hip Hop/Ridin' [F_TuSBUXgmE].mp3": {
       "sha256": "47fbf8fd38a8c065bbaec80e3612afe870aa12d0e704ac5f6082bb2b99cf1c12",
       "lufs": -9.6,
@@ -120,6 +138,15 @@
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
+    "Hip Hop/Sean Paul - Temperature.m4a": {
+      "sha256": "22494a748c5575494e78bc87dbcd3fdf0a023610d2247bbabde1160021bc34e9",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -9.0,
+      "truePeakDbfs": 1.6,
+      "sampleSeconds": 35,
+      "gainDb": -5.4
+    },
     "Hip Hop/The Real Slim Shady.m4a": {
       "sha256": "63e32d99ca2d8470e3f4425f845c33e286a009fa6ee55e279a2a42223ee96381",
       "lufs": -9.1,
@@ -137,6 +164,15 @@
       "gainDb": -7.1,
       "djIntroSec": 0.0,
       "djEnergyCueSec": 5.85
+    },
+    "Hip Hop/Usher - Yeah.m4a": {
+      "sha256": "e126d9a8e446d16058279d20a0109c65928f64c3e896c14f4f65f7d8da245bfe",
+      "djIntroSec": 1.62,
+      "djEnergyCueSec": 3.85,
+      "lufs": -10.7,
+      "truePeakDbfs": -0.1,
+      "sampleSeconds": 35,
+      "gainDb": -3.7
     },
     "Hip Hop/What Goes Around..._...Comes Around (Interlude) [bxBiTm7vtCs].mp3": {
       "sha256": "e68a74bde7043a1d612850f1ac9a5416552a1b320ce26e5e14db57d13939b9fe",
