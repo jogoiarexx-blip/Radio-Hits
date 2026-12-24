@@ -56,7 +56,11 @@ final class OfflineStore {
                 && "jogoiarexx-blip.github.io".equalsIgnoreCase(uri.getHost())
                 && (uri.getPort() == -1 || uri.getPort() == 443)
                 && uri.getQuery() == null && uri.getFragment() == null
-                && path != null && (path.startsWith("/Radio-Hits/musicas/")\n                    || (path.startsWith("/playlist-radio-hits/sertanejo/")\n                        && !path.substring("/playlist-radio-hits/sertanejo/".length()).contains("/")\n                        && !path.toLowerCase(java.util.Locale.ROOT).contains("%2f")\n                        && !path.toLowerCase(java.util.Locale.ROOT).contains("%5c")))
+                && path != null && (path.startsWith("/Radio-Hits/musicas/")
+                    || (path.startsWith("/playlist-radio-hits/sertanejo/")
+                        && !path.substring("/playlist-radio-hits/sertanejo/".length()).contains("/")
+                        && !path.toLowerCase(java.util.Locale.ROOT).contains("%2f")
+                        && !path.toLowerCase(java.util.Locale.ROOT).contains("%5c")))
                 && (path.toLowerCase().endsWith(".mp3")
                  || path.toLowerCase().endsWith(".m4a")
                  || path.toLowerCase().endsWith(".ogg")
