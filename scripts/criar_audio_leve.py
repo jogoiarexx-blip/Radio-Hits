@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AAC-LC 32 kbps mono, exclusivo para modo econômico do site; preserva originais."""
+"""Valida fontes de audio e gera variantes apenas quando o catalogo as exigir."""
 from __future__ import annotations
 import concurrent.futures, json, shutil, subprocess, sys
 from pathlib import Path
@@ -73,4 +73,5 @@ def main():
         if not dst.is_file():raise RuntimeError("Incompleto: "+str(dst))
 
 if __name__=="__main__":main()
+
 

@@ -11,13 +11,9 @@ for song in songs:
     source=unquote(song["src"]).removeprefix("./")
     light=unquote(song["lowSrc"]).removeprefix("./")
     assert source.startswith("musicas/"),source
-    if light == source:
-        assert light.endswith(".m4a"),light
-        continue
-    assert light.startswith("musicas-leves/"),light
-    assert light.endswith(".m4a"),light
-    assert light.removeprefix("musicas-leves/")==source.removeprefix("musicas/").rsplit(".",1)[0]+".m4a"
-    assert light not in names,light
-    names.add(light)
+    assert light == source, f"Copia economica inesperada: {light}"
+    assert source not in names, source
+    names.add(source)
 print(f"VARIANTES LEVES OK: {len(songs)} fontes diferentes, URLs sem colisoes.")
+
 

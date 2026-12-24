@@ -692,7 +692,7 @@
     if(!button)return;
     button.setAttribute('aria-pressed',String(state.dataSaver));
     button.textContent=state.dataSaver?'Dados: ECO':'Dados: Normal';
-    button.title=state.dataSaver?'ECO: AAC 48 kbps; toque para qualidade normal':'Toque para economizar dados móveis';
+    button.title=state.dataSaver?'Economia: pré-carga reduzida; toque para desativar':'Ative para reduzir a pré-carga; o áudio será o mesmo';
     button.classList.toggle('is-active',state.dataSaver);
   }
   $('data-saver-toggle')?.addEventListener('click',()=>{
@@ -700,8 +700,8 @@
     persist();
     refreshDataSaverButton();
     if(state.dataSaver && standby)clearStandby();
-    toast(state.dataSaver?'Economia ligada. Na próxima faixa, áudio mais leve.':
-      'Qualidade original a partir da próxima faixa.');
+    toast(state.dataSaver?'Economia ligada: pré-carga reduzida, mesmo áudio.':
+      'Economia desligada: pré-carga normal.');
   });
   refreshDataSaverButton();
   // Executado próximo ao fim da faixa. Não faz pré-download de toda a biblioteca.
@@ -1303,4 +1303,5 @@
   setInterval(() => { if (!document.hidden) refreshCatalog(false); }, 60*60*1000);
   init();
 })();
+
 

@@ -7,8 +7,7 @@ const cat=JSON.parse(read('catalogo.json')),songs=cat.tracks.filter(t=>!t.isJing
 assert.ok(songs.length>=150,'desativar seis demos não deve afetar as músicas comerciais válidas');
 assert.equal(songs.filter(t=>t.lowSrc).length,songs.length);
 for(const t of songs) {
-  assert.ok(t.lowSrc === t.src || t.lowSrc.startsWith('./musicas-leves/'),t.lowSrc);
-  assert.match(t.lowSrc,/\.m4a$/);
+  assert.equal(t.lowSrc, t.src, 'Cada faixa deve reutilizar o arquivo principal');
 }
 assert.match(app,/dataSaver: typeof saved\.dataSaver/);
 assert.match(app,/streamSrc:streamSource\(t\)/);
@@ -32,5 +31,6 @@ assert.equal(check(true,false),low,'economia usa AAC');
 assert.equal(check(false,false),original,'modo normal usa original');
 assert.equal(check(true,true),original,'original offline tem prioridade');
 assert.match(read('android/app/src/main/java/br/com/radiohits/app/MainActivity.java'),/approvedLowStream/);
-console.log('ECO OK: modo móvel, URLs comprimidas, offline e cache.');
+console.log('ECO OK: arquivos compartilhados, pré-carga reduzida, offline e cache.');
+
 
