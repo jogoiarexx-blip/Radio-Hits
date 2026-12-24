@@ -587,13 +587,6 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
   },
-  "romanticas/Run to Me-new.mp3": {
-    "title": "Run to Me",
-    "genre": "Românticas",
-    "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false,
-    "enabled": false
-  },
   "romanticas/Run to Me.m4a": {
     "title": "Run to Me",
     "genre": "Românticas",
@@ -725,13 +718,6 @@
     "genre": "Anos 80 e 90",
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
-  },
-  "romanticas/Glory of Love-new.mp3": {
-    "title": "Glory of Love",
-    "genre": "Românticas",
-    "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false,
-    "enabled": false
   },
   "romanticas/Glory of Love.m4a": {
     "title": "Glory of Love",
@@ -1045,16 +1031,6 @@
     "year": 1986,
     "cover": "./assets/capas/genero-rock.svg",
     "downloadAllowed": false
-  },
-  "romanticas/Eric Carmen - Hungry Eyes (Official HD Video).mp3": {
-    "id": "eric-carmen-hungry-eyes-official-hd-video",
-    "title": "Hungry Eyes",
-    "artist": "Eric Carmen",
-    "genre": "Românticas",
-    "year": 1987,
-    "cover": "./assets/capas/genero-radio-hits.svg",
-    "downloadAllowed": false,
-    "enabled": false
   },
   "romanticas/Eric Carmen - Hungry Eyes.m4a": {
     "id": "eric-carmen-hungry-eyes-official-hd-video",
