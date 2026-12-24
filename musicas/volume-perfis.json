@@ -696,6 +696,42 @@
       "djIntroSec": 0.0,
       "djEnergyCueSec": 0.0
     },
+    "country/Aint-No-Love-In-Oklahoma-AAC128.m4a": {
+      "sha256": "42f8c8934c97bce29574252f9b9107a0fc3abf0794ef8ea95ee6b0a6a6f5efdb",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -13.9,
+      "truePeakDbfs": -1.1,
+      "sampleSeconds": 35,
+      "gainDb": -0.4
+    },
+    "country/Beautiful-Crazy-AAC128.m4a": {
+      "sha256": "d660f9ced20a98997eb39a5bf989aba752e8c8e6a624f86726cbd8af0fd57cb5",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -10.4,
+      "truePeakDbfs": -0.1,
+      "sampleSeconds": 35,
+      "gainDb": -3.9
+    },
+    "country/Fast-Car-AAC128.m4a": {
+      "sha256": "1979fc9b6478b6798ace6d76ebca051ede583989bdbb4c765df3d8e50266f1de",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -20.8,
+      "truePeakDbfs": -1.7,
+      "sampleSeconds": 35,
+      "gainDb": 0.0
+    },
+    "country/Hurricane-AAC128.m4a": {
+      "sha256": "c83cdf9e69c0fa459e063c6b7e762154dcc56343430f66448b420a09718e1abd",
+      "djIntroSec": 0.56,
+      "djEnergyCueSec": 0.0,
+      "lufs": -8.0,
+      "truePeakDbfs": 2.0,
+      "sampleSeconds": 35,
+      "gainDb": -6.3
+    },
     "country/Luke Combs - Forever After All.m4a": {
       "sha256": "60e35267a44215b7ccffb1764be5e1be34d2451f2de4609297d47e2dbfc14903",
       "djIntroSec": 0.83,
