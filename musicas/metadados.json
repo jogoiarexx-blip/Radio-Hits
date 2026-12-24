@@ -1672,7 +1672,7 @@
     "downloadAllowed": false
   },
   "sertanejo/05 - Um beijo.m4a": {
-    "title": "Um beijo (faixa 05)",
+    "title": "Um beijo",
     "artist": "Artista não informado",
     "genre": "Sertanejo",
     "cover": "./assets/capas/padrao.svg",
@@ -1687,13 +1687,6 @@
   },
   "sertanejo/07 - Cê topa.m4a": {
     "title": "Cê topa",
-    "artist": "Artista não informado",
-    "genre": "Sertanejo",
-    "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
-  },
-  "sertanejo/08 - Um beijo.m4a": {
-    "title": "Um beijo (faixa 08)",
     "artist": "Artista não informado",
     "genre": "Sertanejo",
     "cover": "./assets/capas/padrao.svg",
