@@ -11,13 +11,15 @@ disabled={name for name,record in metadata.items() if isinstance(record,dict) an
 AUDIO={'.mp3','.ogg','.m4a','.wav','.flac','.aac','.opus'}
 # Mesma função usada pelo gerador: não divergir ao julgar áudios ilegíveis.
 from gerar_catalogo import duration
-expected=set()
+external=json.loads((ROOT/'musicas-externas.json').read_text(encoding='utf-8')).get('tracks', [])
+external_paths={entry['local'] for entry in external}
+expected={unquote(entry['track']['src']) for entry in external}
 unreadable=[]
 for p in MUSIC.rglob('*'):
     if not p.is_file() or p.suffix.lower() not in AUDIO:
         continue
     relative=p.relative_to(MUSIC).as_posix()
-    if relative in disabled: continue
+    if relative in disabled or relative in external_paths: continue
     src='./musicas/'+relative
     if duration(p) is None:
         unreadable.append(src)

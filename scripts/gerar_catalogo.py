@@ -13,6 +13,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 MUSIC = ROOT / 'musicas'
 META = MUSIC / 'metadados.json'
+EXTERNAL = ROOT / 'musicas-externas.json'
 EXTENSIONS = {'.mp3', '.m4a', '.ogg', '.opus', '.wav', '.flac', '.aac'}
 
 
@@ -100,6 +101,8 @@ def main():
     profile_file=MUSIC / 'volume-perfis.json'
     volume_profiles=json.loads(profile_file.read_text(encoding='utf-8')).get('tracks',{}) if profile_file.exists() else {}
     files=[p for p in MUSIC.rglob('*') if p.is_file() and p.suffix.lower() in EXTENSIONS]
+    external = json.loads(EXTERNAL.read_text(encoding='utf-8')).get('tracks', []) if EXTERNAL.exists() else []
+    external_paths = {entry['local'] for entry in external}
     positions={path:i for i,path in enumerate(metadata)}
     files.sort(key=lambda p:(0,positions[p.relative_to(MUSIC).as_posix()]) if p.relative_to(MUSIC).as_posix() in positions
                else (1,p.relative_to(MUSIC).as_posix().lower()))
@@ -107,6 +110,7 @@ def main():
     ids=set()
     for path in files:
         rel=path.relative_to(MUSIC).as_posix()
+        if rel in external_paths: continue  # cópia de segurança enquanto a migração é testada
         meta=metadata.get(rel,{})
         if not isinstance(meta,dict): meta={}
         # A faixa pode permanecer fisicamente no Git, mas nao participa do app.
@@ -156,6 +160,18 @@ def main():
         dj_energy=round(estimated_energy,2) if 4.0<=estimated_energy<=24.0 else 0.0
         tracks.append({'id':ident,'title':title,'artist':artist,'genre':genre,'duration':seconds,'src':source,'lowSrc':low_source,'cover':cover,'year':meta.get('year',2026),'downloadAllowed':meta.get('downloadAllowed') is True,
                        'gainDb':gain,'loudnessLufs':loudness.get('lufs'),'djIntroSec':dj_intro,'djEnergyCueSec':dj_energy})
+    for entry in external:
+        track = entry['track']
+        src = track.get('src', '')
+        local = entry.get('local', '')
+        if (not local.startswith('sertanejo/') or '/' in local[len('sertanejo/'):] or
+            src != '../playlist-radio-hits/' + '/'.join(quote(part) for part in local.split('/')) or
+            track.get('lowSrc') != src or track.get('genre') != 'Sertanejo' or
+            not track.get('id') or not track.get('title') or float(track.get('duration') or 0) <= 0 or
+            track['id'] in ids):
+            raise ValueError('Faixa externa inválida ou duplicada: ' + str(local))
+        ids.add(track['id'])
+        tracks.append(track)
     # A cada 5 músicas, alternar determinística e ciclicamente
     # três vinhetas femininas. IDs continuam exclusivos e estáveis.
     # O relógio UTC usa durações exatas de cada MP3 (incluindo VBR padding).

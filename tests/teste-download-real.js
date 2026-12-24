@@ -37,6 +37,10 @@ assert.ok(offline && !offline.isNative);
 assert.equal(offline.isCatalogAudio(catalog.tracks[0].src),true);
 assert.equal(offline.isCatalogAudio('https://outro-servidor.com/musicas/music.mp3'),false);
 assert.equal(offline.isCatalogAudio('../admin/config.json'),false);
+assert.equal(offline.isCatalogAudio('../playlist-radio-hits/sertanejo/01%20-%20teste.m4a'),true);
+assert.equal(offline.isCatalogAudio('../playlist-radio-hits/rock/teste.mp3'),false);
+assert.equal(offline.isCatalogAudio('../playlist-radio-hits/sertanejo/dir%2Fteste.m4a'),false);
+assert.equal(offline.isCatalogAudio('../playlist-radio-hits/sertanejo/teste.m4a?x=1'),false);
 assert.equal(offline.isCatalogAudio('./musicas/malicioso.html'),false);
 // As seis demos originais estão desativadas. O fluxo de teste usa duas
 // faixas sintéticas autorizadas para nunca depender de gravações comerciais.
@@ -46,8 +50,9 @@ assert.ok(!catalog.tracks.some(t=>t.artist==='Pulso Originals'),
   'Faixas demonstrativas não devem voltar à biblioteca');
 const commercial={id:'qa-audio-local-1',src:'./musicas/qa-audio-local-1.mp3',downloadAllowed:true};
 const original={id:'qa-audio-local-2',src:'./musicas/qa-audio-local-2.mp3',downloadAllowed:true};
+const external={id:'qa-audio-externo',src:'../playlist-radio-hits/sertanejo/teste.m4a',downloadAllowed:true};
 (async()=>{
-  for(const t of [commercial,original]){
+  for(const t of [commercial,original,external]){
     const progress=[];
     await offline.download(t,p=>progress.push(p));
     const saved=await offline.list();
@@ -56,7 +61,7 @@ const original={id:'qa-audio-local-2',src:'./musicas/qa-audio-local-2.mp3',downl
     assert.ok(offlineSrc.startsWith('blob:'),'Player não usa mídia local');
     assert.ok(progress.includes(100),'Progresso não concluiu');
   }
-  assert.equal(calls.length,2,'Devem ocorrer somente downloads explícitos');
+  assert.equal(calls.length,3,'Devem ocorrer somente downloads explícitos');
   await offline.remove(commercial);
   assert.ok(!(await offline.list()).has(offline.absolute(commercial.src)),'Remoção não funcionou');
   const app=fs.readFileSync(path.join(__dirname,'../js/app.js'),'utf8');

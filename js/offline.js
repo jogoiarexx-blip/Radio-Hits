@@ -46,7 +46,10 @@
     try {
       const url = new URL(source, document.baseURI);
       const root = new URL('./musicas/',document.baseURI);
-      return url.origin === root.origin && url.pathname.startsWith(root.pathname)
+      const external = '/playlist-radio-hits/sertanejo/';
+      const tail = url.pathname.startsWith(external) ? url.pathname.slice(external.length) : '';
+      const externalAllowed = !!tail && !/%2f|%5c/i.test(tail) && !tail.includes('/') && !url.search && !url.hash;
+      return url.origin === root.origin && (url.pathname.startsWith(root.pathname) || externalAllowed)
         && /\.(mp3|m4a|ogg|opus|wav|flac|aac)$/i.test(url.pathname);
     } catch (_) { return false; }
   };

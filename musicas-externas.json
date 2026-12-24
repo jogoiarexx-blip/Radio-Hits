@@ -1,0 +1,536 @@
+{
+  "tracks": [
+    {
+      "local": "sertanejo/01 - Escreve Aí.m4a",
+      "track": {
+        "id": "sertanejo-01-escreve-ai",
+        "title": "Escreve Aí",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 253.124,
+        "src": "../playlist-radio-hits/sertanejo/01%20-%20Escreve%20A%C3%AD.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/01%20-%20Escreve%20A%C3%AD.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -2.8,
+        "loudnessLufs": -10.5,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/02 - Eu Não Merecia Isso.m4a",
+      "track": {
+        "id": "sertanejo-02-eu-nao-merecia-isso",
+        "title": "Eu Não Merecia Isso",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 208.533,
+        "src": "../playlist-radio-hits/sertanejo/02%20-%20Eu%20N%C3%A3o%20Merecia%20Isso.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/02%20-%20Eu%20N%C3%A3o%20Merecia%20Isso.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -4.4,
+        "loudnessLufs": -8.9,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/03 - Vou voar.m4a",
+      "track": {
+        "id": "sertanejo-03-vou-voar",
+        "title": "Vou voar",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 228.7,
+        "src": "../playlist-radio-hits/sertanejo/03%20-%20Vou%20voar.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/03%20-%20Vou%20voar.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -5.1,
+        "loudnessLufs": -8.2,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/04 - As lembranças vão na mala.m4a",
+      "track": {
+        "id": "sertanejo-04-as-lembrancas-vao-na-mala",
+        "title": "As lembranças vão na mala",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 227.602,
+        "src": "../playlist-radio-hits/sertanejo/04%20-%20As%20lembran%C3%A7as%20v%C3%A3o%20na%20mala.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/04%20-%20As%20lembran%C3%A7as%20v%C3%A3o%20na%20mala.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -5.5,
+        "loudnessLufs": -7.8,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/05 - Um beijo.m4a",
+      "track": {
+        "id": "sertanejo-05-um-beijo",
+        "title": "Um beijo",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 192.755,
+        "src": "../playlist-radio-hits/sertanejo/05%20-%20Um%20beijo.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/05%20-%20Um%20beijo.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -6,
+        "loudnessLufs": -7.3,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/06 - Amar não é pecado.m4a",
+      "track": {
+        "id": "sertanejo-06-amar-nao-e-pecado",
+        "title": "Amar não é pecado",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 213.757,
+        "src": "../playlist-radio-hits/sertanejo/06%20-%20Amar%20n%C3%A3o%20%C3%A9%20pecado.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/06%20-%20Amar%20n%C3%A3o%20%C3%A9%20pecado.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -5.3,
+        "loudnessLufs": -8,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/07 - Cê topa.m4a",
+      "track": {
+        "id": "sertanejo-07-ce-topa",
+        "title": "Cê topa",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 168.2,
+        "src": "../playlist-radio-hits/sertanejo/07%20-%20C%C3%AA%20topa.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/07%20-%20C%C3%AA%20topa.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -5.7,
+        "loudnessLufs": -7.6,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/09 - Super amor.m4a",
+      "track": {
+        "id": "sertanejo-09-super-amor",
+        "title": "Super amor",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 182.934,
+        "src": "../playlist-radio-hits/sertanejo/09%20-%20Super%20amor.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/09%20-%20Super%20amor.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -5.6,
+        "loudnessLufs": -7.7,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/10 - Sograo Caprichou.m4a",
+      "track": {
+        "id": "sertanejo-10-sograo-caprichou",
+        "title": "Sograo Caprichou",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 167.503,
+        "src": "../playlist-radio-hits/sertanejo/10%20-%20Sograo%20Caprichou.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/10%20-%20Sograo%20Caprichou.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -4.7,
+        "loudnessLufs": -8.6,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/11 - Meteoro.m4a",
+      "track": {
+        "id": "sertanejo-11-meteoro",
+        "title": "Meteoro",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 207.046,
+        "src": "../playlist-radio-hits/sertanejo/11%20-%20Meteoro.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/11%20-%20Meteoro.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -4,
+        "loudnessLufs": -9.3,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/12 - Incondicional.m4a",
+      "track": {
+        "id": "sertanejo-12-incondicional",
+        "title": "Incondicional",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 191.762,
+        "src": "../playlist-radio-hits/sertanejo/12%20-%20Incondicional.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/12%20-%20Incondicional.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -5.6,
+        "loudnessLufs": -7.7,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/13 - Nega.m4a",
+      "track": {
+        "id": "sertanejo-13-nega",
+        "title": "Nega",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 171.021,
+        "src": "../playlist-radio-hits/sertanejo/13%20-%20Nega.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/13%20-%20Nega.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -5.7,
+        "loudnessLufs": -7.6,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/14 - Te vivo.m4a",
+      "track": {
+        "id": "sertanejo-14-te-vivo",
+        "title": "Te vivo",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 216.892,
+        "src": "../playlist-radio-hits/sertanejo/14%20-%20Te%20vivo.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/14%20-%20Te%20vivo.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "year": 2026,
+        "downloadAllowed": false,
+        "gainDb": -6.1,
+        "loudnessLufs": -7.2,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 01 - Tremelê.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-01-tremele",
+        "title": "Tremelê",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 200.207,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2001%20-%20Tremel%C3%AA.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2001%20-%20Tremel%C3%AA.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -1.7,
+        "loudnessLufs": -11.6,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 02 - Instinto Animal.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-02-instinto-animal",
+        "title": "Instinto Animal",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 217.012,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2002%20-%20Instinto%20Animal.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2002%20-%20Instinto%20Animal.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -2.5,
+        "loudnessLufs": -10.8,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 03 - Dona do Meu Destino.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-03-dona-do-meu-destino",
+        "title": "Dona do Meu Destino",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 236.587,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2003%20-%20Dona%20do%20Meu%20Destino.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2003%20-%20Dona%20do%20Meu%20Destino.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -1.7,
+        "loudnessLufs": -11.6,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 04 - Rodeiomania.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-04-rodeiomania",
+        "title": "Rodeiomania",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 221.259,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2004%20-%20Rodeiomania.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2004%20-%20Rodeiomania.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -2,
+        "loudnessLufs": -11.3,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 05 - Arrasou.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-05-arrasou",
+        "title": "Arrasou",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 242.035,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2005%20-%20Arrasou.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2005%20-%20Arrasou.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -2.7,
+        "loudnessLufs": -10.6,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 06 - Feminina.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-06-feminina",
+        "title": "Feminina",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 217.566,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2006%20-%20Feminina.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2006%20-%20Feminina.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -1.9,
+        "loudnessLufs": -11.4,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 07 - A Pancada da Paixão.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-07-a-pancada-da-paixao",
+        "title": "A Pancada da Paixão",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 185.895,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2007%20-%20A%20Pancada%20da%20Paix%C3%A3o.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2007%20-%20A%20Pancada%20da%20Paix%C3%A3o.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -2.9,
+        "loudnessLufs": -10.4,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 08 - Mais um Apaixonado.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-08-mais-um-apaixonado",
+        "title": "Mais um Apaixonado",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 217.474,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2008%20-%20Mais%20um%20Apaixonado.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2008%20-%20Mais%20um%20Apaixonado.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -2.2,
+        "loudnessLufs": -11.1,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 09 - Isso É Que É Paixão.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-09-isso-e-que-e-paixao",
+        "title": "Isso É Que É Paixão",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 239.865,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2009%20-%20Isso%20%C3%89%20Que%20%C3%89%20Paix%C3%A3o.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2009%20-%20Isso%20%C3%89%20Que%20%C3%89%20Paix%C3%A3o.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -1.8,
+        "loudnessLufs": -11.5,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 10 - Mala Amarela.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-10-mala-amarela",
+        "title": "Mala Amarela",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 172.691,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2010%20-%20Mala%20Amarela.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2010%20-%20Mala%20Amarela.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -1.3,
+        "loudnessLufs": -12,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 11 - Pinga Na Cabeça.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-11-pinga-na-cabeca",
+        "title": "Pinga Na Cabeça",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 161.657,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2011%20-%20Pinga%20Na%20Cabe%C3%A7a.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2011%20-%20Pinga%20Na%20Cabe%C3%A7a.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -2.2,
+        "loudnessLufs": -11.1,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 12 - Quando Digo Eu Te Amo.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-12-quando-digo-eu-te-amo",
+        "title": "Quando Digo Eu Te Amo",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 235.987,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2012%20-%20Quando%20Digo%20Eu%20Te%20Amo.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2012%20-%20Quando%20Digo%20Eu%20Te%20Amo.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -2.6,
+        "loudnessLufs": -10.7,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 7.85
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 13 - Jeito Cowboy.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-13-jeito-cowboy",
+        "title": "Jeito Cowboy",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 218.258,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2013%20-%20Jeito%20Cowboy.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2013%20-%20Jeito%20Cowboy.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -2,
+        "loudnessLufs": -11.3,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 14 - Peão.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-14-peao",
+        "title": "Peão",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 214.75,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2014%20-%20Pe%C3%A3o.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2014%20-%20Pe%C3%A3o.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -1.6,
+        "loudnessLufs": -11.7,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/Zé Henrique & Gabriel - 15 - Um Louco.m4a",
+      "track": {
+        "id": "sertanejo-ze-henrique-gabriel-15-um-louco",
+        "title": "Um Louco",
+        "artist": "Zé Henrique & Gabriel",
+        "genre": "Sertanejo",
+        "duration": 239.634,
+        "src": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2015%20-%20Um%20Louco.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/Z%C3%A9%20Henrique%20%26%20Gabriel%20-%2015%20-%20Um%20Louco.m4a",
+        "cover": "./assets/capas/ze-henrique-gabriel-tremele.webp",
+        "year": 2015,
+        "downloadAllowed": false,
+        "gainDb": -2.4,
+        "loudnessLufs": -10.9,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    }
+  ]
+}

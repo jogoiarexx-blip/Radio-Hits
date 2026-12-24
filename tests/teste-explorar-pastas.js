@@ -63,6 +63,7 @@ if (catalog.tracks.some(t=>t.genre==='Música Religiosa'))
 assert.ok(folders.some(f=>f.id==='as melhores 80 e 90'&&f.count>0),'Anos 80 e 90 precisam aparecer');
 assert.equal(ctx.trackFolder({src:'./musicas/Hip%20Hop/Faixa%20nova.mp3'}),'Hip Hop');
 assert.equal(ctx.trackFolder({src:'./musicas/rock/musica.mp3'}),'rock');
+assert.equal(ctx.trackFolder({src:'../playlist-radio-hits/sertanejo/teste.m4a'}),'sertanejo');
 assert.equal(ctx.trackFolder({src:'./musicas/sol-de-vidro.mp3'}),'Avulsas');
 assert.equal(ctx.folderLabel('as melhores 80 e 90'),'Anos 80 e 90');
 assert.equal(ctx.folderLabel('classicos'),'Clássicos');

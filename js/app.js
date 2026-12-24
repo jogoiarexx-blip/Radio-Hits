@@ -329,7 +329,7 @@
   };
   // As pastas vêm do caminho real de cada arquivo no catálogo.
   function trackFolder(track) {
-    const match = String(track?.src || '').match(/^\.?\/?musicas\/([^/?#]+)\//i);
+    const match = String(track?.src || '').match(/^(?:\.?\/?musicas\/|\.\.\/playlist-radio-hits\/)([^/?#]+)\//i);
     if (!match) return 'Avulsas';
     try { return decodeURIComponent(match[1]); } catch (_) { return match[1]; }
   }

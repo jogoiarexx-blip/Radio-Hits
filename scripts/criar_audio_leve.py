@@ -16,6 +16,8 @@ def jobs():
         if song.get("isJingle"):continue
         original=unquote(song["src"]).removeprefix("./")
         reduced=unquote(song.get("lowSrc","")).removeprefix("./")
+        if original.startswith('../playlist-radio-hits/sertanejo/') and reduced == original:
+            continue  # a música está no outro GitHub Pages, sem cópia no dist
         # Uma faixa ja compacta pode usar o proprio arquivo tambem no modo ECO.
         if reduced == original and original.startswith("musicas/"):
             source=(DIST/original).resolve()

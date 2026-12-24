@@ -10,7 +10,7 @@ names=set()
 for song in songs:
     source=unquote(song["src"]).removeprefix("./")
     light=unquote(song["lowSrc"]).removeprefix("./")
-    assert source.startswith("musicas/"),source
+    assert source.startswith("musicas/") or source.startswith("../playlist-radio-hits/sertanejo/"),source
     assert light == source, f"Copia economica inesperada: {light}"
     assert source not in names, source
     names.add(source)
