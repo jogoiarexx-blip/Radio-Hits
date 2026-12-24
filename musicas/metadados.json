@@ -1401,5 +1401,37 @@
     "year": 2003,
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
+  },
+  "Hip Hop/50 Cent - Candy Shop.m4a": {
+    "title": "Candy Shop",
+    "artist": "50 Cent feat. Olivia",
+    "genre": "Hip Hop",
+    "year": 2005,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
+  },
+  "Hip Hop/OutKast - Hey Ya.m4a": {
+    "title": "Hey Ya!",
+    "artist": "OutKast",
+    "genre": "Hip Hop",
+    "year": 2003,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
+  },
+  "Hip Hop/Sean Paul - Temperature.m4a": {
+    "title": "Temperature",
+    "artist": "Sean Paul",
+    "genre": "Hip Hop",
+    "year": 2005,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
+  },
+  "Hip Hop/Usher - Yeah.m4a": {
+    "title": "Yeah!",
+    "artist": "Usher feat. Lil Jon & Ludacris",
+    "genre": "Hip Hop",
+    "year": 2004,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false
   }
 }
