@@ -3,6 +3,7 @@
 from pathlib import Path
 import json
 import xml.etree.ElementTree as ET
+from gerar_catalogo import GENRE_COVERS, GENERIC_COVERS
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'assets'
@@ -34,15 +35,22 @@ for track in CATALOG['tracks']:
         continue
     if not (ROOT / cover[2:]).is_file():
         errors.append(f'Capa inexistente: {track.get("id")}: {cover}')
-required_genre_art={
-    'Rock':'genero-rock.svg',
-    'Hip Hop':'genero-hiphop.svg',
-    'Anos 80 e 90':'genero-80-90.svg',
-    'Malhação Internacional 2003':'genero-malhacao.svg',
-}
+# Capas de estilo são compartilhadas; capas específicas de álbum permanecem válidas.
+for genre, cover in GENRE_COVERS.items():
+    path = ROOT / cover[2:]
+    if not path.is_file():
+        errors.append(f'Arte de estilo ausente: {genre}: {cover}')
+    else:
+        data = path.read_bytes()
+        if len(data) > 100 * 1024:
+            errors.append(f'Arte de estilo muito pesada: {genre}: {len(data)} bytes')
+        if len(data) < 12 or data[:4] != b'RIFF' or data[8:12] != b'WEBP':
+            errors.append(f'Arte WebP inválida: {genre}: {cover}')
+style_covers = set(GENRE_COVERS.values())
 for t in CATALOG['tracks']:
-    expected=required_genre_art.get(t.get('genre'))
-    if expected and not t['cover'].endswith('/'+expected):
+    expected = GENRE_COVERS.get(t.get('genre'))
+    cover = t.get('cover', '')
+    if expected and (cover in style_covers or cover in GENERIC_COVERS) and cover != expected:
         errors.append(f'Arte de gênero incorreta: {t["id"]}')
 print(f'Assets: {len(svgs)} SVGs válidos; {len(CATALOG["tracks"])} capas resolvidas; {len(errors)} erros.')
 for e in errors: print('ERRO:', e)
