@@ -1595,5 +1595,41 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false,
     "ecoUseOriginal": true
+  },
+  "country/Fast-Car-AAC128.m4a": {
+    "title": "Fast Car",
+    "artist": "Luke Combs",
+    "genre": "Country",
+    "year": 2023,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "country/Aint-No-Love-In-Oklahoma-AAC128.m4a": {
+    "title": "Ain't No Love in Oklahoma",
+    "artist": "Luke Combs",
+    "genre": "Country",
+    "year": 2024,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "country/Hurricane-AAC128.m4a": {
+    "title": "Hurricane",
+    "artist": "Luke Combs",
+    "genre": "Country",
+    "year": 2016,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
+  },
+  "country/Beautiful-Crazy-AAC128.m4a": {
+    "title": "Beautiful Crazy",
+    "artist": "Luke Combs",
+    "genre": "Country",
+    "year": 2018,
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "ecoUseOriginal": true
   }
 }
