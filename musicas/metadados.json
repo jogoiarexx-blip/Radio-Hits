@@ -680,7 +680,17 @@
     "artist": "Luke Combs",
     "genre": "Country",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "enabled": false
+  },
+  "country/Luke Combs - Forever After All.m4a": {
+    "title": "Forever After All",
+    "artist": "Luke Combs",
+    "genre": "Country",
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "id": "country-luke-combs-forever-after-all-official-video-new",
+    "ecoUseOriginal": true
   },
   "as melhores 80 e 90/a-ha - Take On Me (Official Video) [4K]-new.mp3": {
     "title": "Take On Me",
@@ -729,7 +739,17 @@
     "artist": "Shania Twain",
     "genre": "Country",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "enabled": false
+  },
+  "country/Shania Twain - Youre Still The One.m4a": {
+    "title": "You're Still the One",
+    "artist": "Shania Twain",
+    "genre": "Country",
+    "cover": "./assets/capas/padrao.svg",
+    "downloadAllowed": false,
+    "id": "country-shania-twain-youre-still-the-one-official-music-video-new",
+    "ecoUseOriginal": true
   },
   "rock/Europe - The Final Countdown (Official Video).m4a": {
     "title": "The Final Countdown",
