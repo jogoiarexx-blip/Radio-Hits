@@ -675,7 +675,7 @@
   function updateMediaSession(t) {
     if (nativeBridge || !('mediaSession' in navigator) || !t) return;
     try {
-      navigator.mediaSession.metadata = new MediaMetadata({ title:t.title, artist:t.artist, album:state.mode==='radio'?'Radio Hits':'Biblioteca Radio Hits', artwork:[{src:new URL(t.cover, document.baseURI).href,sizes:'512x512',type:'image/svg+xml'}] });
+      navigator.mediaSession.metadata = new MediaMetadata({ title:t.title, artist:t.artist, album:state.mode==='radio'?'Radio Hits':'Biblioteca Radio Hits', artwork:[{src:new URL(t.cover, document.baseURI).href}] });
       navigator.mediaSession.setActionHandler('play', () => togglePlayback());
       navigator.mediaSession.setActionHandler('pause', () => togglePlayback());
       navigator.mediaSession.setActionHandler('nexttrack', () => nextTrack());

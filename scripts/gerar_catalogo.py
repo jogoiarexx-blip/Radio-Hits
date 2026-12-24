@@ -66,6 +66,34 @@ def filename_info(stem):
     return name or stem, None
 
 
+GENRE_COVERS = {
+    "Anos 80 e 90": './assets/capas/estilo-flashback.webp',
+    "Malhação Internacional 2003": './assets/capas/estilo-malhacao.webp',
+    "Rock": './assets/capas/estilo-rock.webp',
+    "Hip Hop": './assets/capas/estilo-hiphop.webp',
+    "Pop": './assets/capas/estilo-pop.webp',
+    "Reggae": './assets/capas/estilo-reggae.webp',
+    "Dance": './assets/capas/estilo-dance.webp',
+    "Românticas": './assets/capas/estilo-romanticas.webp',
+    "MPB": './assets/capas/estilo-mpb.webp',
+    "Country": './assets/capas/estilo-country.webp',
+    "Clássicos": './assets/capas/estilo-classicos.webp',
+    "Música Religiosa": './assets/capas/estilo-gospel.webp',
+    "Summer EletroHits": './assets/capas/estilo-summer.webp',
+    "Sertanejo": './assets/capas/estilo-sertanejo.webp',
+}
+GENERIC_COVERS = {
+    './assets/capas/padrao.svg', './assets/capas/genero-radio-hits.svg',
+    './assets/capas/genero-80-90.svg', './assets/capas/genero-rock.svg',
+    './assets/capas/genero-hiphop.svg', './assets/capas/genero-malhacao.svg',
+}
+
+def cover_for_genre(cover, genre):
+    """Escolhe uma capa compartilhada sem substituir capas de álbum específicas."""
+    cover = cover or './assets/capas/padrao.svg'
+    return GENRE_COVERS.get(genre, './assets/capas/genero-radio-hits.svg') if cover in GENERIC_COVERS else cover
+
+
 def main():
     metadata=json.loads(META.read_text(encoding='utf-8')) if META.exists() else {}
     if not isinstance(metadata,dict): raise ValueError('musicas/metadados.json precisa ser um objeto JSON')
@@ -112,17 +140,7 @@ def main():
         title = str(meta.get('title') or tag_value(tags, 'title') or fallback_title).strip()
         artist = str(meta.get('artist') or tag_value(tags, 'artist') or fallback_artist or 'Artista independente').strip()
         genre = str(meta.get('genre') or (path.relative_to(MUSIC).parts[0] if len(path.relative_to(MUSIC).parts)>1 else 'Outros')).strip()
-        cover=str(meta.get('cover') or './assets/capas/padrao.svg')
-        # Capas temáticas originais para faixas comerciais sem capa licenciada.
-        # Preserva capas específicas das faixas independentes e não altera radioOrder.
-        genre_art={
-            'Anos 80 e 90':'./assets/capas/genero-80-90.svg',
-            'Rock':'./assets/capas/genero-rock.svg',
-            'Hip Hop':'./assets/capas/genero-hiphop.svg',
-            'Malhação Internacional 2003':'./assets/capas/genero-malhacao.svg',
-        }
-        if cover == './assets/capas/padrao.svg':
-            cover=genre_art.get(genre,'./assets/capas/genero-radio-hits.svg')
+        cover=cover_for_genre(meta.get('cover'), genre)
         # Keep paths relative to GitHub Pages subdirectory; quote every component.
         source='./musicas/'+ '/'.join(quote(part) for part in path.relative_to(MUSIC).parts)
         # Um unico arquivo por faixa: sem conversao ou copia adicional.
