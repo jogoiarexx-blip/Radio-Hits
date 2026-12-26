@@ -221,13 +221,23 @@
       if (station.id !== 'sertanejo' && seen.has(key)) return false;
       seen.add(key); return true;
     });
-    // A ordem é determinística para que ouvintes compartilhem o mesmo relógio.
+    // Intercala primeiro os artistas com mais faixas para evitar blocos no fim.
+    // A ordem é estável em todos os dispositivos para preservar o relógio da rádio.
+    const groups = new Map();
+    for (const track of unique) {
+      const key = String(track.artist || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(track);
+    }
     const result = [];
-    while (unique.length) {
-      const previous = result[result.length - 1];
-      let next = previous ? unique.findIndex(t => t.artist.toLowerCase() !== previous.artist.toLowerCase()) : 0;
-      if (next < 0) next = 0;
-      result.push(unique.splice(next, 1)[0]);
+    let previous = null;
+    while (result.length < unique.length) {
+      const choices = [...groups.entries()].filter(([key, tracks]) => tracks.length && key !== previous);
+      const candidates = choices.length ? choices : [...groups.entries()].filter(([, tracks]) => tracks.length);
+      candidates.sort((a, b) => b[1].length - a[1].length || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+      const [key, tracks] = candidates[0];
+      result.push(tracks.shift());
+      previous = key;
     }
     return result;
   }

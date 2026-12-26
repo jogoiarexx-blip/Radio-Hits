@@ -19,3 +19,10 @@ const sample=sertanejas[0];assert.ok(sample,'É necessário existir ao menos uma
 const variantes=[{...sample,id:'teste-a',genre:'Sertanejo Universitário'},{...sample,id:'teste-b',genre:'Sertanejo'}];
 assert.equal(ctx.themedTracks(variantes,{id:'sertanejo',genres:['Sertanejo']}).length,2,'Deve incluir subgêneros e gravações distintas com mesmo nome');
 console.log('Rádio Sertanejo inclui todas as faixas e subgêneros: OK');
+
+// Artistas concentrados devem ser distribuídos, inclusive no fim da lista.
+const skew = [...Array(6)].map((_, i) => ({id:'a'+i, artist:'Artista A', title:'A'+i, genre:'Sertanejo', src:'a', duration:10})).concat([...Array(5)].map((_, i) => ({id:'b'+i, artist:'Artista B', title:'B'+i, genre:'Sertanejo', src:'b', duration:10})));
+const ordered = ctx.themedTracks(skew, {id:'sertanejo',genres:['Sertanejo']});
+assert.equal(ordered.length, skew.length);
+assert.ok(ordered.every((t,i) => !i || t.artist !== ordered[i-1].artist), 'intercalar artistas quando possível');
+assert.deepEqual(ordered.map(t=>t.id), ctx.themedTracks(skew, {id:'sertanejo',genres:['Sertanejo']}).map(t=>t.id), 'ordem determinística');
