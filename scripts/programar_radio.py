@@ -44,9 +44,9 @@ def programar(musicas: list[dict]) -> list[dict]:
                 left = total - int(other_genre == genre)
                 others_left = remaining_count - left
                 future_excess = max(future_excess, left - 2 * (others_left + 1))
-            # Evita colocar o mesmo artista muito próximo, depois diversifica gênero.
+            # Evita trincas imediatamente; depois preserva diversidade futura e artistas.
             tie = hashlib.sha256(("radiohits-grade-v2|" + _key(song)).encode()).hexdigest()
-            return (max(0, future_excess), artist_penalty, three_penalty,
+            return (three_penalty, max(0, future_excess), artist_penalty,
                     genre_penalty, recent_penalty, -counts[genre], tie)
         winner = min(remaining, key=score)
         remaining.remove(winner)
