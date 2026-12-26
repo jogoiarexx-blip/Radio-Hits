@@ -933,19 +933,21 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
   },
-  "dance/Alok, Bruno Martini, Zeeba - Never Let Me Go (Official Music Video) [4K] [ri-fIya76ac].mp3": {
+  "dance/Alok, Bruno Martini, Zeeba - Never Let Me Go (Official Music Video) [4K] [ri-fIya76ac].m4a": {
     "title": "Never Let Me Go",
     "artist": "Alok, Bruno Martini & Zeeba",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-alok-bruno-martini-zeeba-never-let-me-go-official-music-video-4k-ri-fiya76ac"
   },
-  "dance/Avicii - The Nights (Tradução_Legendado) [Zr7v3XK_hQg].mp3": {
+  "dance/Avicii - The Nights (Tradução_Legendado) [Zr7v3XK_hQg].m4a": {
     "title": "The Nights",
     "artist": "Avicii",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-avicii-the-nights-traducao-legendado-zr7v3xk-hqg"
   },
   "rock/Avril Lavigne - I m With You (Official Video).m4a": {
     "title": "I'm With You",
@@ -954,12 +956,13 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
   },
-  "dance/Calvin Harris - Summer [Tradução_Legendado] [JkXUq3S0ELA].mp3": {
+  "dance/Calvin Harris - Summer [Tradução_Legendado] [JkXUq3S0ELA].m4a": {
     "title": "Summer",
     "artist": "Calvin Harris",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-calvin-harris-summer-traducao-legendado-jkxuq3s0ela"
   },
   "rock/Green Day - Boulevard Of Broken Dreams Official Music Video 4K Upgrade.m4a": {
     "title": "Boulevard of Broken Dreams",
@@ -998,33 +1001,37 @@
     "id": "pop-the-chainsmokers-coldplay-something-just-like-this-official-lyric-video",
     "ecoUseOriginal": true
   },
-  "dance/Avicii - Hey Brother.mp3": {
+  "dance/Avicii - Hey Brother.m4a": {
     "title": "Hey Brother",
     "artist": "Avicii",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-avicii-hey-brother"
   },
-  "dance/Avicii - Levels.mp3": {
+  "dance/Avicii - Levels.m4a": {
     "title": "Levels",
     "artist": "Avicii",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-avicii-levels"
   },
-  "dance/Avicii - Waiting For Love.mp3": {
+  "dance/Avicii - Waiting For Love.m4a": {
     "title": "Waiting for Love",
     "artist": "Avicii",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-avicii-waiting-for-love"
   },
-  "dance/Avicii - Wake Me Up (Official Lyric Video).mp3": {
+  "dance/Avicii - Wake Me Up (Official Lyric Video).m4a": {
     "title": "Wake Me Up",
     "artist": "Avicii",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-avicii-wake-me-up-official-lyric-video"
   },
   "as melhores 80 e 90/Michael Sembello - Maniac (From Flashdance ) (Official Audio).m4a": {
     "title": "Maniac",
