@@ -765,6 +765,132 @@
         "djIntroSec": 0,
         "djEnergyCueSec": 0
       }
+    },
+    {
+      "local": "sertanejo/luan-coletanea-05.m4a",
+      "track": {
+        "id": "luan-coletanea-05",
+        "title": "Sinais",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 233.561,
+        "src": "../playlist-radio-hits/sertanejo/luan-coletanea-05.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/luan-coletanea-05.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/luan-coletanea-08.m4a",
+      "track": {
+        "id": "luan-coletanea-08",
+        "title": "Everest (Part. Luan Santana)",
+        "artist": "Fernando & Sorocaba",
+        "genre": "Sertanejo",
+        "duration": 248.346,
+        "src": "../playlist-radio-hits/sertanejo/luan-coletanea-08.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/luan-coletanea-08.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/luan-coletanea-09.m4a",
+      "track": {
+        "id": "luan-coletanea-09",
+        "title": "Hoje Não (Part. Luan Santana)",
+        "artist": "Thaeme & Thiago",
+        "genre": "Sertanejo",
+        "duration": 148.323,
+        "src": "../playlist-radio-hits/sertanejo/luan-coletanea-09.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/luan-coletanea-09.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/luan-coletanea-10.m4a",
+      "track": {
+        "id": "luan-coletanea-10",
+        "title": "Química do Amor (Part. Ivete Sangalo)",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 196.493,
+        "src": "../playlist-radio-hits/sertanejo/luan-coletanea-10.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/luan-coletanea-10.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/luan-coletanea-12.m4a",
+      "track": {
+        "id": "luan-coletanea-12",
+        "title": "Amar Não É Pecado (Remix)",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 243.383,
+        "src": "../playlist-radio-hits/sertanejo/luan-coletanea-12.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/luan-coletanea-12.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/luan-coletanea-13.m4a",
+      "track": {
+        "id": "luan-coletanea-13",
+        "title": "Incondicional (Remix)",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 219.167,
+        "src": "../playlist-radio-hits/sertanejo/luan-coletanea-13.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/luan-coletanea-13.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/luan-coletanea-15.m4a",
+      "track": {
+        "id": "luan-coletanea-15",
+        "title": "Te Esperando",
+        "artist": "Luan Santana",
+        "genre": "Sertanejo",
+        "duration": 247.353,
+        "src": "../playlist-radio-hits/sertanejo/luan-coletanea-15.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/luan-coletanea-15.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
     }
   ]
 }
