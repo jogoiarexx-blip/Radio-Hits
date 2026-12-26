@@ -549,12 +549,13 @@
     "downloadAllowed": false,
     "ecoUseOriginal": true
   },
-  "dance/Mr.President - Coco Jamboo (1996) [Official Video]-new.mp3": {
+  "dance/Mr.President - Coco Jamboo (1996) [Official Video]-new.m4a": {
     "title": "Coco Jamboo",
     "artist": "Mr. President",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-mr-president-coco-jamboo-1996-official-video-new"
   },
   "as melhores 80 e 90/Natalie Imbruglia - Torn (Official Video)-new.m4a": {
     "title": "Torn",
@@ -633,12 +634,13 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
   },
-  "dance/Stevie B - Spring Love (Official Music Video)-new.mp3": {
+  "dance/Stevie B - Spring Love (Official Music Video)-new.m4a": {
     "title": "Spring Love",
     "artist": "Stevie B",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-stevie-b-spring-love-official-music-video-new"
   },
   "as melhores 80 e 90/Tears For Fears - Everybody Wants To Rule The World (Official Music Video).m4a": {
     "title": "Everybody Wants to Rule the World",
@@ -656,19 +658,21 @@
     "downloadAllowed": false,
     "ecoUseOriginal": true
   },
-  "dance/Vengaboys - Boom, Boom, Boom, Boom-new.mp3": {
+  "dance/Vengaboys - Boom, Boom, Boom, Boom-new.m4a": {
     "title": "Boom, Boom, Boom, Boom!!",
     "artist": "Vengaboys",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-vengaboys-boom-boom-boom-boom-new"
   },
-  "dance/Vengaboys - Shalala lala-new.mp3": {
+  "dance/Vengaboys - Shalala lala-new.m4a": {
     "title": "Shalala Lala",
     "artist": "Vengaboys",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-vengaboys-shalala-lala-new"
   },
   "rock/Whitesnake - Is This Love (Official Music Video)-new.m4a": {
     "title": "Is This Love",
@@ -738,12 +742,13 @@
     "id": "romanticas-glory-of-love-new",
     "ecoUseOriginal": true
   },
-  "dance/Ice MC - Think about the way [Official Video]-new.mp3": {
+  "dance/Ice MC - Think about the way [Official Video]-new.m4a": {
     "title": "Think About the Way",
     "artist": "Ice MC",
     "genre": "Dance",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "dance-ice-mc-think-about-the-way-official-video-new"
   },
   "country/Shania Twain - Youre Still The One.m4a": {
     "title": "You're Still the One",
