@@ -1161,6 +1161,348 @@
         "djIntroSec": 0,
         "djEnergyCueSec": 0
       }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-01.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-01",
+        "title": "Tem Nada a Ver / Te Cuida, Coração (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 358,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-01.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-01.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-02.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-02",
+        "title": "Fogueira (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 185,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-02.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-02.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-03.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-03",
+        "title": "Amor Não É Jogo de Azar (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 218,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-03.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-03.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-04.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-04",
+        "title": "Paixão Goiana (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 170,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-04.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-04.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-05.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-05",
+        "title": "Castigo (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 204,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-05.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-05.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-06.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-06",
+        "title": "Morena Proibida (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 192,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-06.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-06.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-07.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-07",
+        "title": "Querendo Te Amar (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 178,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-07.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-07.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-08.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-08",
+        "title": "De Tanto Te Querer (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 187,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-08.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-08.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-09.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-09",
+        "title": "Pode Chorar (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 204,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-09.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-09.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-10.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-10",
+        "title": "Tá Faltando Amor (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 185,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-10.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-10.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-11.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-11",
+        "title": "Chora Viola / Caminheiro / Ladrão de Mulher / O Campeão / A Vaca Já Foi pro Brejo (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 358,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-11.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-11.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-12.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-12",
+        "title": "Me Leva (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 217,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-12.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-12.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-13.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-13",
+        "title": "Traz Ela de Volta Pra Mim (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 176,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-13.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-13.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-14.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-14",
+        "title": "Espinhos na Cama / Avião das Nove (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 146,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-14.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-14.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-15.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-15",
+        "title": "Te Amo Tanto Que Nem Sei (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 177,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-15.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-15.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-16.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-16",
+        "title": "Meu Desespero (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 155,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-16.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-16.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-17.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-17",
+        "title": "Goiânia Me Espera (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 167,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-17.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-17.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-18.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-18",
+        "title": "Do Brasil à Argentina (Tô Indo Te Buscar) (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 200,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-18.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-18.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-goiania-2007-19.m4a",
+      "track": {
+        "id": "jorge-mateus-goiania-2007-19",
+        "title": "Cavaco do Pau (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 184.896,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-19.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-goiania-2007-19.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
     }
   ]
 }
