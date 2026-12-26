@@ -891,6 +891,258 @@
         "djIntroSec": 0,
         "djEnergyCueSec": 0
       }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-01.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-01",
+        "title": "De Igual Pra Igual (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 191.55,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-01.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-01.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-02.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-02",
+        "title": "Foi Pensando Em Você (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 198.937,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-02.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-02.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-03.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-03",
+        "title": "Irmãos de Sangue (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 183.886,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-03.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-03.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-04.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-04",
+        "title": "O Matuto (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 211.033,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-04.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-04.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-05.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-05",
+        "title": "24 Horas de Amor (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 173.868,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-05.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-05.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-06.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-06",
+        "title": "Ímã (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 235.779,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-06.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-06.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-07.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-07",
+        "title": "Volte Amor (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 191.919,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-07.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-07.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-08.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-08",
+        "title": "Pedaço de Minha Vida (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 140.719,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-08.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-08.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-09.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-09",
+        "title": "Memória (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 213.064,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-09.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-09.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-10.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-10",
+        "title": "Por Quê? (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 178.669,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-10.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-10.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-11.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-11",
+        "title": "Falso Juramento (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 156.878,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-11.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-11.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-12.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-12",
+        "title": "Espinhos de Vida (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 172.898,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-12.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-12.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-13.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-13",
+        "title": "Pai Tião (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 106.186,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-13.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-13.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/matogrosso-mathias-acustico-14.m4a",
+      "track": {
+        "id": "matogrosso-mathias-acustico-14",
+        "title": "Depois da Uma (Acústico)",
+        "artist": "Matogrosso & Mathias",
+        "genre": "Sertanejo",
+        "duration": 170.313,
+        "src": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-14.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/matogrosso-mathias-acustico-14.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
     }
   ]
 }
