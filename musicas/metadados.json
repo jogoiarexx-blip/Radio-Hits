@@ -369,12 +369,13 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
   },
-  "Hip Hop/Akon - Smack That (feat. Eminem).mp3": {
+  "Hip Hop/Akon - Smack That (feat. Eminem).m4a": {
     "title": "Smack That",
     "artist": "Akon feat. Eminem",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "hip-hop-akon-smack-that-feat-eminem"
   },
   "Hip Hop/Alicia Keys - No One (Official Music Video).m4a": {
     "title": "No One",
@@ -415,12 +416,13 @@
     "downloadAllowed": false,
     "ecoUseOriginal": true
   },
-  "Hip Hop/In Da Club [DtrIWQ8J9jw].mp3": {
+  "Hip Hop/In Da Club [DtrIWQ8J9jw].m4a": {
     "title": "In Da Club",
     "artist": "50 Cent",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "hip-hop-in-da-club-dtriwq8j9jw"
   },
   "Hip Hop/Just A Lil Bit.m4a": {
     "title": "Just a Lil Bit",
@@ -445,26 +447,29 @@
     "cover": "./assets/capas/padrao.svg",
     "downloadAllowed": false
   },
-  "Hip Hop/Nelly - Dilemma (feat. Kelly Rowland).mp3": {
+  "Hip Hop/Nelly - Dilemma (feat. Kelly Rowland).m4a": {
     "title": "Dilemma",
     "artist": "Nelly feat. Kelly Rowland",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "hip-hop-nelly-dilemma-feat-kelly-rowland"
   },
-  "Hip Hop/Ridin' [F_TuSBUXgmE].mp3": {
+  "Hip Hop/Ridin' [F_TuSBUXgmE].m4a": {
     "title": "Ridin'",
     "artist": "Chamillionaire feat. Krayzie Bone",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "hip-hop-ridin-f-tusbuxgme"
   },
-  "Hip Hop/Say Goodbye [TxfBE1qX924].mp3": {
+  "Hip Hop/Say Goodbye [TxfBE1qX924].m4a": {
     "title": "Say Goodbye",
     "artist": "Chris Brown",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "hip-hop-say-goodbye-txfbe1qx924"
   },
   "Hip Hop/The Real Slim Shady.m4a": {
     "title": "The Real Slim Shady",
@@ -474,19 +479,21 @@
     "downloadAllowed": false,
     "ecoUseOriginal": true
   },
-  "Hip Hop/Usher - Love in This Club (feat. Young Jeezy).mp3": {
+  "Hip Hop/Usher - Love in This Club (feat. Young Jeezy).m4a": {
     "title": "Love in This Club",
     "artist": "Usher feat. Young Jeezy",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "hip-hop-usher-love-in-this-club-feat-young-jeezy"
   },
-  "Hip Hop/What Goes Around..._...Comes Around (Interlude) [bxBiTm7vtCs].mp3": {
+  "Hip Hop/What Goes Around..._...Comes Around (Interlude) [bxBiTm7vtCs].m4a": {
     "title": "What Goes Around.../...Comes Around",
     "artist": "Justin Timberlake",
     "genre": "Hip Hop",
     "cover": "./assets/capas/padrao.svg",
-    "downloadAllowed": false
+    "downloadAllowed": false,
+    "id": "hip-hop-what-goes-around-comes-around-interlude-bxbitm7vtcs"
   },
   "Hip Hop/What's Luv (feat. Ashanti).m4a": {
     "title": "What's Luv?",
