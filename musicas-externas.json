@@ -1143,6 +1143,24 @@
         "djIntroSec": 0,
         "djEnergyCueSec": 0
       }
+    },
+    {
+      "local": "sertanejo/jorge-mateus-enquanto-houver-razoes.m4a",
+      "track": {
+        "id": "jorge-mateus-enquanto-houver-razoes",
+        "title": "Enquanto Houver Razões (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "genre": "Sertanejo",
+        "duration": 193.568,
+        "src": "../playlist-radio-hits/sertanejo/jorge-mateus-enquanto-houver-razoes.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/jorge-mateus-enquanto-houver-razoes.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
     }
   ]
 }
