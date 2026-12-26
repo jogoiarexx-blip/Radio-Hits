@@ -1503,6 +1503,258 @@
         "djIntroSec": 0,
         "djEnergyCueSec": 0
       }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-01.m4a",
+      "track": {
+        "id": "cristiano-araujo-01",
+        "title": "Não Tenha Dúvida",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 290.626,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-01.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-01.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-02.m4a",
+      "track": {
+        "id": "cristiano-araujo-02",
+        "title": "Tempo Ao Tempo",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 163.988,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-02.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-02.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-03.m4a",
+      "track": {
+        "id": "cristiano-araujo-03",
+        "title": "Por Que",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 198.013,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-03.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-03.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-04.m4a",
+      "track": {
+        "id": "cristiano-araujo-04",
+        "title": "Maus Bocados",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 193.627,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-04.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-04.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-05.m4a",
+      "track": {
+        "id": "cristiano-araujo-05",
+        "title": "Caso Indefinido",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 215.28,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-05.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-05.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-06.m4a",
+      "track": {
+        "id": "cristiano-araujo-06",
+        "title": "Cê Que Sabe",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 149.86,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-06.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-06.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-07.m4a",
+      "track": {
+        "id": "cristiano-araujo-07",
+        "title": "Mente Pra Mim (Ao Vivo)",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 175.761,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-07.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-07.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-08.m4a",
+      "track": {
+        "id": "cristiano-araujo-08",
+        "title": "Princesa Dos Meus Sonhos (Sueños Rotos) - Lá Quinta Estacion",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 205.123,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-08.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-08.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-09.m4a",
+      "track": {
+        "id": "cristiano-araujo-09",
+        "title": "É Com Ela Que Eu Estou",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 226.73,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-09.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-09.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-10.m4a",
+      "track": {
+        "id": "cristiano-araujo-10",
+        "title": "Efeitos",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 198.891,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-10.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-10.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-11.m4a",
+      "track": {
+        "id": "cristiano-araujo-11",
+        "title": "Entre Quatro Paredes",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 185.456,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-11.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-11.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-12.m4a",
+      "track": {
+        "id": "cristiano-araujo-12",
+        "title": "Continua",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 176.545,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-12.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-12.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-13.m4a",
+      "track": {
+        "id": "cristiano-araujo-13",
+        "title": "É Fato (Ao Vivo)",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 180.931,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-13.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-13.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
+    },
+    {
+      "local": "sertanejo/cristiano-araujo-14.m4a",
+      "track": {
+        "id": "cristiano-araujo-14",
+        "title": "Você Vai Ficar Em Mim",
+        "artist": "Cristiano Araújo",
+        "genre": "Sertanejo",
+        "duration": 191.596,
+        "src": "../playlist-radio-hits/sertanejo/cristiano-araujo-14.m4a",
+        "lowSrc": "../playlist-radio-hits/sertanejo/cristiano-araujo-14.m4a",
+        "cover": "./assets/capas/estilo-sertanejo.webp",
+        "downloadAllowed": false,
+        "gainDb": 0,
+        "loudnessLufs": null,
+        "djIntroSec": 0,
+        "djEnergyCueSec": 0
+      }
     }
   ]
 }
