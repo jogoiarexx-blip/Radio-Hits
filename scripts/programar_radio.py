@@ -23,6 +23,7 @@ def programar(musicas: list[dict]) -> list[dict]:
     remaining = list(musicas)
     result = []
     counts = Counter(s.get("genre") or "Outros" for s in remaining)
+    artist_counts = Counter(str(s.get("artist") or "").casefold() for s in remaining)
     while remaining:
         recent = result[-4:]
         last_artist = {str(t.get("artist") or "").casefold() for t in recent}
@@ -46,10 +47,12 @@ def programar(musicas: list[dict]) -> list[dict]:
                 future_excess = max(future_excess, left - 2 * (others_left + 1))
             # Evita trincas imediatamente; depois preserva diversidade futura e artistas.
             tie = hashlib.sha256(("radiohits-grade-v2|" + _key(song)).encode()).hexdigest()
-            return (three_penalty, max(0, future_excess), artist_penalty,
+            artist_excess = max((total - int(key == artist) - ((len(remaining)-1) - (total - int(key == artist)) + int(key != artist)) for key, total in artist_counts.items()), default=0)
+            return (int(bool(artist) and bool(recent) and artist == str(recent[-1].get('artist') or '').casefold()), three_penalty, max(0, artist_excess), max(0, future_excess), -artist_counts[artist], artist_penalty,
                     genre_penalty, recent_penalty, -counts[genre], tie)
         winner = min(remaining, key=score)
         remaining.remove(winner)
+        artist_counts[str(winner.get("artist") or "").casefold()] -= 1
         result.append(winner)
         counts[str(winner.get("genre") or "Outros")] -= 1
     return result
