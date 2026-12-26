@@ -1,7 +1,7 @@
 {
   "version": 1,
   "method": "EBU R128 35s central; apenas atenuação",
-  "targetLufs": -14,
+  "targetLufs": -14.0,
   "tracks": {
     "Hip Hop/50 Cent - Candy Shop.m4a": {
       "sha256": "99797e7c6eea822751b612766069804b9773169943972c9042f81edeff04e1ff",
@@ -62,7 +62,7 @@
       "lufs": -10,
       "truePeakDbfs": 1.5,
       "sampleSeconds": 35,
-      "gainDb": -4,
+      "gainDb": -4.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 0
     },
@@ -98,7 +98,7 @@
       "lufs": -8,
       "truePeakDbfs": 1.4,
       "sampleSeconds": 35,
-      "gainDb": -6,
+      "gainDb": -6.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 0
     },
@@ -145,7 +145,7 @@
       "lufs": -9,
       "truePeakDbfs": 1.6,
       "sampleSeconds": 35,
-      "gainDb": -5
+      "gainDb": -5.0
     },
     "Hip Hop/The Real Slim Shady.m4a": {
       "sha256": "63e32d99ca2d8470e3f4425f845c33e286a009fa6ee55e279a2a42223ee96381",
@@ -242,7 +242,7 @@
       "lufs": -11,
       "truePeakDbfs": -0.3,
       "sampleSeconds": 35,
-      "gainDb": -3,
+      "gainDb": -3.0,
       "djIntroSec": 1.5,
       "djEnergyCueSec": 8.35
     },
@@ -305,7 +305,7 @@
       "lufs": -14.4,
       "truePeakDbfs": 1.9,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 4.35
     },
@@ -323,7 +323,7 @@
       "lufs": -15,
       "truePeakDbfs": -3.3,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 0
     },
@@ -352,7 +352,7 @@
       "lufs": -19.1,
       "truePeakDbfs": -7.5,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Alphaville - Big In Japan (Official Music Video)-new.m4a": {
       "sha256": "68a71012c1665322b67d585bcf09e1692b6e5b492786ff003a7d46f398e09af4",
@@ -361,7 +361,7 @@
       "lufs": -20.2,
       "truePeakDbfs": -3.8,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Alphaville - Forever Young.m4a": {
       "sha256": "37e962a0b1b31d6c269d57214d4cd4e1616c3de35135bac8585c0fb73ce2001a",
@@ -370,7 +370,7 @@
       "lufs": -13,
       "truePeakDbfs": 0.8,
       "sampleSeconds": 35,
-      "gainDb": -1
+      "gainDb": -1.0
     },
     "as melhores 80 e 90/Baltimora - Tarzan Boy-new.m4a": {
       "sha256": "d19eda4da4ab9b19b1e5abeeb8714025d82c49040967c238166d4e7bae080fa1",
@@ -379,14 +379,14 @@
       "lufs": -12,
       "truePeakDbfs": 0.6,
       "sampleSeconds": 35,
-      "gainDb": -2
+      "gainDb": -2.0
     },
     "as melhores 80 e 90/Celine Dion Because You Loved Me-new.mp3": {
       "sha256": "3a88d389165c9b04698cd39ec29cdb3b979f1f6715860d93859f2dc7d73db3b4",
       "lufs": -16.9,
       "truePeakDbfs": -1,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0.86,
       "djEnergyCueSec": 0
     },
@@ -413,7 +413,7 @@
       "lufs": -15.1,
       "truePeakDbfs": -1.1,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0.98,
       "djEnergyCueSec": 0
     },
@@ -442,7 +442,7 @@
       "lufs": -15.7,
       "truePeakDbfs": -1.1,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Hanson - MMMBop (Official Music Video).m4a": {
       "sha256": "6fcc1fbd98e5b61dc0ee7c10e913bebdcfc7a1f21e5e081ae2ca5e85505be826",
@@ -469,7 +469,7 @@
       "lufs": -21.4,
       "truePeakDbfs": -9.2,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Kenny Loggins - Footloose (Official Video).m4a": {
       "sha256": "6f8415937196b19246001c1237ea03b47e98b158e46cb0ed5d763614d2b0c3c7",
@@ -478,7 +478,7 @@
       "lufs": -14.3,
       "truePeakDbfs": -1.2,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Kim Carnes - Bette Davis Eyes.m4a": {
       "sha256": "d84df7b91ff8ea0bba95927ae5e636145154f51b8158cd9505e30a27dff0a4a3",
@@ -496,7 +496,7 @@
       "lufs": -14.4,
       "truePeakDbfs": -1.3,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Laura Branigan - Self Control (Official Music Video)-new.m4a": {
       "sha256": "3f79786a8647c206bccbe053c74e597a8259a8cb87d6b72367104aca791e5f2f",
@@ -505,7 +505,7 @@
       "lufs": -17.1,
       "truePeakDbfs": -2.6,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Limahl - Never Ending Story (Official Music Video).m4a": {
       "sha256": "947a4d113532fe755fbe2383a881f72f140560a8d826d64a4429ffe2c3ce52c2",
@@ -514,14 +514,14 @@
       "lufs": -22.1,
       "truePeakDbfs": -9.4,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Madonna - Papa Don't Preach (Official Video) [HD].m4a": {
       "sha256": "456f50aaab7eb578e47d11c6a43a52b0013ae5b782b04ddb060327cb221d2eba",
       "lufs": -14.7,
       "truePeakDbfs": -4.4,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 0
     },
@@ -532,7 +532,7 @@
       "lufs": -15.2,
       "truePeakDbfs": -1,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Michael Sembello - Maniac (From Flashdance ) (Official Audio).m4a": {
       "sha256": "850b17571ef20225dc55b17deacbd78d68f92d9ba19ace091afff8cba87a603c",
@@ -541,7 +541,7 @@
       "lufs": -15.2,
       "truePeakDbfs": -1.4,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Modern Talking - Cheri Cheri Lady.m4a": {
       "sha256": "c733f98117cf05fd964c06e180e98bb4a55fc32436ebd36188777b49abf59b91",
@@ -550,7 +550,7 @@
       "lufs": -15.7,
       "truePeakDbfs": -3.9,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Natalie Imbruglia - Torn (Official Video)-new.m4a": {
       "sha256": "b89095e5e2a20a2925c48fe5b90e1cac7ecdfa37b790d30561c6963c22ea113c",
@@ -559,7 +559,7 @@
       "lufs": -14.3,
       "truePeakDbfs": -2,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/New Order - Bizarre Love Triangle (Official Music Video) [HD Upgrade]-new.m4a": {
       "sha256": "39bf1c7c116fec3c9883319dfa819c1e581be1b7dc71e3cdcd4a76417232ddc1",
@@ -595,7 +595,7 @@
       "lufs": -24.7,
       "truePeakDbfs": -12.3,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Sandra - Maria Magdalena (Official Video 1985)-new.m4a": {
       "sha256": "366a87b3adae5891ad34a046b920b765cbdec606266d55951e8cf40e4f938baa",
@@ -622,14 +622,14 @@
       "lufs": -15.1,
       "truePeakDbfs": -2.3,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Starship - Nothing's Gonna Stop Us Now (Official Music Video) [HD].m4a": {
       "sha256": "6d20ad4a6060d2586a3af8b30cc649d46f5b9efdf33f4b6c99ac6240fb5bb27c",
       "lufs": -14.8,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0.95,
       "djEnergyCueSec": 0
     },
@@ -640,7 +640,7 @@
       "lufs": -14.4,
       "truePeakDbfs": 1.2,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "as melhores 80 e 90/Tears For Fears - Everybody Wants To Rule The World (Official Music Video).m4a": {
       "sha256": "74e57c65d34e873805275dd077c343f58351d72c7cbe78c0c0f340a0a38d5a33",
@@ -656,7 +656,7 @@
       "lufs": -14.9,
       "truePeakDbfs": -1.3,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 0
     },
@@ -685,7 +685,7 @@
       "lufs": -13,
       "truePeakDbfs": 0.6,
       "sampleSeconds": 35,
-      "gainDb": -1
+      "gainDb": -1.0
     },
     "country/Aint-No-Love-In-Oklahoma-AAC128.m4a": {
       "sha256": "42f8c8934c97bce29574252f9b9107a0fc3abf0794ef8ea95ee6b0a6a6f5efdb",
@@ -712,7 +712,7 @@
       "lufs": -20.8,
       "truePeakDbfs": -1.7,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "country/Hurricane-AAC128.m4a": {
       "sha256": "c83cdf9e69c0fa459e063c6b7e762154dcc56343430f66448b420a09718e1abd",
@@ -721,7 +721,7 @@
       "lufs": -8,
       "truePeakDbfs": 2,
       "sampleSeconds": 35,
-      "gainDb": -6
+      "gainDb": -6.0
     },
     "country/Luke Combs - Forever After All.m4a": {
       "sha256": "60e35267a44215b7ccffb1764be5e1be34d2451f2de4609297d47e2dbfc14903",
@@ -739,7 +739,70 @@
       "lufs": -14.4,
       "truePeakDbfs": -0.3,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
+    },
+    "dance/Alok, Bruno Martini, Zeeba - Never Let Me Go (Official Music Video) [4K] [ri-fIya76ac].m4a": {
+      "sha256": "9613ba0baae9ce106fd41286266fd90330834c771e104bdc11c2512178436c6e",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 22.85,
+      "lufs": -14.0,
+      "truePeakDbfs": -1.5,
+      "sampleSeconds": 35,
+      "gainDb": 0.0
+    },
+    "dance/Avicii - Hey Brother.m4a": {
+      "sha256": "6598de32b0b32bf6655e1747a2f55d3c453f294db51a5514d0fbe17fee27debe",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -14.0,
+      "truePeakDbfs": -5.2,
+      "sampleSeconds": 35,
+      "gainDb": 0.0
+    },
+    "dance/Avicii - Levels.m4a": {
+      "sha256": "cac613caa3db7b7a30bd5228f27bc40a2407a68af1c6d47ff5d3719105d138a0",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -11.2,
+      "truePeakDbfs": 0.4,
+      "sampleSeconds": 35,
+      "gainDb": -2.8
+    },
+    "dance/Avicii - The Nights (Tradução_Legendado) [Zr7v3XK_hQg].m4a": {
+      "sha256": "0955d3718deef705617025fd10db8ffebbd9a2e0f4837498e8c4059072d27a5f",
+      "djIntroSec": 1.01,
+      "djEnergyCueSec": 0.0,
+      "lufs": -11.7,
+      "truePeakDbfs": 0.4,
+      "sampleSeconds": 35,
+      "gainDb": -2.3
+    },
+    "dance/Avicii - Waiting For Love.m4a": {
+      "sha256": "772cdb362e945ff784e9ee7f53a173e9296d4d1c9017919c8394125fb7d90c7a",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 3.85,
+      "lufs": -6.6,
+      "truePeakDbfs": 1.5,
+      "sampleSeconds": 35,
+      "gainDb": -7.4
+    },
+    "dance/Avicii - Wake Me Up (Official Lyric Video).m4a": {
+      "sha256": "061e73c522adbce335f3566674605a9efdc6c0ae528e4501755cd6ca7448277f",
+      "djIntroSec": 0.99,
+      "djEnergyCueSec": 0.0,
+      "lufs": -9.1,
+      "truePeakDbfs": 1.4,
+      "sampleSeconds": 35,
+      "gainDb": -4.9
+    },
+    "dance/Calvin Harris - Summer [Tradução_Legendado] [JkXUq3S0ELA].m4a": {
+      "sha256": "c63bbfbfd53dd6bb5544cf7faea43baec178e82db970fe814c66c684304099fb",
+      "djIntroSec": 0.0,
+      "djEnergyCueSec": 0.0,
+      "lufs": -7.5,
+      "truePeakDbfs": 1.8,
+      "sampleSeconds": 35,
+      "gainDb": -6.5
     },
     "dance/Corona - The Rhythm of the Night.m4a": {
       "sha256": "24f7f1e9a3d19842215d29fdbfa66da9fb3dd3770a0965cef92a741d8b09bc2f",
@@ -748,7 +811,7 @@
       "lufs": -16.7,
       "truePeakDbfs": -1.7,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "dance/Eiffel 65 - Blue.m4a": {
       "sha256": "77dd65526e2428ce7b3bc362a12d419cc496c06de8f4a65896deebfdeed51bbf",
@@ -820,14 +883,14 @@
       "lufs": -15.9,
       "truePeakDbfs": -0.8,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "dance/Stevie B - Spring Love (Official Music Video)-new.mp3": {
       "sha256": "7b9877f2aa3635ac2429c662ffb01b3ca4e40f229310b0c6756b768fb93a70d2",
       "lufs": -18.6,
       "truePeakDbfs": -3.7,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 0
     },
@@ -863,7 +926,7 @@
       "lufs": -9,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -5,
+      "gainDb": -5.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 0
     },
@@ -926,7 +989,7 @@
       "lufs": -12,
       "truePeakDbfs": -0.8,
       "sampleSeconds": 35,
-      "gainDb": -2,
+      "gainDb": -2.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 0
     },
@@ -1090,7 +1153,7 @@
       "lufs": -8,
       "truePeakDbfs": 2,
       "sampleSeconds": 35,
-      "gainDb": -6
+      "gainDb": -6.0
     },
     "religiosas/Terra Seca   DVD Não Vou Desistir   Fraternidade São João Paulo II.m4a": {
       "sha256": "6d6b3fb8a7e33b565e20939936814b8ea5420e42ce3d36bcf3885fab2c5321ef",
@@ -1108,7 +1171,7 @@
       "lufs": -11,
       "truePeakDbfs": 0.9,
       "sampleSeconds": 35,
-      "gainDb": -3
+      "gainDb": -3.0
     },
     "rock/AC DC - Back In Black (Official 4K Video).m4a": {
       "sha256": "68a6f9b5ac941c97c48d3582d783458c391afc5b2bf184043d422cd2d99418e8",
@@ -1117,7 +1180,7 @@
       "lufs": -9,
       "truePeakDbfs": 0.9,
       "sampleSeconds": 35,
-      "gainDb": -5
+      "gainDb": -5.0
     },
     "rock/AC DC - Thunderstruck (Official Video).m4a": {
       "sha256": "604e6c2331bd48bb41151bfdd01ace1f9c4a14aaf6277bb11e48107c8dcd59dd",
@@ -1171,7 +1234,7 @@
       "lufs": -16.8,
       "truePeakDbfs": -2.2,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Bon Jovi - Wanted Dead Or Alive (Official Music Video).m4a": {
       "sha256": "a7120cceeaadfe3f4a158bb3513b87a016782ad79b47b7d51e7749ec870be89b",
@@ -1198,7 +1261,7 @@
       "lufs": -15.2,
       "truePeakDbfs": -2.7,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Charlie Brown JR. - Ela Vai Voltar (Todos Os Defeitos De de Uma Mulher Perfeita).m4a": {
       "sha256": "3f1ebe91381fda1c7be93008741459d8ca3a63cbb6668064369b830ae2d851a5",
@@ -1216,7 +1279,7 @@
       "lufs": -20.4,
       "truePeakDbfs": -8.3,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Charlie+Brown+Jr+Lutar+Pelo+Que+É+Meu [2kTeFZ7PIdk].m4a": {
       "sha256": "11115eeccaa3102e280ce61c9aa6fc2967b97d11a60b4c35bb965ce0a961a12e",
@@ -1250,7 +1313,7 @@
       "lufs": -14.4,
       "truePeakDbfs": -2.6,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0,
       "djEnergyCueSec": 0
     },
@@ -1270,7 +1333,7 @@
       "lufs": -14.5,
       "truePeakDbfs": -3.5,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Faint (Official Music Video) 4K UPGRADE – Linkin Park.m4a": {
       "sha256": "3532d3ee9862fd7fd82be36f418013eda34672151572bb384fa797fe448c8e7b",
@@ -1288,14 +1351,14 @@
       "lufs": -7,
       "truePeakDbfs": 3.6,
       "sampleSeconds": 35,
-      "gainDb": -7
+      "gainDb": -7.0
     },
     "rock/Foreigner - I Want To Know What Love Is (Official Music Video).m4a": {
       "sha256": "041a69eaca3e9e409f38fb7107c2b455aa2bab8b90c73d1e6d423dd2b8bd19a1",
       "lufs": -18.9,
       "truePeakDbfs": -3.1,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 1.41,
       "djEnergyCueSec": 0
     },
@@ -1333,7 +1396,7 @@
       "lufs": -22.3,
       "truePeakDbfs": -11,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Guns N Roses - Patience.m4a": {
       "sha256": "2abc08cc6fe93cb88c146e3f1131608bc193a95ee59d479d67d57192445cbb50",
@@ -1342,7 +1405,7 @@
       "lufs": -18.7,
       "truePeakDbfs": -3.9,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/INXS - By My Side.m4a": {
       "sha256": "446c2d82b7cc616eeefd2ce76d122a1c20be6ad2f013330d60ab12b2c3127597",
@@ -1387,7 +1450,7 @@
       "lufs": -16.7,
       "truePeakDbfs": -2.3,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/LiSA『ReawakeR (feat. Felix of Stray Kids)』MUSiC CLiP.m4a": {
       "sha256": "81bd54f18faa97d8e1f1a2a705c5dbbb5d543149ea70022de3bd50cfeb45452d",
@@ -1396,14 +1459,14 @@
       "lufs": -10,
       "truePeakDbfs": 0.4,
       "sampleSeconds": 35,
-      "gainDb": -4
+      "gainDb": -4.0
     },
     "rock/Metallica - Nothing Else Matters (Official Music Video).m4a": {
       "sha256": "f17655cf4560b1020ca850e744b3d2811a41d340526fd9b33f470570fd235bb6",
       "lufs": -14.7,
       "truePeakDbfs": -1.7,
       "sampleSeconds": 35,
-      "gainDb": 0,
+      "gainDb": 0.0,
       "djIntroSec": 0.59,
       "djEnergyCueSec": 0
     },
@@ -1432,7 +1495,7 @@
       "lufs": -8,
       "truePeakDbfs": 1.3,
       "sampleSeconds": 35,
-      "gainDb": -6
+      "gainDb": -6.0
     },
     "rock/Pearl Jam-Last Kiss [uvjTo-hRD5c].m4a": {
       "sha256": "e046541c79170b799c81af04a2d9ed2d914bc68e4e8ddc34e3cbcddd39a3fedd",
@@ -1450,7 +1513,7 @@
       "lufs": -24.3,
       "truePeakDbfs": -9.5,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Pitty - Na Sua Estante (Clipe Oficial).m4a": {
       "sha256": "eb1aa3b89425604393b9fac1a9c3faf8b7e2b75c822992c126bf0d3d81f6be9f",
@@ -1468,7 +1531,7 @@
       "lufs": -16.6,
       "truePeakDbfs": -3.9,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Red Hot Chili Peppers - Californication (Official Music Video) HD UPGRADE.m4a": {
       "sha256": "a6107b9bd32f0967206f946aad9bfa55d7f172a949bf5355b7dd5f164729ee79",
@@ -1486,7 +1549,7 @@
       "lufs": -19,
       "truePeakDbfs": -3.6,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Seether - Broken ft. Amy Lee.m4a": {
       "sha256": "3d0b7bf9fd35b64e34c3b6b82afce8360ff443f3b5f32c771939a675bcf3db6e",
@@ -1558,7 +1621,7 @@
       "lufs": -14.2,
       "truePeakDbfs": -1.1,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Spiderbait - Black Betty (Official Video) [nU1VfYYKMDk].m4a": {
       "sha256": "41d1259c146376b2cb1be374f4d3381e534b4a717eca33cb20aa710359e9b2f8",
@@ -1567,7 +1630,7 @@
       "lufs": -17,
       "truePeakDbfs": -6.1,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Starship - Sara (Official Music Video)-new.m4a": {
       "sha256": "73782e2a0f74e82c7a32713a34d4ad91700287721cb1ba4b155a84f5c232299c",
@@ -1585,7 +1648,7 @@
       "lufs": -21,
       "truePeakDbfs": -6.9,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Survivor - Eye Of The Tiger (Official HD Video).m4a": {
       "sha256": "53489124bc0897861b611024cd0483851e7d8b1ec181c767817bf11b1da4728b",
@@ -1621,7 +1684,7 @@
       "lufs": -16,
       "truePeakDbfs": -2.2,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/The Outfield - Your Love (Official HD Video).m4a": {
       "sha256": "931d814195cefd5c359d0ba2c64fe73fb5fac182730a8ae735a1ead8810b41d5",
@@ -1630,7 +1693,7 @@
       "lufs": -14.4,
       "truePeakDbfs": -0.8,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/The Police - Every Breath You Take (Official Music Video).m4a": {
       "sha256": "ac2663b1abe32ba51d76af6aca8930846d4366bed5807abb913fda6acf4da94f",
@@ -1657,7 +1720,7 @@
       "lufs": -15.7,
       "truePeakDbfs": -2,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/Tudo+Que+Ela+Gosta+De+Escutar [XGSWIJ9Eed0].m4a": {
       "sha256": "05a980e6599512b77b919ecdf0fdf53748c299705035c9df53722702a4e8925e",
@@ -1675,7 +1738,7 @@
       "lufs": -21.1,
       "truePeakDbfs": -9.3,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "rock/skillet Hero.m4a": {
       "sha256": "f50576865cef49619e071fe2dcebe77d42ce7a6a83f608b6c58b8a353ef78f14",
@@ -1702,7 +1765,7 @@
       "lufs": -15,
       "truePeakDbfs": -2.1,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "romanticas/Eric Carmen - Hungry Eyes.m4a": {
       "sha256": "d627bb1c8e1b4eef6cd50d037a87d1e1136c55b20017bd58e76e2b446507638c",
@@ -1738,7 +1801,7 @@
       "lufs": -15.9,
       "truePeakDbfs": -1.7,
       "sampleSeconds": 35,
-      "gainDb": 0
+      "gainDb": 0.0
     },
     "romanticas/Savage Garden - Truly Madly Deeply.m4a": {
       "sha256": "baa1c1502f90d534ac6eb80a5c8fd2fe3daf8740124e8512bb0caf38f094f43b",
